@@ -1,28 +1,27 @@
-// Source: https://www.oxfordcorp.com/industries/government/ (retrieved 2026-10-24)
+// CIMO Global — Government. Original copy; structure informed by a reference site.
 export default {
   slug: 'government',
   title: 'Government',
-  sourceUrl: 'https://www.oxfordcorp.com/industries/government/',
   seo: {
-    title: 'Government Consulting & Program Delivery | Oxford',
+    title: 'Government Program Delivery & Consulting | CIMO Global',
     description:
-      'Oxford helps government agencies and contractors improve performance, strengthen security, and reach mission outcomes with expert teams.',
+      'Engineering, cybersecurity, and program delivery specialists who help government agencies and contractors meet mission goals.',
   },
   summary:
-    'We partner with federal, state, and local agencies, as well as government contractors, to deliver the specialized expertise, structured delivery models, and scalable support needed to achieve mission success.',
-  icon: '/images/site/2026-01-government_icon.webp',
+    'CIMO Global supports federal, state, and local agencies and government contractors with specialized expertise and structured, scalable delivery.',
+  iconName: 'Landmark',
   cardText:
-    'Supporting federal, state, and local agencies and contractors with expertise in program delivery, cybersecurity, engineering, and operational support to achieve mission success.',
+    'Program delivery, cybersecurity, engineering, and operations support for government agencies and the contractors who serve them.',
   hero: {
     eyebrow: 'Industries',
     title: 'Government',
-    headline: 'Empowering Government Programs Through Expertise and Agility',
+    headline: 'Disciplined Delivery for Mission-Driven Programs',
     body: [
-      'Government organizations operate in an environment where precision, accountability, and performance are essential. We partner with federal, state, and local agencies, as well as government contractors, to deliver the specialized expertise, structured delivery models, and scalable support needed to achieve mission success.',
-      'From modernization initiatives to technical program delivery, our teams bring the capability and discipline required to help government agencies achieve their mission with confidence.',
+      'Government work demands precision, accountability, and results that hold up to scrutiny. CIMO Global supports federal, state, and local agencies, along with government contractors, through specialized expertise and structured delivery that can scale.',
+      'Whether the job is a modernization effort or a technical program, our teams bring the skills and rigor to help agencies deliver on their mission.',
     ],
-    image: '/images/site/2026-03-government-1.webp',
-    imageAlt: '',
+    image: '/images/cimo/industry-government.webp',
+    imageAlt: 'Government building with classical columns under a clear sky',
   },
   sections: [
     {
@@ -31,33 +30,29 @@ export default {
       eyebrow: 'Where we work',
       title: 'Areas of Focus',
       intro:
-        'We provide trusted support across critical sectors of government operations. Our teams combine technical skills, security awareness, and disciplined program delivery to ensure successful outcomes on every engagement.',
-      variant: 'image',
+        'We support key areas of government operations. Our teams combine technical skill, security awareness, and structured program management to deliver dependable results.',
+      variant: 'icon',
       columns: 2,
       items: [
         {
           title: 'Federal Civilian Agencies',
-          text: 'We support civilian agencies with services that modernize systems, strengthen operational efficiency, and improve service delivery to the public. We help you implement secure technologies, optimize business processes, enhance data management, and navigate evolving regulatory landscapes, enabling you to operate more efficiently and transparently.',
-          image: '/images/site/2026-03-federal-civilian-agencies.webp',
-          imageAlt: '',
+          icon: 'Landmark',
+          text: 'Civilian agencies use our support to modernize systems, operate more efficiently, and serve the public better. We help put secure technology in place, improve business processes, strengthen data management, and adapt to changing regulations.',
         },
         {
           title: 'Federal Health',
-          text: 'We partner with federal health agencies to improve program delivery, modernize clinical and administrative systems, and ensure data integrity across large-scale initiatives. We provide experts in digital health modernization, interoperability, analytics, compliance, and program operations to help agencies strengthen service delivery and health outcomes.',
-          image: '/images/site/2026-03-federal-health.webp',
-          imageAlt: '',
+          icon: 'HeartPulse',
+          text: 'We help federal health agencies improve program delivery, update clinical and administrative systems, and protect data integrity on large initiatives. Our specialists cover digital health modernization, interoperability, analytics, compliance, and program operations.',
         },
         {
-          title: 'Defense & Intelligence Community',
-          text: 'We support mission-critical defense and intelligence programs with engineering, cybersecurity, data, and operational expertise. We partner with you to modernize systems, improve situational awareness, strengthen cyber readiness, and support secure execution across classified and highly regulated environments. Our disciplined delivery approach ensures continuity, resilience, and mission alignment.',
-          image: '/images/site/2026-03-defense-intelligence-community.webp',
-          imageAlt: '',
+          title: 'Defense & Intelligence',
+          icon: 'Shield',
+          text: 'Mission-critical defense and intelligence programs draw on our engineering, cybersecurity, data, and operations expertise. We help modernize systems, improve situational awareness, raise cyber readiness, and support secure execution in classified and tightly regulated settings.',
         },
         {
           title: 'Homeland Security',
-          text: 'We assist homeland security organizations in safeguarding infrastructure, improving emergency preparedness, enhancing threat detection, and managing complex security programs. We provide specialized technical, analytical, and operational capabilities that support real-time decision-making, risk mitigation, and mission continuity.',
-          image: '/images/site/2026-03-homeland-security.webp',
-          imageAlt: '',
+          icon: 'ShieldCheck',
+          text: 'We help homeland security organizations protect infrastructure, prepare for emergencies, detect threats, and manage complex security programs. Our technical, analytical, and operations specialists support timely decisions, risk reduction, and continuity of operations.',
         },
       ],
     },
@@ -67,25 +62,25 @@ export default {
       eyebrow: 'What we deliver',
       title: 'Our Capabilities',
       intro:
-        'We have extensive experience in engineering, technology, cybersecurity, and program delivery, enabling us to support government projects of all sizes and complexities. We deliver value through price-competitive, scalable service models designed to flex as program demands evolve.',
+        'Our engineering, technology, cybersecurity, and program delivery experience supports government projects of many sizes. Service models are cost-conscious and built to flex as program needs change.',
       columns: 4,
       tone: 'muted',
       groups: [
         {
           title: 'Engineering & Technical Services',
-          items: ['Systems and Software Engineering', 'Mechanical, Electrical, and Aerospace Engineering', 'Test, Validation, and Quality Assurance', 'Manufacturing and Production Support'],
+          items: ['Systems & Software Engineering', 'Mechanical, Electrical & Aerospace Engineering', 'Test, Validation & Quality Assurance', 'Manufacturing & Production Support'],
         },
         {
           title: 'Program & Project Management',
-          items: ['PMO Setup and Governance', 'Risk and Performance Management', 'Resource Planning and Scheduling', 'Compliance and Reporting Support'],
+          items: ['PMO Stand-Up & Governance', 'Risk & Performance Management', 'Resource Planning & Scheduling', 'Compliance & Reporting'],
         },
         {
-          title: 'Digital & Technology Solutions',
-          items: ['Cloud Infrastructure and Modernization', 'Cybersecurity and Data Protection', 'IT Systems Integration and Maintenance', 'AI, Analytics, and Data Visualization'],
+          title: 'Digital & Technology',
+          items: ['Cloud Infrastructure & Modernization', 'Cybersecurity & Data Protection', 'IT Systems Integration & Sustainment', 'AI, Analytics & Data Visualization'],
         },
         {
-          title: 'Operational Support Services',
-          items: ['Supply Chain and Logistics Management', 'Process Optimization and Efficiency Improvement', 'Training and Change Management', 'Documentation and Technical Writing'],
+          title: 'Operations Support',
+          items: ['Supply Chain & Logistics', 'Process Improvement & Efficiency', 'Training & Change Management', 'Technical Writing & Documentation'],
         },
       ],
     },
@@ -95,34 +90,17 @@ export default {
       eyebrow: 'Solutions',
       title: 'Our Solutions',
       intro:
-        'Our Government Solutions help agencies and contractors meet mission requirements while maintaining compliance, security, and operational excellence. Our services align with government standards and support complex initiatives from planning through delivery.',
+        'Our government solutions help agencies and contractors meet mission requirements while staying secure and compliant. We support complex initiatives from early planning through final delivery, in line with government standards.',
       groups: ['technology-digital', 'operational-transformation', 'product-innovation'],
     },
     { type: 'serviceModels' },
-    {
-      type: 'leaders',
-      id: 'leadership',
-      eyebrow: 'Leadership',
-      title: 'Leadership',
-      items: [
-        {
-          name: 'Jack Wallin',
-          role: 'Vice President, Government Services',
-          bio: [
-            'Jack partners with government agencies and contractors to support mission-critical programs that enhance citizen services, strengthen national security, and improve operational readiness. He works closely with organizations across federal civilian, defense, intelligence, and homeland security environments to deliver specialized talent and scalable solutions that support complex modernization and program delivery initiatives.',
-            'With extensive experience supporting federal contracting environments, he has helped organizations navigate complex procurement vehicles, compliance requirements, and large-scale delivery initiatives involving highly cleared engineering and technology talent. Known for his practical and execution-focused approach, he helps clients build high-performing teams and delivery models that balance speed, quality, operational efficiency, and mission success.',
-          ],
-          image: '/images/site/2026-05-jack-wallin.webp',
-        },
-      ],
-    },
     { type: 'relatedInsights', tags: ['Government'] },
     {
       type: 'cta',
-      title: 'Let’s Build a Stronger Future Together',
+      title: 'Let’s Support Your Mission',
       body: [
-        'Partner with us to strengthen operations, support mission readiness, and deliver successful outcomes across your government programs.',
-        'Connect with our Government experts today to discuss your next project or priority initiative.',
+        'CIMO Global can help you strengthen operations, improve mission readiness, and deliver successful government programs.',
+        'Contact our government team to discuss your next project or priority initiative.',
       ],
       primary: { label: 'Get in Touch', to: '/contact/' },
     },
@@ -142,7 +120,7 @@ export default {
     ],
     industries: ['public-sector', 'energy'],
     services: ['staffing-services', 'co-managed-services', 'fully-managed-services'],
-    partners: [],
+    platforms: [],
   },
   insightTags: ['Government'],
 }

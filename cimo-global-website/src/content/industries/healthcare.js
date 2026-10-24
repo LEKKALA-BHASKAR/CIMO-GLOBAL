@@ -1,28 +1,27 @@
-// Source: https://www.oxfordcorp.com/industries/healthcare/ (retrieved 2026-10-24)
+// CIMO Global — Healthcare. Original copy; structure informed by a reference site.
 export default {
   slug: 'healthcare',
   title: 'Healthcare',
-  sourceUrl: 'https://www.oxfordcorp.com/industries/healthcare/',
   seo: {
-    title: 'Healthcare IT & Digital Health Consulting | Oxford',
+    title: 'Healthcare IT & Operations Consulting | CIMO Global',
     description:
-      'Modernize clinical and administrative systems, improve patient care, and lift operational performance with Oxford healthcare specialists.',
+      'Healthcare IT, revenue cycle, and HIM specialists who help hospitals and clinics modernize systems and improve the patient experience.',
   },
   summary:
-    'We help hospitals, clinics, and healthcare systems optimize workflows, enhance data management, and accelerate digital transformation so they can focus on improving patient outcomes.',
-  icon: '/images/site/2026-01-healthcare_icon.webp',
+    'CIMO Global helps hospitals, clinics, and health systems improve workflows, manage data better, and modernize technology so clinicians can focus on care.',
+  iconName: 'HeartPulse',
   cardText:
-    'Helping hospitals, clinics, and healthcare systems modernize systems, improve workflows, strengthen data quality, and enhance patient and provider experiences.',
+    'Systems modernization, workflow improvement, and data quality support for hospitals, clinics, and health systems.',
   hero: {
     eyebrow: 'Industries',
     title: 'Healthcare',
-    headline: 'Advancing Care Through Healthcare Expertise',
+    headline: 'Better Systems Behind Better Care',
     body: [
-      'In healthcare, every detail matters, and the right expertise can make all the difference. We partner with healthcare organizations to deliver the services and solutions that enhance care delivery, improve operational performance, and strengthen digital maturity across the continuum of care.',
-      'We help hospitals, clinics, and healthcare systems optimize workflows, enhance data management, and accelerate digital transformation so they can focus on what matters most: improving patient outcomes.',
+      'Care delivery depends on accurate records, reliable systems, and processes that work for clinicians and patients. Small gaps add up quickly.',
+      'CIMO Global provides healthcare organizations with specialists who improve operations, strengthen data management, and move digital programs forward. That frees your teams to spend more time on patient outcomes.',
     ],
-    image: '/images/site/2026-03-healthcare.webp',
-    imageAlt: '',
+    image: '/images/cimo/industry-healthcare.webp',
+    imageAlt: 'Clinician reviewing patient information on a tablet in a hospital',
   },
   sections: [
     {
@@ -31,24 +30,24 @@ export default {
       eyebrow: 'What we deliver',
       title: 'Our Capabilities',
       intro:
-        'We have comprehensive knowledge across healthcare delivery, clinical operations, digital transformation, and regulatory compliance. Below are key capabilities that support our Healthcare clients.',
+        'Our practitioners understand care delivery, clinical operations, digital health, and healthcare regulation. These are the capabilities healthcare clients ask us for most.',
       columns: 4,
       groups: [
         {
-          title: 'Clinical & Operational Excellence',
-          items: ['Electronic Health Record (EHR) Implementation and Optimization', 'Workflow Design and Clinical Process Improvement', 'Patient Access, Scheduling, and Revenue Cycle Optimization', 'Quality and Compliance Program Support'],
+          title: 'Clinical & Operational Performance',
+          items: ['EHR Implementation & Optimization', 'Clinical Workflow Design & Improvement', 'Patient Access, Scheduling & Revenue Cycle', 'Quality & Compliance Programs'],
         },
         {
-          title: 'Health Information & Data Management',
-          items: ['Coding, CDI, Compliance Audits, and Advisory', 'Data Governance and Integrity', 'Clinical Data Analytics and Reporting', 'Data Migration and System Integration'],
+          title: 'Health Information & Data',
+          items: ['Coding, CDI, Audits & Advisory', 'Data Integrity & Governance', 'Clinical Analytics & Reporting', 'Data Migration & Systems Integration'],
         },
         {
-          title: 'Digital Health & Technology Enablement',
-          items: ['Cloud Infrastructure and Application Support', 'Cybersecurity and Compliance Risk Management', 'AI and Automation in Clinical and Administrative Workflows', 'Interoperability and Integration Solutions'],
+          title: 'Digital Health & Technology',
+          items: ['Cloud Infrastructure & Application Support', 'Cybersecurity & Compliance Risk', 'AI & Automation for Clinical and Back-Office Work', 'Interoperability & Integration'],
         },
         {
-          title: 'Program Management & Advisory Services',
-          items: ['Project and Change Management', 'Regulatory Readiness and Accreditation Support', 'Strategic Planning and System Optimization', 'Training and End-User Adoption'],
+          title: 'Program Management & Advisory',
+          items: ['Project & Change Management', 'Regulatory & Accreditation Readiness', 'Strategic Planning & System Optimization', 'Training & End-User Adoption'],
         },
       ],
     },
@@ -58,37 +57,33 @@ export default {
       eyebrow: 'Where we work',
       title: 'Areas of Focus',
       intro:
-        'We support clients across the full healthcare ecosystem, providing flexible solutions that enhance outcomes, strengthen systems, and ensure compliance. Our teams bring a blend of clinical, operational, and technical knowledge to deliver meaningful impact where it matters most.',
-      variant: 'image',
+        'We work across the healthcare landscape, combining clinical, operational, and technical knowledge. Our support helps organizations improve outcomes, strengthen systems, and stay compliant.',
+      variant: 'icon',
       columns: 2,
       tone: 'muted',
       items: [
         {
           title: 'Hospitals & Health Systems',
+          icon: 'Hospital',
           body: [
-            'Modernizing healthcare delivery through advanced health IT and mid-revenue cycle solutions. We specialize in optimizing clinical systems, improving care coordination, and driving operational efficiency. Our services include full-scale EHR and ERP implementations, data migration, and complex system integration, ensuring seamless adoption and minimal disruption.',
-            'We also provide M&A technology assessments and consolidation strategies, helping you unify platforms and maintain enterprise-wide adoption during transitions. From immaculate implementations to actionable analytics, we deliver the proficiency needed to improve workflows and patient outcomes.',
+            'We help health systems modernize care delivery through health IT and mid-revenue cycle work. That includes clinical system optimization, better care coordination, and full EHR and ERP implementations, along with data migration and complex integrations planned to limit disruption.',
+            'When organizations merge or consolidate, we assess technology landscapes and help unify platforms while keeping adoption strong across the enterprise. The aim is cleaner workflows and better patient outcomes.',
           ],
-          image: '/images/site/2026-03-hospitals-health-systems.webp',
-          imageAlt: '',
         },
         {
           title: 'Specialty Clinics',
-          text: 'We help specialty practices implement technologies that enhance patient management, automate workflows, and ensure data integrity. Our tailored solutions streamline operations, boost system performance, and maintain compliance with healthcare standards, empowering clinicians to focus on delivering exceptional care.',
-          image: '/images/site/2026-03-specialty-clinics.webp',
-          imageAlt: '',
+          icon: 'Stethoscope',
+          text: 'Specialty practices rely on us to put technology in place that improves patient management, automates routine work, and keeps data accurate. We tailor each engagement so operations run smoothly, systems perform well, and compliance stays intact.',
         },
         {
           title: 'Physician Practices',
-          text: 'We support physician practices of all sizes in modernizing their technology infrastructure and administrative processes. Our solutions improve documentation accuracy, simplify scheduling, and support seamless interoperability. Our experts ensure your teams have the tools and guidance they need to deliver efficient, high-quality patient care.',
-          image: '/images/site/2026-03-physician-practices.webp',
-          imageAlt: '',
+          icon: 'ClipboardCheck',
+          text: 'Practices of every size use our help to update infrastructure and administrative processes. We improve documentation accuracy, simplify scheduling, and support interoperability, giving staff the tools and guidance to deliver efficient, high-quality care.',
         },
         {
           title: 'Health Information Management',
-          text: 'Whether you need targeted coding support, full outsourcing, or strategic advisory services, Oxford delivers solutions that adapt to your needs, accelerate performance, and unlock stronger clinical and financial outcomes. We provide CDI, Registry, External Audits, and Interim leadership – when it comes to Revenue Cycle, we have you covered.',
-          image: '/images/site/2026-03-him.webp',
-          imageAlt: '',
+          icon: 'FileText',
+          text: 'From targeted coding help to fully outsourced programs and advisory work, CIMO Global adapts to what your HIM team needs. We support CDI, registries, external audits, and interim management roles, with a focus on stronger clinical and financial results across the revenue cycle.',
         },
       ],
     },
@@ -98,34 +93,17 @@ export default {
       eyebrow: 'Solutions',
       title: 'Our Solutions',
       intro:
-        'Our Healthcare Solutions are designed to help you deliver high-quality care while meeting the demands of a changing environment. We provide scalable services and delivery models that align with your operational goals and transformation roadmap.',
+        'Our healthcare solutions help you keep care quality high as requirements change. Scalable services and delivery models fit around your operating goals and transformation plans.',
       groups: ['healthcare-information', 'technology-digital'],
     },
     { type: 'serviceModels' },
-    {
-      type: 'leaders',
-      id: 'leadership',
-      eyebrow: 'Leadership',
-      title: 'Leadership',
-      items: [
-        {
-          name: 'Vanessa Whitehead',
-          role: 'Vice President, Healthcare Technology',
-          bio: [
-            'Vanessa leads Oxford’s Healthcare practice, partnering with hospitals, clinics, and healthcare systems to deliver technology and operational solutions that enhance patient access, experience, and financial performance. She works closely with healthcare organizations to align specialized expertise with evolving care delivery needs while supporting modernization across clinical systems, EHR platforms, patient engagement technologies, revenue cycle operations, cybersecurity, and data-driven healthcare environments.',
-            'With extensive experience in healthcare staffing and client relationship management, she is known for her collaborative and consultative approach to delivery. Passionate about improving patient journeys and operational performance, she helps healthcare organizations address workforce challenges, optimize revenue cycle outcomes, and advance more connected, patient-centered care.',
-          ],
-          image: '/images/site/2026-06-vanessa-whitehead-1.webp',
-        },
-      ],
-    },
     { type: 'relatedInsights', tags: ['Healthcare'] },
     {
       type: 'cta',
-      title: 'Let’s Advance the Future of Healthcare Together',
+      title: 'Let’s Improve How Care Gets Delivered',
       body: [
-        'Partner with us to accelerate transformation, enhance patient outcomes, and improve operational efficiency across your healthcare organization.',
-        'Connect with our Healthcare experts today to discuss your next project or technology initiative.',
+        'CIMO Global can help you modernize systems, improve efficiency, and support better patient outcomes.',
+        'Contact our healthcare team to discuss your next project or technology initiative.',
       ],
       primary: { label: 'Get in Touch', to: '/contact/' },
     },
@@ -144,7 +122,7 @@ export default {
     ],
     industries: ['life-sciences', 'public-sector'],
     services: ['staffing-services', 'co-managed-services', 'fully-managed-services'],
-    partners: [],
+    platforms: [],
   },
   insightTags: ['Healthcare'],
 }

@@ -87,7 +87,7 @@ export default {
         },
         {
           title: 'Co-Managed',
-          text: 'Share delivery with us. Your leaders set direction while CIMO Global manages people, cadence, and reporting for agreed workstreams.',
+          text: 'Share delivery with us. Your managers set direction while CIMO Global manages people, cadence, and reporting for agreed workstreams.',
           icon: 'ArrowLeftRight',
           to: '/services/co-managed-services/',
         },

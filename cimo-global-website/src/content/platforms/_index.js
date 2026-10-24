@@ -1,46 +1,65 @@
-// Source: https://www.oxfordcorp.com/ (retrieved 2026-10-24)
-// Oxford's /partners/ URL (https://www.oxfordcorp.com/partners/) has no real content: only an H1
-// "Partners" plus insight listings. This landing page is therefore assembled solely from content
-// that exists elsewhere on oxfordcorp.com:
-//   - hero: the homepage "Trusted Technology Ecosystem" heading and sentence
-//   - logos: the four partner badges shown in that homepage block, linking to each partner page
-//   - cta: title from the site-wide closing band ("Oxford is Committed to Success…"); body sentence
-//     from the CTA on https://www.oxfordcorp.com/partners/sap/
-// No hero image exists in the source block, so none is set.
+// CIMO Global — Platforms. Original copy; structure informed by a reference site.
 export default {
-  slug: 'partners',
-  title: 'Partners',
-  sourceUrl: 'https://www.oxfordcorp.com/',
+  slug: 'platforms',
+  title: 'Platforms',
   seo: {
-    title: 'Partners | Oxford',
+    title: 'Enterprise Platform Expertise | CIMO Global',
     description:
-      'We collaborate with leading enterprise platforms to deliver scalable, integrated solutions that align with your technology strategy.',
+      'CIMO Global practitioners support SAP, Salesforce, AWS, and Workday programs through staffing, co-managed teams, and fully managed delivery.',
   },
   summary:
-    'We collaborate with leading enterprise platforms to deliver scalable, integrated solutions that align with your technology strategy.',
+    'Practitioners with hands-on experience across SAP, Salesforce, AWS, and Workday, available through any of our service models.',
   hero: {
-    eyebrow: 'Partners',
-    title: 'Trusted Technology Ecosystem',
+    eyebrow: 'Platforms',
+    title: 'Platforms',
+    headline: 'Hands-on expertise across the systems that run your business.',
     body: [
-      'We collaborate with leading enterprise platforms to deliver scalable, integrated solutions that align with your technology strategy.',
+      'Enterprise platforms only pay off when the people configuring, integrating, and supporting them know what they are doing. CIMO Global brings practitioners with working knowledge of SAP, Salesforce, AWS, and Workday to programs of every size.',
     ],
+    image: '/images/cimo/index-platforms.webp',
+    imageAlt: 'Engineers reviewing application dashboards on large monitors',
   },
   sections: [
     {
-      type: 'logos',
-      id: 'partners',
+      type: 'cards',
+      id: 'platforms',
+      title: 'Where Our Platform Experience Lies',
+      intro:
+        'Each platform page outlines the modules, capabilities, and roles our practitioners cover, and how we can support your roadmap.',
+      variant: 'icon',
+      columns: 4,
       items: [
-        { name: 'SAP', image: '/images/site/2024-11-sap-converted-302x302-1.webp', to: '/partners/sap/' },
-        { name: 'Salesforce', image: '/images/site/2023-06-salesforce-1.webp', to: '/partners/salesforce/' },
-        { name: 'AWS', image: '/images/site/2024-11-aws.webp', to: '/partners/aws/' },
-        { name: 'Workday', image: '/images/site/2025-09-wday-partners-logo-services-partner-4x.webp', to: '/partners/workday/' },
+        {
+          title: 'SAP',
+          text: 'S/4HANA migrations, ECC support, and functional and technical work across finance, supply chain, HR, and analytics.',
+          icon: 'Database',
+          to: '/platforms/sap/',
+        },
+        {
+          title: 'Salesforce',
+          text: 'CRM implementation, integration, and AI-assisted automation across Sales, Service, Marketing, and industry clouds.',
+          icon: 'Users',
+          to: '/platforms/salesforce/',
+        },
+        {
+          title: 'AWS',
+          text: 'Cloud assessments, migration, DevOps, containers, security architecture, and cost optimization on Amazon Web Services.',
+          icon: 'Cloud',
+          to: '/platforms/aws/',
+        },
+        {
+          title: 'Workday',
+          text: 'Human capital management, financials, planning, and integrations, from initial deployment to ongoing support.',
+          icon: 'Briefcase',
+          to: '/platforms/workday/',
+        },
       ],
     },
     {
       type: 'cta',
-      title: 'Oxford is Committed to Success – Meeting your Objective is our Objective.',
+      title: 'Talk to Us About Your Platform Roadmap',
       body: [
-        'Our expertise, consulting services, and flexible delivery models are designed to help you move faster, reduce risk, and achieve lasting results.',
+        'Whether you are planning a new implementation, stabilizing a live system, or filling a skills gap, our practitioners and flexible service models can help you reduce risk and keep the program moving.',
       ],
       primary: { label: 'Get in Touch', to: '/contact/' },
     },
@@ -49,6 +68,6 @@ export default {
     solutions: [],
     industries: [],
     services: [],
-    partners: ['sap', 'salesforce', 'aws', 'workday'],
+    platforms: ['sap', 'salesforce', 'aws', 'workday'],
   },
 }

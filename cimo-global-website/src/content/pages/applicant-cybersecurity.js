@@ -1,82 +1,87 @@
-// Source: https://www.oxfordcorp.com/hiring-notice-cybersecurity-tips-for-consultants/ (retrieved 2026-10-24)
-// Full text reproduced verbatim (including source wording such as "help protect your from phishing scams").
-// Optional `links` on a block mark inline hyperlinks present on the source.
+// CIMO Global — Recruitment Fraud & Cybersecurity Notice. Original copy; structure informed by a reference site.
 export default {
   slug: 'hiring-notice-cybersecurity-tips-for-consultants',
-  title: 'Applicant Cybersecurity',
-  sourceUrl: 'https://www.oxfordcorp.com/hiring-notice-cybersecurity-tips-for-consultants/',
+  title: 'Recruitment Fraud & Cybersecurity Notice',
   seo: {
-    title: 'Hiring Notice & Cybersecurity Tips for Consultants | Oxford Global Resources',
+    title: 'Recruitment Fraud & Cybersecurity Notice | CIMO Global',
     description:
-      'Rest assured that we understand how critical it is to safeguard sensitive information. Learn our process, what we do, and don’t, ask for',
+      'How to recognize recruitment scams that misuse the CIMO Global name, what we will never ask for, and simple steps to protect your information.',
   },
   summary:
-    'Learn Oxford’s hiring process, what we do — and don’t — ask for, and simple steps to help protect yourself from phishing scams.',
+    'Guidance for candidates on spotting recruitment scams, what CIMO Global will never ask for, and how to keep personal information safe.',
   hero: {
-    title: 'Hiring Notice & Cybersecurity Tips for Consultants',
+    title: 'Recruitment Fraud & Cybersecurity Notice',
   },
   sections: [
     {
       type: 'prose',
-      id: 'hiring-notice',
+      id: 'recruitment-fraud-notice',
       blocks: [
-        { t: 'h', l: 2, x: 'Protecting Your Identity' },
         {
           t: 'p',
-          x: 'Consultant Positions: In our efforts to match you with great opportunities, we will collect in-depth information about you. Besides getting to know your employment history, we also ask for documents and information to verify your identity. Later, if you’re offered employment through us, you’ll need to provide more information to set up direct deposit.',
-        },
-        {
-          t: 'p',
-          x: 'Staff Positions: You will hear from a member of our Corporate Recruiting team via phone or e-mail to schedule a phone screen. Oxford will never extend a job offer without first going through our interview process. Before the hiring stage, you will be directed to complete an online application accessed through a secure portal. If offered employment, the onboarding steps will also be completed using a secure portal.',
-        },
-        {
-          t: 'p',
-          x: 'IMPORTANT NOTE: Oxford will not send you money to purchase additional equipment or ask for your credit card information during the hiring process.',
-        },
-        {
-          t: 'p',
-          x: 'Rest assured that we understand how critical it is to safeguard your sensitive information. Learn Oxford’s process, what we do — and don’t — ask for — so you can understand the steps we take to safeguard your personal information, and help protect your from phishing scams.',
+          x: 'Fraudsters sometimes pose as recruiters or employers to steal money or personal information from job seekers. This notice explains how a genuine CIMO Global recruiting process works, the warning signs of a scam, and what to do if you are unsure about a message that uses our name.',
         },
 
-        { t: 'h', l: 2, x: 'Information We Don’t Ask For' },
-        { t: 'p', x: 'We will never:' },
+        { t: 'h', l: 2, x: 'How Our Recruiting Process Works' },
         {
           t: 'ul',
           items: [
-            'Ask for banking or other financial information as part of the application process.',
-            'Send you money to purchase additional equipment or ask for your credit card information',
-            'Request any additional unique identifiers nor institutional data until your first placement has been directly confirmed with you.',
-            'Ask you to share logins and passwords or other personal information with us (and you should be suspicious of anyone who does).',
+            'You will speak with a member of our team, by phone or video, before any offer is made. We do not make offers based only on a text or chat conversation.',
+            'Our recruiters explain the role, the client or team, and the next steps clearly, and they will answer your questions about the opportunity.',
+            'Identity and employment eligibility checks happen only after you have accepted an offer, and we will explain why each document is needed.',
           ],
         },
 
-        { t: 'h', l: 2, x: 'Tips to Help You Stay Secure Online' },
+        { t: 'h', l: 2, x: 'What CIMO Global Will Never Ask You to Do' },
         {
-          t: 'p',
-          x: 'Unfortunately, some of the biggest risks to your personal data are low-tech: think scammers who’ll call or email you — posing as recruiters and employment agents to get access to your personal information, including bank and/or financial institution information.',
+          t: 'ul',
+          items: [
+            'Pay a fee to apply, interview, receive training, or secure a role.',
+            'Buy equipment, software, or gift cards, or accept money to purchase them on our behalf.',
+            'Deposit a check and send part of the funds back or on to someone else.',
+            'Share bank or credit card details before you have accepted an offer and been formally onboarded.',
+            'Share passwords, one-time codes, or login credentials for any account.',
+            'Install remote-access software on your device so that someone can “help” you.',
+          ],
         },
+
+        { t: 'h', l: 2, x: 'Warning Signs of a Recruitment Scam' },
         {
-          t: 'p',
-          x: 'Being secure online, in your job search and beyond, starts with being smart. If you don’t already, make these three simple steps a habit!',
+          t: 'ul',
+          items: [
+            'An offer arrives without any interview, or the role sounds unusually well paid for very little work.',
+            'Messages come from a personal email account or a domain that does not match the company it claims to represent.',
+            'The contact pressures you to act immediately or keep the conversation secret.',
+            'Communication happens only through messaging apps, with no option to speak by phone or video.',
+            'The message contains spelling errors, vague job details, or links and attachments you did not expect.',
+          ],
         },
+
+        { t: 'h', l: 2, x: 'Simple Steps to Stay Safe Online' },
         {
           t: 'ol',
           items: [
-            'If you don’t trust it, don’t click on it. Phishing scammers often send emails that include links and documents that contain malware or technology that can steal sensitive information, including online sign-in credentials and passwords. Go with your gut, and if you don’t trust it, don’t click on it. And if you’re unsure about an email you’ve received, call your Oxford contact, and they will be able to clarify it for you.',
-            'If someone you don’t know calls or emails you to ask for personal information, such as your bank account, date of birth, or personal identification information, don’t give it to them. Some scammers fake caller ID numbers. If you have even the slightest doubt, contact the organization through official channels and investigate. For anything Oxford related, feel free to contact us.',
-            'Create complicated, unique, difficult-to-crack passwords with a minimum of eight characters (many cybersecurity firms recommend at least 15 or even 20 characters). Never reuse a password and update passwords regularly. Resist the temptation to store your passwords in your browser.',
+            'Pause before you click. Do not open links or attachments in unexpected messages. If something feels off, trust that instinct.',
+            'Verify independently. If someone contacts you claiming to represent CIMO Global, do not reply using the details in the message. Reach us through the contact page on this website to confirm.',
+            'Protect your personal data. Do not share your date of birth, government identification numbers, or financial details with anyone you have not verified.',
+            'Use strong, unique passwords. Choose long passphrases, avoid reusing them across accounts, and turn on multi-factor authentication wherever it is offered.',
+            'Keep your devices updated. Install operating system and browser updates promptly and use reputable security software.',
           ],
-          links: [{ text: 'contact us', to: '/contact/' }],
+          links: [{ text: 'contact page', to: '/contact/' }],
+        },
+
+        { t: 'h', l: 2, x: 'If You Think You Have Been Targeted' },
+        {
+          t: 'p',
+          x: 'Stop responding to the sender and do not send money or information. If you have already shared financial details, contact your bank right away. You may also wish to report the incident to your local consumer protection or law enforcement authority.',
         },
         {
           t: 'p',
-          x: 'For more information about the information we collect about you and how we use it, please refer to our Privacy Policy.',
-          links: [{ text: 'Privacy Policy', to: '/privacy-policy/' }],
-        },
-        {
-          t: 'p',
-          x: 'Questions or comments regarding our Cybersecurity Guidelines may be directed to help_desk@oxfordcorp.com.',
-          links: [{ text: 'help_desk@oxfordcorp.com', to: 'mailto:help_desk@oxfordcorp.com' }],
+          x: 'If the message used the CIMO Global name, please let us know through our contact page so we can look into it. To learn how this website handles personal information, see our Privacy Policy.',
+          links: [
+            { text: 'contact page', to: '/contact/' },
+            { text: 'Privacy Policy', to: '/privacy-policy/' },
+          ],
         },
       ],
     },

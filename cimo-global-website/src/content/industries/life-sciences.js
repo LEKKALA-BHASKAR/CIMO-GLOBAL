@@ -1,29 +1,28 @@
-// Source: https://www.oxfordcorp.com/industries/life-sciences/ (retrieved 2026-10-24)
+// CIMO Global — Life Sciences. Original copy; structure informed by a reference site.
 export default {
   slug: 'life-sciences',
   title: 'Life Sciences',
-  sourceUrl: 'https://www.oxfordcorp.com/industries/life-sciences/',
   seo: {
-    title: 'Life Sciences Consulting & Staffing | Oxford',
+    title: 'Life Sciences Consulting & Talent | CIMO Global',
     description:
-      'Oxford supports pharma, biotech, and medical device teams with clinical, regulatory, quality, and manufacturing consultants who deliver.',
+      'Clinical, regulatory, quality, manufacturing, and digital specialists for pharma, biotech, and medtech teams, from early research to post-market.',
   },
   summary:
-    'We partner with pharmaceutical, biotechnology, and medical technology organizations to deliver the services, expertise, and execution support needed to drive operational excellence across the entire product lifecycle.',
-  icon: '/images/site/2026-01-life_sciences_icon.webp',
+    'CIMO Global gives pharmaceutical, biotech, and medtech organizations the scientific, regulatory, and digital expertise to move products through every lifecycle stage.',
+  iconName: 'Dna',
   cardText:
-    'Supporting pharmaceutical, biotechnology, and medical technology organizations across the full product lifecycle with scientific, regulatory, operational, and digital expertise.',
+    'Scientific, regulatory, quality, and digital expertise for pharma, biotech, and medtech teams, from discovery through post-market.',
   hero: {
     eyebrow: 'Industries',
     title: 'Life Sciences',
-    headline: 'Advancing Innovation Across the Life Sciences Ecosystem',
+    headline: 'Moving Science Forward, From Lab Bench to Patient',
     body: [
-      'The Life Sciences industry is evolving at record speed, with increasing pressure to accelerate development, ensure compliance, and bring life-changing therapies to market faster than ever.',
-      'We partner with pharmaceutical, biotechnology, and medical technology organizations to deliver the services, expertise, and execution support needed to drive operational excellence across the entire product lifecycle.',
-      'We help you streamline research and development, optimize clinical operations, strengthen regulatory readiness, and modernize digital systems, empowering teams to focus on advancing science and improving patient outcomes.',
+      'Life sciences companies are asked to develop faster, document more, and launch into tighter regulatory scrutiny, all at the same time.',
+      'CIMO Global supplies the practitioners and delivery support that pharmaceutical, biotechnology, and medical technology organizations need at each stage of the product lifecycle.',
+      'We help sharpen R&D, run clinical programs efficiently, prepare for inspections and submissions, and update the digital systems behind it all, so your scientists can stay focused on the work that helps patients.',
     ],
-    image: '/images/site/2026-03-life-sciences-2.webp',
-    imageAlt: '',
+    image: '/images/cimo/industry-life-sciences.webp',
+    imageAlt: 'Scientists working with samples in a modern research laboratory',
   },
   sections: [
     {
@@ -32,30 +31,27 @@ export default {
       eyebrow: 'Where we work',
       title: 'Areas of Focus',
       intro:
-        'We support clients across the full Life Sciences value chain, providing flexible expertise that enhances innovation, compliance, and speed to market. Our teams have the scientific, clinical, regulatory, and technical knowledge to deliver measurable impact where it matters most.',
-      variant: 'image',
+        'Our teams work across the life sciences value chain. They combine scientific, clinical, regulatory, and technical depth, and they adapt to the pace and controls of regulated environments.',
+      variant: 'icon',
       columns: 3,
       items: [
         {
           title: 'Pharmaceuticals',
+          icon: 'Pill',
           body: [
-            'The pharmaceutical industry is undergoing extraordinary innovation and rising regulatory expectations. We partner with your organization to support drug development, quality assurance, regulatory compliance, manufacturing, and supply chain efforts, accelerating progress at every stage.',
-            'We bring expertise in R&D optimization, regulatory submission strategy, quality systems implementation, compliance readiness, and digital transformation, helping you stay ahead in an increasingly competitive and highly regulated environment.',
+            'Drug makers face rising expectations from regulators and patients alike. We support development, quality, compliance, manufacturing, and supply chain work so programs keep moving at each milestone.',
+            'Our specialists help refine R&D processes, plan submission strategy, stand up quality systems, prepare for audits, and modernize the technology that supports it.',
           ],
-          image: '/images/site/2023-06-research-scientist-analyzing-a-sample-looking-into-a-microscope-conduc.webp',
-          imageAlt: 'Research scientist looking into a microscope',
         },
         {
           title: 'Biotechnology',
-          text: 'We support biopharmaceutical and emerging biotech organizations from early development through post-market surveillance. Whether advancing complex biologics, scaling manufacturing processes, or navigating evolving regulatory pathways, we deliver the scientific, operational, and digital capabilities needed to strengthen execution and long-term value. Our teams help organizations fast-track breakthroughs and maintain compliance as they grow.',
-          image: '/images/site/2023-06-2.webp',
-          imageAlt: '',
+          icon: 'Dna',
+          text: 'From emerging biotechs to established biopharma, we help teams advance complex biologics, scale up production, and work through changing regulatory pathways. Scientific, operational, and digital specialists join your programs from early development through post-market monitoring, helping you keep momentum and stay compliant as you grow.',
         },
         {
           title: 'Medical Technology',
-          text: 'We partner with medical device and diagnostics companies to support product design, validation, regulatory compliance, and post-market performance. We deliver engineering, quality, and digital solutions that help teams meet global device regulations, scale manufacturing, improve test methodologies, and maintain continuous compliance throughout the device lifecycle. From new product development to PMS modernization, we support every stage of MedTech innovation.',
-          image: '/images/site/2023-09-md.webp',
-          imageAlt: '',
+          icon: 'Activity',
+          text: 'Device and diagnostics makers rely on us for design support, validation, regulatory work, and post-market performance. Our engineering, quality, and digital practitioners help you meet device regulations across markets, scale manufacturing, strengthen test methods, and keep compliance current over the life of each product.',
         },
       ],
     },
@@ -65,57 +61,57 @@ export default {
       eyebrow: 'What we deliver',
       title: 'Our Capabilities',
       intro:
-        'We bring deep scientific, operational, regulatory, and digital expertise across every stage of the Life Sciences lifecycle. Whether you need targeted expertise or a fully assembled project team, our specialists help accelerate innovation, ensure compliance, and deliver measurable results.',
+        'Bring in one expert or a fully staffed project team. Either way, our practitioners cover the scientific, operational, regulatory, and digital work that life sciences programs depend on.',
       columns: 3,
       tone: 'muted',
       groups: [
         {
           title: 'Clinical Operations & Biometrics',
-          items: ['Clinical Operations', 'Biometrics & Data Management', 'Medical Writing', 'Bioinformatics', 'Medical Affairs', 'Statistical Programming', 'Data Visualization'],
+          items: ['Clinical Trial Operations', 'Biostatistics & Data Management', 'Medical & Regulatory Writing', 'Bioinformatics', 'Medical Affairs Support', 'Statistical Programming', 'Clinical Data Visualization'],
         },
         {
           title: 'Research & Development',
-          items: ['Analytical Chemistry', 'Product Development', 'Technical Transfer & Scale-Up', 'Design Specification Development/Review', 'Mechanical & Electrical Engineering', 'SOP Creation', 'Process Development'],
+          items: ['Analytical Chemistry', 'Product Development', 'Tech Transfer & Scale-Up', 'Design Specification Authoring & Review', 'Mechanical & Electrical Engineering', 'SOP Development', 'Process Development'],
         },
         {
           title: 'Regulatory Affairs',
-          items: ['EU MDR & IVDR Compliance', 'International Submissions', 'Post-Market Support', 'Regulatory Strategy & Global Standards', 'International Standards Alignment', 'Risk Assessment', 'QMS Transformation'],
+          items: ['EU MDR & IVDR Readiness', 'Global Submissions', 'Post-Market Regulatory Support', 'Regulatory Strategy', 'Alignment With International Standards', 'Risk Assessment', 'QMS Modernization'],
         },
         {
           title: 'Manufacturing & Process Validation',
-          items: ['Process & Equipment Validation', 'Technology Transfer', 'Commissioning, Qualification & Validation (CQV)', 'Manufacturing Operations', 'Test Method Validation', 'Cleaning Validation'],
+          items: ['Process & Equipment Validation', 'Technology Transfer', 'Commissioning, Qualification & Validation (CQV)', 'Manufacturing Operations Support', 'Test Method Validation', 'Cleaning Validation'],
         },
         {
           title: 'Digital Manufacturing',
-          items: ['MES Implementation & Optimization', 'Manufacturing Systems Integration', 'Automation & Robotics', 'Digital Twin for Production', 'Real-Time Plant Monitoring', 'Smart Factory & Industry 4.0', 'IoT & Equipment Connectivity', 'Advanced Process Control'],
+          items: ['MES Deployment & Tuning', 'Manufacturing Systems Integration', 'Automation & Robotics', 'Production Digital Twins', 'Live Plant Monitoring', 'Smart Factory & Industry 4.0 Programs', 'Equipment Connectivity & IoT', 'Advanced Process Control'],
         },
         {
           title: 'Quality Assurance & Quality Control',
-          items: ['Risk Assessment & Compliance', 'Investigation & CAPA', 'Product & Microbiology Testing', 'Stability Studies', 'Non-Conformance Management', 'Post-Market CAPA'],
+          items: ['Compliance & Risk Assessment', 'Investigations & CAPA', 'Product & Microbiology Testing', 'Stability Programs', 'Nonconformance Management', 'Post-Market CAPA'],
         },
         {
-          title: 'Post-Market Surveillance & Risk Management',
-          items: ['Complaint Management', 'Audit & Inspection Readiness', 'Risk Mitigation & Remediation', 'Surveillance & Reporting', 'Corrective Actions', 'Supplier Audits', 'Regulatory Readiness'],
+          title: 'Post-Market Surveillance & Risk',
+          items: ['Complaint Handling', 'Audit & Inspection Preparation', 'Risk Mitigation & Remediation', 'Surveillance Reporting', 'Corrective Action Programs', 'Supplier Audits', 'Regulatory Readiness Reviews'],
         },
         {
           title: 'Data Management & Bioinformatics',
-          items: ['Data Governance & Integrity', 'Clinical Data Management', 'Bioinformatics Platforms', 'Reporting & Analytics', 'Data Migration', 'Validation Scripts'],
+          items: ['Data Integrity & Governance', 'Clinical Data Management', 'Bioinformatics Platforms', 'Analytics & Reporting', 'Data Migration', 'Validation Scripting'],
         },
         {
           title: 'Enterprise Applications',
-          items: ['SAP', 'Oracle', 'Workday', 'Dynamics 365', 'JD Edwards', 'Infor', 'NetSuite', 'Salesforce (SFDC)', 'PeopleSoft'],
+          items: ['SAP', 'Oracle', 'Workday', 'Microsoft Dynamics 365', 'JD Edwards', 'Infor', 'NetSuite', 'Salesforce', 'PeopleSoft'],
         },
         {
-          title: 'Artificial Intelligence & Automation',
-          items: ['Machine Learning & Predictive Analytics', 'Robotics & Intelligent Automation', 'Computer Vision', 'Natural Language Processing (NLP)', 'Digital Twin', 'Operational Agility'],
+          title: 'AI & Automation',
+          items: ['Machine Learning & Predictive Models', 'Intelligent Automation & Robotics', 'Computer Vision', 'Natural Language Processing', 'Digital Twins', 'Operational Agility Programs'],
         },
         {
-          title: 'Cloud Technology & Infrastructure',
+          title: 'Cloud & Infrastructure',
           items: ['AWS', 'Microsoft Azure', 'Google Cloud', 'Oracle Cloud', 'IBM Cloud', 'Hybrid Cloud Integration', 'Infrastructure Optimization'],
         },
         {
           title: 'Cybersecurity & Data Integrity',
-          items: ['Secure Architecture', 'Endpoint Security', 'Threat Modeling', 'Network & Cloud Security', 'Encryption', 'IoT Security', 'Data Privacy'],
+          items: ['Secure Architecture Design', 'Endpoint Protection', 'Threat Modeling', 'Network & Cloud Security', 'Encryption', 'Connected Device Security', 'Data Privacy'],
         },
       ],
     },
@@ -125,43 +121,17 @@ export default {
       eyebrow: 'Solutions',
       title: 'Our Solutions',
       intro:
-        'We deliver industry-specific solutions that help Life Sciences organizations stay compliant, efficient, and innovative. We combine scientific, regulatory, operational, and digital expertise to support success across every stage of the lifecycle.',
+        'Our solutions are built for regulated product companies. They combine scientific, regulatory, operational, and digital skills to keep programs compliant, efficient, and moving.',
       groups: ['science-technology', 'technology-digital', 'operational-transformation'],
     },
     { type: 'serviceModels' },
-    {
-      type: 'leaders',
-      id: 'leadership',
-      eyebrow: 'Leadership',
-      title: 'Leadership Team',
-      items: [
-        {
-          name: 'Brandon Olson',
-          role: 'Senior Vice President, Global Life Sciences',
-          bio: [
-            'Brandon leads Oxford’s Life Sciences practice, partnering with Pharmaceutical, Biotechnology, and MedTech organizations to deliver strategic consulting, project-based solutions, and specialized workforce support across the full product lifecycle. He works closely with clients to strengthen operational performance, regulatory readiness, quality systems, compliance, technology enablement, and innovation initiatives in complex, highly regulated environments.',
-            'Since joining Oxford in 2011, Brandon has built a strong reputation for helping organizations translate business priorities into measurable execution through high-performing teams, tailored delivery models, and long-term partnership alignment. His experience spans quality, compliance, regulatory strategy, operational execution, digital transformation, and workforce strategy across the Life Sciences industry. He holds an MBA from the University of Wisconsin, Madison and is known for helping clients align strategy, talent, and execution to support long-term business success.',
-          ],
-          image: '/images/site/2026-06-brandon-olson-2.webp',
-        },
-        {
-          name: 'Dana Schliebner',
-          role: 'Vice President, Life Sciences North America',
-          bio: [
-            'Dana leads Oxford’s Life Sciences practice across North America, partnering with senior executives in Pharmaceutical, Biotechnology, and MedTech organizations to help bridge the gap between strategy and execution. She works closely with clients to address complex business challenges, navigate evolving workforce and capability demands, and accelerate critical initiatives across highly regulated environments.',
-            'With more than 20 years of experience supporting life sciences organizations, she brings deep industry insight and a strong understanding of the operational, regulatory, and talent challenges shaping the market. Known for her collaborative and consultative approach, she helps organizations align specialized expertise with business priorities to drive innovation, growth, and long-term performance.',
-          ],
-          image: '/images/site/2026-06-dana-2.webp',
-        },
-      ],
-    },
     { type: 'relatedInsights', tags: ['Life Sciences'] },
     {
       type: 'cta',
-      title: 'Let’s Shape the Future of Life Sciences Together',
+      title: 'Let’s Talk About Your Next Life Sciences Program',
       body: [
-        'Partner with us to accelerate innovation, ensure compliance, and deliver meaningful impact across your Life Sciences organization.',
-        'Connect with our experts today to discuss your next project or technology initiative.',
+        'Whether you are preparing a submission, scaling a process, or modernizing quality systems, CIMO Global can help you plan and deliver it.',
+        'Reach out to start a conversation with our life sciences team.',
       ],
       primary: { label: 'Get in Touch', to: '/contact/' },
     },
@@ -185,7 +155,7 @@ export default {
     ],
     industries: ['healthcare', 'consumer-industrial'],
     services: ['staffing-services', 'co-managed-services', 'fully-managed-services'],
-    partners: ['sap', 'workday', 'salesforce', 'aws'],
+    platforms: ['sap', 'workday', 'salesforce', 'aws'],
   },
   insightTags: ['Life Sciences'],
 }

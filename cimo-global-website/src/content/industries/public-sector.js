@@ -1,28 +1,27 @@
-// Source: https://www.oxfordcorp.com/industries/public-sector/ (retrieved 2026-10-24)
+// CIMO Global — Public Sector. Original copy; structure informed by a reference site.
 export default {
   slug: 'public-sector',
   title: 'Public Sector',
-  sourceUrl: 'https://www.oxfordcorp.com/industries/public-sector/',
   seo: {
-    title: 'Public Sector Consulting & Services | Oxford',
+    title: 'Public Sector & Higher Ed Consulting | CIMO Global',
     description:
-      'Oxford supports universities, state and local agencies, and public institutions with consulting, operational, and technology expertise.',
+      'Consulting, technology, and program support that helps universities, state and local agencies, and public institutions modernize and serve better.',
   },
   summary:
-    'We partner with state and local governments, colleges, universities, and publicly funded organizations to deliver the expertise and structured service models needed to improve outcomes efficiently and responsibly.',
-  icon: '/images/site/2026-01-public_sector_icon.webp',
+    'CIMO Global works with state and local governments, colleges, universities, and publicly funded organizations to improve outcomes efficiently and responsibly.',
+  iconName: 'GraduationCap',
   cardText:
-    'Helping colleges, universities, and public institutions enhance operations, modernize systems, and strengthen service delivery through scalable consulting and technology services.',
+    'Operations, systems modernization, and service delivery support for colleges, universities, and public institutions.',
   hero: {
     eyebrow: 'Industries',
     title: 'Public Sector',
-    headline: 'Helping Public Institutions Deliver Impact Through Expertise and Scalable Services',
+    headline: 'Helping Public Institutions Serve Their Communities Better',
     body: [
-      'Public sector organizations face increasing pressure to modernize systems, enhance service delivery, strengthen operational performance, and manage tight budgets – all while serving diverse stakeholders with evolving expectations.',
-      'We partner with state and local governments, colleges, universities, and publicly funded organizations to deliver the expertise and structured service models needed to improve outcomes efficiently and responsibly. We help public institutions strengthen operations, upgrade critical systems, improve data integrity, and support mission-driven programs across education, administration, and community services.',
+      'Public institutions are expected to modernize systems, improve services, and run efficiently on limited budgets, while answering to many stakeholders with different needs.',
+      'CIMO Global supports state and local governments, colleges, universities, and publicly funded organizations with the expertise and structured service models to deliver results responsibly. We help strengthen operations, upgrade core systems, improve data quality, and support programs in education, administration, and community services.',
     ],
-    image: '/images/site/2026-03-public-sector-2.webp',
-    imageAlt: '',
+    image: '/images/cimo/industry-public-sector.webp',
+    imageAlt: 'Students walking across a university campus',
   },
   sections: [
     {
@@ -31,27 +30,25 @@ export default {
       eyebrow: 'Where we work',
       title: 'Areas of Focus',
       intro:
-        'We support clients across key sectors, offering flexible services that improve operations, modernize infrastructure, and enhance service delivery. Our teams combine operational insight, technical capability, and public sector understanding to create meaningful impact.',
-      variant: 'image',
+        'Our teams combine operating insight, technical skill, and an understanding of how public institutions work. We help improve operations, modernize infrastructure, and deliver better services.',
+      variant: 'icon',
       columns: 2,
       items: [
         {
           title: 'Colleges & Universities',
+          icon: 'GraduationCap',
           body: [
-            'We partner with higher education institutions to modernize administrative systems, improve student and faculty experiences, and support large-scale transformation initiatives. We help universities optimize technology ecosystems, enhance data management, strengthen cybersecurity, and improve operational workflows across enrollment, financial aid, academic systems, and student services.',
-            'With deep experience across education and government programs, we ensure low-risk, on-time delivery of services that balance innovation with budget constraints.',
+            'We help colleges and universities update administrative systems, improve the experience for students and faculty, and carry out large transformation programs. Our work spans technology planning, data management, cybersecurity, and workflows for enrollment, financial aid, academics, and student services.',
+            'Our education and public program experience lets us deliver on time and with low risk, balancing new capabilities against budget realities.',
           ],
-          image: '/images/site/2026-03-colleges-universities.webp',
-          imageAlt: '',
         },
         {
-          title: 'Municipalities, Public Agencies & Community Services',
+          title: 'Municipalities, Agencies & Community Services',
+          icon: 'Building2',
           body: [
-            'We support a wide range of public sector entities, including cities and townships, public school systems, municipal authorities, community service agencies, transportation departments, and public health organizations.',
-            'We help these institutions modernize core systems, improve service delivery, enhance compliance, and strengthen day-to-day operations. From digital readiness and infrastructure support to operational improvements and citizen-facing service enhancements, we deliver solutions designed for transparency, accountability, and measurable results.',
+            'We support cities and townships, public school systems, municipal authorities, community service agencies, transportation departments, and public health organizations.',
+            'These institutions use our help to modernize core systems, improve services, meet compliance requirements, and run daily operations more smoothly. From digital readiness and infrastructure to resident-facing service improvements, our work is built for transparency and accountability.',
           ],
-          image: '/images/site/2026-03-hospitals-health-systems-1.webp',
-          imageAlt: '',
         },
       ],
     },
@@ -61,33 +58,33 @@ export default {
       eyebrow: 'What we deliver',
       title: 'Our Capabilities',
       intro:
-        'Oxford provides multidisciplinary expertise that supports operational efficiency, digital modernization, and program success across public institutions.',
+        'Our multidisciplinary teams help public institutions run more efficiently, modernize digital systems, and deliver programs successfully.',
       columns: 3,
       tone: 'muted',
       groups: [
         {
           title: 'Administrative & Financial Transformation',
-          items: ['Business Process Improvement and Workflow Redesign', 'Finance, HR, and Administrative System Support', 'Reporting, Analytics, and Compliance Enablement'],
+          items: ['Process Improvement & Workflow Redesign', 'Finance, HR & Administrative Systems', 'Reporting, Analytics & Compliance'],
         },
         {
           title: 'Enterprise Applications & Modernization',
-          items: ['ERP, HCM, SIS, and CRM Implementation and Optimization', 'Cloud Transformation and Legacy System Modernization', 'Application Integration and Ongoing Support'],
+          items: ['ERP, HCM, SIS & CRM Implementation and Tuning', 'Cloud Migration & Legacy Modernization', 'Application Integration & Ongoing Support'],
         },
         {
-          title: 'Data, Reporting, & Governance',
-          items: ['Data Governance, Quality, and Security', 'Reporting and Analytics for Institutional Decision-Making', 'Data Migration, Consolidation, and Access Management'],
+          title: 'Data, Reporting & Governance',
+          items: ['Data Quality, Security & Governance', 'Institutional Analytics & Decision Support', 'Data Migration, Consolidation & Access Control'],
         },
         {
           title: 'Program & Project Delivery',
-          items: ['PMO Setup, Governance, and Execution Support', 'Resource Planning and Large-Scale Program Delivery', 'Change Management, Training, and User Adoption'],
+          items: ['PMO Setup, Governance & Execution', 'Resource Planning for Large Programs', 'Change Management, Training & Adoption'],
         },
         {
           title: 'IT Infrastructure & Campus Technology',
-          items: ['Network, Infrastructure, and Cloud Support', 'Smart Campus and Digital Experience Initiatives', 'Physical and IT Security Systems Support'],
+          items: ['Network, Infrastructure & Cloud Support', 'Smart Campus & Digital Experience Projects', 'Physical & IT Security Systems'],
         },
         {
-          title: 'Student & Citizen Systems Enablement',
-          items: ['Student Lifecycle Systems (Admissions, Records, Financial Aid)', 'Case Management and Citizen Service Platforms (State & Local)', 'Data Accuracy, Reporting, and Regulatory Compliance'],
+          title: 'Student & Resident Systems',
+          items: ['Student Lifecycle Systems (Admissions, Records, Financial Aid)', 'Case Management & Resident Service Platforms', 'Data Accuracy, Reporting & Regulatory Compliance'],
         },
       ],
     },
@@ -97,34 +94,17 @@ export default {
       eyebrow: 'Solutions',
       title: 'Our Solutions',
       intro:
-        'Oxford’s Public Sector Solutions help organizations deliver efficient, reliable, and community-focused services. Our service models are designed to support operational improvement, modernization, and program execution.',
+        'Our public sector solutions help institutions deliver dependable, community-focused services. Each service model supports better operations, modernization, and program execution.',
       groups: ['technology-digital', 'operational-transformation', 'product-innovation'],
     },
     { type: 'serviceModels' },
-    {
-      type: 'leaders',
-      id: 'leadership',
-      eyebrow: 'Leadership',
-      title: 'Leadership',
-      items: [
-        {
-          name: 'Conor Donoghue',
-          role: 'Vice President, Public Sector North America',
-          bio: [
-            'Conor leads Oxford’s Public Sector practice, partnering with higher education institutions, public agencies, and regulated organizations to support modernization, operational improvement, and large-scale transformation initiatives. He works closely with executive stakeholders to align specialized expertise and delivery solutions with evolving operational, compliance, and technology priorities.',
-            'With deep experience supporting public sector procurement environments, ERP modernization programs, and enterprise transformation initiatives, he helps organizations navigate complexity while improving execution and reducing delivery risk. Known for his consultative leadership style and disciplined operational approach, he helps public institutions implement practical, scalable solutions that support long-term operational and community impact.',
-          ],
-          image: '/images/site/2026-05-conor-donoghue.webp',
-        },
-      ],
-    },
     { type: 'relatedInsights', tags: ['Public Sector'] },
     {
       type: 'cta',
-      title: 'Let’s Strengthen Public Institutions Together',
+      title: 'Let’s Strengthen Public Services Together',
       body: [
-        'Partner with Oxford to modernize systems, improve operations, and enhance service delivery.',
-        'Connect with our Public Sector experts today to discuss your next project or initiative.',
+        'CIMO Global can help your institution modernize systems, improve operations, and deliver better services.',
+        'Contact our public sector team to discuss your next project or initiative.',
       ],
       primary: { label: 'Get in Touch', to: '/contact/' },
     },
@@ -144,7 +124,7 @@ export default {
     ],
     industries: ['government', 'healthcare'],
     services: ['staffing-services', 'co-managed-services', 'fully-managed-services'],
-    partners: [],
+    platforms: [],
   },
   insightTags: ['Public Sector'],
 }
