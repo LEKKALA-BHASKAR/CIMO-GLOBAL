@@ -1,0 +1,709 @@
+{
+ "solutions": {
+  "artificial-intelligence": {
+   "path": "/solutions/artificial-intelligence/",
+   "slug": "artificial-intelligence",
+   "title": "Artificial Intelligence",
+   "summary": "AI strategy, governance, readiness, pilot delivery, and adoption programs that move AI from interest to everyday use and measurable business value.",
+   "group": "technology-digital",
+   "seo": {
+    "title": "AI Consulting & Implementation Services | Oxford",
+    "description": "Accelerate AI adoption with strategy, governance, and scalable delivery. Oxford turns enterprise AI into measurable business value."
+   },
+   "insightTags": [
+    "Technologies"
+   ],
+   "heroImage": "/images/site/2026-03-ai.webp",
+   "headline": "Accelerate AI Adoption That Delivers Business Value"
+  },
+  "clinical-operations": {
+   "path": "/solutions/clinical-operations/",
+   "slug": "clinical-operations",
+   "title": "Clinical Operations",
+   "summary": "We help life sciences organizations plan and execute clinical trials with confidence, improving operating models and oversight so studies remain compliant, efficient, and review-ready.",
+   "group": "science-technology",
+   "seo": {
+    "title": "Clinical Operations Services & Staffing | Oxford",
+    "description": "Scale clinical trials with study start-up, monitoring, systems, and regulatory readiness support from Oxford clinical operations experts."
+   },
+   "insightTags": [
+    "Life Sciences"
+   ],
+   "heroImage": "/images/site/2026-04-clinical-operation-1.webp",
+   "headline": "Delivering Disciplined, Scalable Clinical Operations"
+  },
+  "cloud": {
+   "path": "/solutions/cloud/",
+   "slug": "cloud",
+   "title": "Cloud",
+   "summary": "Cloud strategy, migration, optimization, FinOps, and governance that turn cloud into a well-managed business capability delivering sustained performance and value.",
+   "group": "technology-digital",
+   "seo": {
+    "title": "Cloud Solutions | Oxford Global Resources",
+    "description": "Optimize cloud performance, cost, and scalability. We deliver cloud strategy, migration, and FinOps solutions that drive measurable business value."
+   },
+   "insightTags": [
+    "Technologies",
+    "AWS"
+   ],
+   "heroImage": "/images/site/2026-04-cloud-5.webp",
+   "headline": "Accelerate Cloud Optimization for Performance, Cost Control, and Scale"
+  },
+  "cybersecurity": {
+   "path": "/solutions/cybersecurity/",
+   "slug": "cybersecurity",
+   "title": "Cybersecurity",
+   "summary": "Security strategy, governance, architecture, identity, and threat protection programs aligned to business risk and transformation priorities.",
+   "group": "technology-digital",
+   "seo": {
+    "title": "Cybersecurity Consulting Services | Oxford",
+    "description": "Reduce risk with cybersecurity strategy, governance, identity, and threat protection. Oxford builds resilience with senior practitioners."
+   },
+   "insightTags": [
+    "Technologies"
+   ],
+   "heroImage": "/images/site/2026-03-cybersecurity.webp",
+   "headline": "Protect Your Business with Modern and Resilient Cybersecurity Solutions"
+  },
+  "data-center-mission-critical-solutions": {
+   "path": "/solutions/data-center-mission-critical-solutions/",
+   "slug": "data-center-mission-critical-solutions",
+   "title": "Data Center & Mission-Critical Solutions",
+   "summary": "Engineering and construction, energy and power, and IT and network expertise to plan, build, commission, and operate data center and mission-critical infrastructure.",
+   "group": "technology-digital",
+   "seo": {
+    "title": "Data Center & Mission-Critical Services | Oxford",
+    "description": "Engineering, energy, and IT expertise for data center and mission-critical infrastructure, through staffing, co-managed, or managed models."
+   },
+   "insightTags": [
+    "Technologies",
+    "Energy"
+   ],
+   "heroImage": "/images/site/2026-08-data-centers-1.webp",
+   "headline": "Deliver Mission-Critical Data Center Infrastructure That Performs, End to End"
+  },
+  "digital-operations-manufacturing": {
+   "path": "/solutions/digital-operations-manufacturing/",
+   "slug": "digital-operations-manufacturing",
+   "title": "Digital Operations & Manufacturing",
+   "summary": "Operational technology modernization that connects industrial systems with IT, cloud platforms, and enterprise data to improve performance, reduce risk, and enable real-time decisions.",
+   "group": "technology-digital",
+   "seo": {
+    "title": "Digital Operations & Manufacturing Solutions | Oxford",
+    "description": "Connect IT and OT to improve performance, safety, and visibility. Our Digital Operations & Manufacturing solutions provide expert support for Industry 4.0."
+   },
+   "insightTags": [
+    "Technologies",
+    "Consumer & Industrial"
+   ],
+   "heroImage": "/images/site/2026-04-dxot-3.webp",
+   "headline": "Connect, Modernize, and Strengthen Your Digital Operations Ecosystem"
+  },
+  "enterprise-applications": {
+   "path": "/solutions/enterprise-applications/",
+   "slug": "enterprise-applications",
+   "title": "Enterprise Applications",
+   "summary": "Enhancement, modernization, integration, and independent assurance for ERP, CRM, HRIS, supply chain, and other core enterprise applications.",
+   "group": "technology-digital",
+   "seo": {
+    "title": "Enterprise Applications Solutions | Modernize & Scale",
+    "description": "Modernize enterprise applications to improve integration, scalability, and performance. Drive smarter decisions with ERP, CRM, cloud, and data solutions."
+   },
+   "insightTags": [
+    "Technologies"
+   ],
+   "heroImage": "/images/site/2026-04-enterprise-applications-2.webp",
+   "headline": "Modernize Your Core Systems to Build a Smarter, More Scalable Business"
+  },
+  "field-service-automation": {
+   "path": "/solutions/field-service-automation/",
+   "slug": "field-service-automation",
+   "title": "Field Service & Automation",
+   "summary": "Connected, data-driven field service operations that integrate people, processes, and technology to improve service quality, asset reliability, and customer experience.",
+   "group": "operational-transformation",
+   "seo": {
+    "title": "Field Service & Automation | Optimize Field Operations",
+    "description": "Modernize field service with FSA solutions. Improve scheduling, asset visibility, and workflows to boost efficiency, service quality, and customer experience."
+   },
+   "insightTags": [
+    "Consumer & Industrial",
+    "Energy"
+   ],
+   "heroImage": "/images/site/2026-04-field-service-automation-4.webp",
+   "headline": "Transform Field Operations Through Connected, Intelligent Service Delivery"
+  },
+  "health-information-management": {
+   "path": "/solutions/health-information-management/",
+   "slug": "health-information-management",
+   "title": "Health Information Management",
+   "summary": "HIM coding, audits, outsourcing, education, advisory, and interim leadership that strengthen coding accuracy, compliance, and revenue integrity for healthcare organizations.",
+   "group": "healthcare-information",
+   "seo": {
+    "title": "Health Information Management | HIM & Coding Services",
+    "description": "Optimize HIM with expert coding, audits, and outsourcing. Improve compliance, revenue integrity, and data accuracy for stronger healthcare performance."
+   },
+   "insightTags": [
+    "Healthcare"
+   ],
+   "heroImage": "/images/site/2026-04-him-2.webp",
+   "headline": "Modernizing HIM for Accuracy, Compliance, and Scalable Growth"
+  },
+  "health-information-technology": {
+   "path": "/solutions/health-information-technology/",
+   "slug": "health-information-technology",
+   "title": "Health Information Technology",
+   "summary": "Modernized health information systems, improved data quality, and streamlined clinical and administrative workflows that support secure, accurate, and accessible health information across the care continuum.",
+   "group": "healthcare-information",
+   "seo": {
+    "title": "Health IT Solutions | EHR, Data & Workflow Optimization",
+    "description": "Modernize health IT systems, improve EHR performance, and enhance data quality. Streamline workflows, strengthen security, and enable better patient care."
+   },
+   "insightTags": [
+    "Healthcare"
+   ],
+   "heroImage": "/images/site/2026-04-hit.webp",
+   "headline": "Strengthen Health Data, Systems, and Workflows for Better Care and Operational Performance"
+  },
+  "iot-consulting-services": {
+   "path": "/solutions/iot-consulting-services/",
+   "slug": "iot-consulting-services",
+   "title": "IoT Consulting Services",
+   "summary": "Experienced IoT consultants who design, develop, and deploy connected products and platforms, from embedded systems and hardware to cloud, data intelligence, and security.",
+   "group": "technology-digital",
+   "seo": {
+    "title": "IoT Consulting Services | End-to-End IoT Solutions",
+    "description": "Accelerate your IoT strategy with expert consultants from Oxford. From embedded systems to AI integration, we deliver secure, scalable IoT solutions."
+   },
+   "insightTags": [
+    "Technologies"
+   ],
+   "heroImage": "/images/site/2025-06-iot-1.webp",
+   "headline": "Expert IoT Consultants to Power Your Connected Future"
+  },
+  "laboratory-services": {
+   "path": "/solutions/laboratory-services/",
+   "slug": "laboratory-services",
+   "title": "Laboratory Services",
+   "summary": "Skilled scientific professionals and targeted lab services, with expertise in LIMS, laboratory automation, and quality assurance, that help labs remain audit-ready, productive, and resilient in highly regulated, data-driven environments.",
+   "group": "science-technology",
+   "region": "International (EN) site",
+   "seo": {
+    "title": "Laboratory Services | LIMS, QA & Lab Staffing Solutions",
+    "description": "Optimize lab operations with LIMS, QA, and staffing solutions. Improve compliance, data integrity, and efficiency in regulated laboratory environments."
+   },
+   "insightTags": [
+    "Life Sciences"
+   ],
+   "heroImage": "/images/site/2026-04-lab-services.webp",
+   "headline": "Specialized End-to-End Lab Solutions That Keep Your Laboratory Environment Moving Forward"
+  },
+  "manufacturing-operations": {
+   "path": "/solutions/manufacturing-operations/",
+   "slug": "manufacturing-operations",
+   "title": "Manufacturing & Operations",
+   "summary": "We help life sciences organizations strengthen manufacturing and operational models that improve process control, inspection readiness, and performance from scale-up through commercial production.",
+   "group": "science-technology",
+   "seo": {
+    "title": "Life Sciences Manufacturing & Operations | Oxford",
+    "description": "Improve manufacturing performance, compliance, and scalability with operational excellence, quality integration, and inspection readiness."
+   },
+   "insightTags": [
+    "Life Sciences"
+   ],
+   "heroImage": "/images/site/2026-04-manufacturing-operations.webp",
+   "headline": "Strengthening Manufacturing Performance, Compliance, and Operational Control"
+  },
+  "organizational-change-management": {
+   "path": "/solutions/organizational-change-management/",
+   "slug": "organizational-change-management",
+   "title": "Organizational Change Management",
+   "summary": "Adaptive, adoption-driven Organizational Change Management that scales to the scope, pace, and risk of each initiative, aligning stakeholders, communication, enablement, and training to real business needs.",
+   "group": "operational-transformation",
+   "seo": {
+    "title": "Organizational Change Management | Drive Adoption",
+    "description": "Drive successful transformation with adaptive OCM. Improve adoption, reduce resistance, and align stakeholders through tailored change management strategies."
+   },
+   "insightTags": [
+    "Business Services"
+   ],
+   "heroImage": "/images/site/2025-10-ocm-whitepaper-1.webp",
+   "headline": "Enable Successful Transformation Through Adaptive, Adoption-Driven Change"
+  },
+  "post-market-surveillance": {
+   "path": "/solutions/post-market-surveillance/",
+   "slug": "post-market-surveillance",
+   "title": "Post-Market Surveillance",
+   "summary": "We help life sciences organizations design and operate inspection-ready surveillance programs that support ongoing safety monitoring, regulatory reporting, product improvements, and risk management across the product lifecycle.",
+   "group": "science-technology",
+   "seo": {
+    "title": "Post-Market Surveillance Services | Oxford",
+    "description": "Strengthen vigilance, CAPA, and quality alignment with structured post-market surveillance support for life sciences organizations."
+   },
+   "insightTags": [
+    "Life Sciences"
+   ],
+   "heroImage": "/images/site/2026-04-post-market-surveillance-3.webp",
+   "headline": "Strengthening Safety, Compliance, and Control Across the Product Lifecycle"
+  },
+  "product-and-software-development-testing": {
+   "path": "/solutions/product-and-software-development-testing/",
+   "slug": "product-and-software-development-testing",
+   "title": "Product and Software Development & Testing",
+   "summary": "End-to-end product and software delivery, from concept and design through development, testing, and launch, integrating engineering, quality assurance, and compliance-focused testing.",
+   "group": "product-innovation",
+   "seo": {
+    "title": "Software Development & QA Testing Services | Oxford",
+    "description": "Design, build, and test high-quality software and products with scalable engineering, QA, and compliance-driven delivery from Oxford."
+   },
+   "insightTags": [
+    "Technologies"
+   ],
+   "heroImage": "/images/site/2026-04-software-development.webp",
+   "headline": "Accelerate Innovation and Build High-Quality Products with Scalable Development and Testing Solutions"
+  },
+  "product-development": {
+   "path": "/solutions/product-development/",
+   "slug": "product-development",
+   "title": "Product Development",
+   "summary": "We help life sciences organizations strengthen product development models that support timely progress, regulatory alignment, and consistent quality from early development through commercialization.",
+   "group": "science-technology",
+   "seo": {
+    "title": "Life Sciences Product Development Services | Oxford",
+    "description": "Advance product development with design control, risk management, governance, and regulatory readiness support from Oxford specialists."
+   },
+   "insightTags": [
+    "Life Sciences"
+   ],
+   "heroImage": "/images/site/2026-05-product-development-banner.webp",
+   "headline": "Advancing Life Sciences Products"
+  },
+  "regulatory-compliance": {
+   "path": "/solutions/regulatory-compliance/",
+   "slug": "regulatory-compliance",
+   "title": "Regulatory & Compliance",
+   "summary": "We help life sciences organizations design, strengthen, and operate regulatory and quality frameworks that support product safety and effectiveness, reduce risk, and enable progress across development, manufacturing, and post-market activities.",
+   "group": "science-technology",
+   "seo": {
+    "title": "Life Sciences Regulatory & Compliance Services | Oxford",
+    "description": "Strengthen compliance across the product lifecycle with regulatory strategy, quality systems, audit readiness, and risk management support."
+   },
+   "insightTags": [
+    "Life Sciences"
+   ],
+   "heroImage": "/images/site/2026-04-regulatory-and-compliance.webp",
+   "headline": "Building Confidence Across Regulatory and Quality Obligations"
+  },
+  "technology-infrastructure": {
+   "path": "/solutions/technology-infrastructure/",
+   "slug": "technology-infrastructure",
+   "title": "Technology Infrastructure",
+   "summary": "Infrastructure modernization across hybrid and multi-cloud environments, networks, data centers, and operations that reduces complexity and improves performance and resilience.",
+   "group": "technology-digital",
+   "seo": {
+    "title": "Technology Infrastructure Solutions | Cloud & Network",
+    "description": "Modernize IT infrastructure with cloud, network, and security solutions. Improve performance, resilience, and scalability for agile business operations."
+   },
+   "insightTags": [
+    "Technologies"
+   ],
+   "heroImage": "/images/site/2026-04-technology-infrastructure-5.webp",
+   "headline": "Build an Agile and Scalable Foundation for Modern Business Operations"
+  }
+ },
+ "industries": {
+  "business-services": {
+   "path": "/industries/business-services/",
+   "slug": "business-services",
+   "title": "Business Services",
+   "summary": "We provide business services providers with the specialized expertise and flexible support needed to streamline processes, enhance customer and employee experiences, and deliver sustainable performance improvements.",
+   "icon": "/images/site/2026-01-business_services_icon-1.webp",
+   "cardText": "Improving operational efficiency, customer experience, and organizational performance across consulting, HR, design, and administrative functions.",
+   "seo": {
+    "title": "Business Services Consulting Solutions | Oxford",
+    "description": "Optimize operations, modernize systems, and lift performance with flexible consulting and delivery support built for business services."
+   },
+   "insightTags": [
+    "Business Services"
+   ],
+   "heroImage": "/images/site/2026-03-fully-managed-services-4.webp",
+   "headline": "Driving Operational Excellence Across Business Services"
+  },
+  "consumer-industrial": {
+   "path": "/industries/consumer-industrial/",
+   "slug": "consumer-industrial",
+   "title": "Consumer & Industrial",
+   "summary": "We help consumer and industrial organizations optimize operations, modernize processes, and bring exceptional products to market with confidence through strategic expertise, flexible delivery models, and actionable insights.",
+   "icon": "/images/site/2026-01-consumer_industrial_icon.webp",
+   "cardText": "Enabling product development, manufacturing optimization, supply chain improvements, and operational excellence across consumer goods and industrial sectors.",
+   "seo": {
+    "title": "Consumer & Industrial Consulting Services | Oxford",
+    "description": "Modernize operations, transform manufacturing, and drive innovation with Oxford consulting, engineering, and operational support teams."
+   },
+   "insightTags": [
+    "Consumer & Industrial"
+   ],
+   "heroImage": "/images/site/2026-03-website-graphics-1920-x-1080-5.webp",
+   "headline": "Redefining Possibilities Across Consumer and Industrial Markets"
+  },
+  "energy": {
+   "path": "/industries/energy/",
+   "slug": "energy",
+   "title": "Energy",
+   "summary": "We partner with utilities, power producers, and energy suppliers to deliver integrated engineering, IT, operational, and modernization support that enhances performance and builds resilient, future-ready systems.",
+   "icon": "/images/site/2026-01-energy_icon.webp",
+   "cardText": "Strengthening the energy value chain with engineering, operational, and environmental expertise that supports safe, reliable, and efficient energy operations.",
+   "seo": {
+    "title": "Energy Engineering & Operational Services | Oxford",
+    "description": "Engineering, operational, and regulatory expertise to improve reliability, strengthen infrastructure, and keep energy operations compliant."
+   },
+   "insightTags": [
+    "Energy"
+   ],
+   "heroImage": "/images/site/2026-03-energy.webp",
+   "headline": "Powering the Future of Energy Through Expertise and Innovation"
+  },
+  "government": {
+   "path": "/industries/government/",
+   "slug": "government",
+   "title": "Government",
+   "summary": "We partner with federal, state, and local agencies, as well as government contractors, to deliver the specialized expertise, structured delivery models, and scalable support needed to achieve mission success.",
+   "icon": "/images/site/2026-01-government_icon.webp",
+   "cardText": "Supporting federal, state, and local agencies and contractors with expertise in program delivery, cybersecurity, engineering, and operational support to achieve mission success.",
+   "seo": {
+    "title": "Government Consulting & Program Delivery | Oxford",
+    "description": "Oxford helps government agencies and contractors improve performance, strengthen security, and reach mission outcomes with expert teams."
+   },
+   "insightTags": [
+    "Government"
+   ],
+   "heroImage": "/images/site/2026-03-government-1.webp",
+   "headline": "Empowering Government Programs Through Expertise and Agility"
+  },
+  "healthcare": {
+   "path": "/industries/healthcare/",
+   "slug": "healthcare",
+   "title": "Healthcare",
+   "summary": "We help hospitals, clinics, and healthcare systems optimize workflows, enhance data management, and accelerate digital transformation so they can focus on improving patient outcomes.",
+   "icon": "/images/site/2026-01-healthcare_icon.webp",
+   "cardText": "Helping hospitals, clinics, and healthcare systems modernize systems, improve workflows, strengthen data quality, and enhance patient and provider experiences.",
+   "seo": {
+    "title": "Healthcare IT & Digital Health Consulting | Oxford",
+    "description": "Modernize clinical and administrative systems, improve patient care, and lift operational performance with Oxford healthcare specialists."
+   },
+   "insightTags": [
+    "Healthcare"
+   ],
+   "heroImage": "/images/site/2026-03-healthcare.webp",
+   "headline": "Advancing Care Through Healthcare Expertise"
+  },
+  "life-sciences": {
+   "path": "/industries/life-sciences/",
+   "slug": "life-sciences",
+   "title": "Life Sciences",
+   "summary": "We partner with pharmaceutical, biotechnology, and medical technology organizations to deliver the services, expertise, and execution support needed to drive operational excellence across the entire product lifecycle.",
+   "icon": "/images/site/2026-01-life_sciences_icon.webp",
+   "cardText": "Supporting pharmaceutical, biotechnology, and medical technology organizations across the full product lifecycle with scientific, regulatory, operational, and digital expertise.",
+   "seo": {
+    "title": "Life Sciences Consulting & Staffing | Oxford",
+    "description": "Oxford supports pharma, biotech, and medical device teams with clinical, regulatory, quality, and manufacturing consultants who deliver."
+   },
+   "insightTags": [
+    "Life Sciences"
+   ],
+   "heroImage": "/images/site/2026-03-life-sciences-2.webp",
+   "headline": "Advancing Innovation Across the Life Sciences Ecosystem"
+  },
+  "public-sector": {
+   "path": "/industries/public-sector/",
+   "slug": "public-sector",
+   "title": "Public Sector",
+   "summary": "We partner with state and local governments, colleges, universities, and publicly funded organizations to deliver the expertise and structured service models needed to improve outcomes efficiently and responsibly.",
+   "icon": "/images/site/2026-01-public_sector_icon.webp",
+   "cardText": "Helping colleges, universities, and public institutions enhance operations, modernize systems, and strengthen service delivery through scalable consulting and technology services.",
+   "seo": {
+    "title": "Public Sector Consulting & Services | Oxford",
+    "description": "Oxford supports universities, state and local agencies, and public institutions with consulting, operational, and technology expertise."
+   },
+   "insightTags": [
+    "Public Sector"
+   ],
+   "heroImage": "/images/site/2026-03-public-sector-2.webp",
+   "headline": "Helping Public Institutions Deliver Impact Through Expertise and Scalable Services"
+  },
+  "technology": {
+   "path": "/industries/technology/",
+   "slug": "technology",
+   "title": "Technology",
+   "summary": "From product design to enterprise transformation, Oxford delivers the services, expertise, and support technology organizations need to design next-generation products, modernize infrastructure, leverage AI, and develop custom software.",
+   "icon": "/images/site/2026-01-technologies_icon.webp",
+   "cardText": "Driving innovation through services in product engineering, software development, cloud, data, and enterprise modernization across the technology ecosystem.",
+   "seo": {
+    "title": "Technology Consulting & Digital Engineering Services - Oxford Global Resources",
+    "description": "Oxford delivers specialized technology and IT expertise to help organizations accelerate innovation, strengthen infrastructure, and drive digital transformation."
+   },
+   "insightTags": [
+    "Technologies"
+   ],
+   "heroImage": "/images/site/2026-03-technology.webp",
+   "headline": "Driving Innovation Through Technology Expertise"
+  }
+ },
+ "services": {
+  "co-managed-services": {
+   "path": "/services/co-managed-services/",
+   "slug": "co-managed-services",
+   "title": "Co-Managed Services",
+   "summary": "A partnership-driven model that blends your team’s institutional knowledge with Oxford’s specialized expertise, with a dedicated Engagement Manager, while you maintain ownership and strategic direction.",
+   "cardImage": "/images/site/2026-03-co-managed-services.webp",
+   "cardBody": [
+    "Our co-managed services model combines your in-house expertise with our specialized talent to deliver partnership-driven project execution.",
+    "Through your dedicated Engagement Manager we share accountability, strengthen capabilities, and drive smarter, faster results while you maintain control."
+   ],
+   "seo": {
+    "title": "Co-Managed Services & Project Delivery | Oxford",
+    "description": "Blend your team with Oxford experts to improve delivery, add flexibility, and reach project outcomes without giving up control."
+   },
+   "insightTags": [
+    "Business Services"
+   ],
+   "heroImage": "/images/site/2026-03-co-managed-services.webp",
+   "headline": "Partnership-Powered Delivery. Stronger Together."
+  },
+  "fully-managed-services": {
+   "path": "/services/fully-managed-services/",
+   "slug": "fully-managed-services",
+   "title": "Fully Managed Services",
+   "summary": "Oxford assumes full responsibility for execution, resourcing, governance, and performance so your team can focus on strategy while we deliver measurable outcomes.",
+   "cardImage": "/images/site/2026-03-fully-managed-services.webp",
+   "cardBody": [
+    "Our Fully Managed Services function as an extension of your organization, taking ownership of program delivery from planning through execution so you can stay focused on strategy.",
+    "Supported by our Program Management Office and Engagement Managers, we ensure accountability and measurable impact and ROI across every phase of your project."
+   ],
+   "seo": {
+    "title": "Fully Managed Services & Program Delivery | Oxford",
+    "description": "End-to-end program ownership with structured governance, expert teams, and measurable results. Oxford runs delivery, you get outcomes."
+   },
+   "insightTags": [
+    "Business Services"
+   ],
+   "heroImage": "/images/site/2026-04-fully-managed-services-6.webp",
+   "headline": "Outcome-Led Delivery. Managed End-to-End."
+  },
+  "staffing-services": {
+   "path": "/services/staffing-services/",
+   "slug": "staffing-services",
+   "title": "Staffing Services",
+   "summary": "On-demand access to skilled, pre-vetted professionals worldwide, from a single specialist to a project-ready team, ready to contribute from day one.",
+   "cardImage": "/images/site/2026-03-staffing-services.webp",
+   "cardBody": [
+    "Our Staffing Services provide flexible access to highly skilled, pre-vetted professionals ready to deliver from day one.",
+    "Whether you need short-term support, specialized expertise, or rapid team expansion, we deliver the Right Talent. Right Now."
+   ],
+   "seo": {
+    "title": "Staffing Solutions & Talent Services - Oxford Global Resources",
+    "description": "Access skilled, pre-vetted professionals fast with Oxford’s staffing solutions. Flexible talent services designed to scale with your business needs."
+   },
+   "insightTags": [
+    "Business Services"
+   ],
+   "heroImage": "/images/site/2026-03-staffing-services.webp",
+   "headline": "The Right Talent. Right Now."
+  }
+ },
+ "partners": {
+  "aws": {
+   "path": "/partners/aws/",
+   "slug": "aws",
+   "title": "AWS",
+   "summary": "As an AWS Advanced Consulting Partner, Oxford combines deep AWS expertise with flexible delivery models to help you scale, modernize legacy systems, and optimize cloud spend.",
+   "logo": "/images/site/2024-11-aws.webp",
+   "logoAlt": "AWS Partner badge",
+   "seo": {
+    "title": "AWS Consulting & Cloud Migration Services | Oxford",
+    "description": "Accelerate cloud migration with 2,000+ AWS consultants in the Oxford network. Expert support to cut cost, lift performance, and scale."
+   },
+   "insightTags": [
+    "AWS"
+   ],
+   "heroImage": "/images/site/2025-05-aws-1.webp"
+  },
+  "salesforce": {
+   "path": "/partners/salesforce/",
+   "slug": "salesforce",
+   "title": "Salesforce",
+   "summary": "As a Salesforce Consulting Partner, Oxford provides access to certified Salesforce professionals and flexible delivery models across CRM, analytics, marketing automation, and more.",
+   "logo": "/images/site/2025-06-salesforce_partner_badge_rgb.webp",
+   "logoAlt": "Salesforce Partner badge",
+   "seo": {
+    "title": "Salesforce Consulting & CRM Services | Oxford",
+    "description": "700+ Salesforce consultants ready to deploy. Oxford delivers CRM implementation, AI-driven solutions, and flexible delivery models."
+   },
+   "insightTags": [
+    "Salesforce"
+   ],
+   "heroImage": "/images/site/2022-05-digital_platform_build_for_global_biotech_organization_resized-1-scale.webp"
+  },
+  "sap": {
+   "path": "/partners/sap/",
+   "slug": "sap",
+   "title": "SAP",
+   "summary": "A network of over 8,300 skilled SAP consultants combined with flexible delivery models to support SAP S/4HANA migrations, SAP ECC optimization, and ongoing support end-to-end.",
+   "logo": "/images/site/2024-11-sap-converted-302x302-1.webp",
+   "logoAlt": "SAP Partner badge",
+   "seo": {
+    "title": "SAP Consulting Services & S/4HANA Experts | Oxford",
+    "description": "8,300 SAP consultants and 6,000+ projects delivered. Oxford supports S/4HANA migration, rollout, and optimization with flexible teams."
+   },
+   "insightTags": [
+    "SAP"
+   ],
+   "heroImage": "/images/site/2024-10-sap-3.webp"
+  },
+  "workday": {
+   "path": "/partners/workday/",
+   "slug": "workday",
+   "title": "Workday",
+   "summary": "As a certified Global Workday Services Partner, Oxford combines access to top-tier Workday consultants with flexible delivery models to support your Workday initiatives.",
+   "logo": "/images/site/2025-09-wday-partners-logo-services-partner-4x.webp",
+   "logoAlt": "Workday Services Partner badge",
+   "seo": {
+    "title": "Workday Consulting & HCM Services | Oxford",
+    "description": "8,800+ Workday consultants in the Oxford network. HCM and financials expertise for deployment, optimization, and ongoing support."
+   },
+   "insightTags": [
+    "Workday"
+   ],
+   "heroImage": "/images/site/2023-07-salesforce.webp"
+  }
+ },
+ "pages": {
+  "about-us": {
+   "path": "/about-us/",
+   "title": "About Us",
+   "summary": "Oxford Global Resources is a global professional services and consulting partner trusted by leading industry organizations to solve complex challenges and deliver outcomes at scale.",
+   "seo": {
+    "title": "About Oxford Global Resources | Our Story & Scale",
+    "description": "900+ employees, 3,400+ consultants working today, and 75,000+ projects completed. See how Oxford delivers specialist talent and services."
+   },
+   "heroImage": "/images/site/2023-07-about-us-1.webp"
+  },
+  "consultant-careers": {
+   "path": "/careers/consultant-careers/",
+   "title": "Consultant Careers",
+   "summary": "The world’s leading companies rely on our consultants to solve their complex challenges and deliver results. Find meaningful work that aligns with your skills, goals, and ambition.",
+   "seo": {
+    "title": "Consultant Careers & Contract Jobs | Oxford",
+    "description": "Find your next consulting role with Oxford. Exclusive contract opportunities, expert recruiter support, and work with leading organizations."
+   },
+   "heroImage": "/images/site/2026-03-consultant-careers-5.webp"
+  },
+  "internal-careers": {
+   "path": "/careers/careers/",
+   "title": "Internal Careers",
+   "summary": "If you join the Oxford team, you will quickly see how we work together towards one common goal: delivering The Right Talent. Right Now.",
+   "seo": {
+    "title": "Internal Careers - Oxford Global Resources",
+    "description": "If you join the Oxford team, you will quickly see how we work together towards one common goal: delivering The Right Talent. Right Now."
+   },
+   "heroImage": "/images/site/2026-04-internal-careers-2.webp"
+  },
+  "sales-academy": {
+   "path": "/oxford-sales-academy/",
+   "title": "Oxford Sales Academy",
+   "summary": "An 8-week program to launch your sales career with expert training, personalized coaching, and mentorship, with a job offer at Oxford for those who successfully complete it.",
+   "seo": {
+    "title": "Oxford Sales Academy - Oxford Global Resources",
+    "description": "Oxford Sales Academy: 8 weeks to kickstart your sales career. Gain skills, mentorship, and a job offer with unlimited growth opportunities."
+   },
+   "heroImage": "/images/site/2025-08-salesforceaws-3.webp"
+  },
+  "legal-notice": {
+   "path": "/legal-notice/",
+   "title": "Legal Notice",
+   "summary": "The terms and conditions for the use of the www.oxfordcorp.com website.",
+   "seo": {
+    "title": "Legal Notice | Oxford",
+    "description": "The terms and conditions for the use of the www.oxfordcorp.com website, including copyright, trademark, disclaimer and security notices."
+   }
+  },
+  "privacy-policy": {
+   "path": "/privacy-policy/",
+   "title": "Privacy Policy",
+   "summary": "How Oxford Global Resources, LLC may use and disclose information that we may collect about you through our websites, and your rights and choices with respect to your personal information.",
+   "seo": {
+    "title": "Privacy Policy | Oxford",
+    "description": "How Oxford Global Resources, LLC may use and disclose information collected through its websites, and your rights and choices about your personal information."
+   },
+   "updated": "June 2023"
+  },
+  "applicant-cybersecurity": {
+   "path": "/hiring-notice-cybersecurity-tips-for-consultants/",
+   "title": "Applicant Cybersecurity",
+   "summary": "Learn Oxford’s hiring process, what we do — and don’t — ask for, and simple steps to help protect yourself from phishing scams.",
+   "seo": {
+    "title": "Hiring Notice & Cybersecurity Tips for Consultants | Oxford Global Resources",
+    "description": "Rest assured that we understand how critical it is to safeguard sensitive information. Learn our process, what we do, and don’t, ask for"
+   }
+  },
+  "modern-slavery-statement": {
+   "path": "/modern-slavery-statement/",
+   "title": "Modern Slavery Statement",
+   "summary": "This statement sets out Oxford Global Resources (UK) Limited’s actions to understand potential modern slavery risks related to its business.",
+   "seo": {
+    "title": "Modern Slavery Statement | Oxford",
+    "description": "Oxford Global Resources (UK) Limited’s statement on its actions to understand and mitigate potential modern slavery risks related to its business."
+   }
+  },
+  "jobs": {
+   "path": "/all-jobs/",
+   "title": "Jobs",
+   "summary": "Explore the endless possibilities for your career growth. Oxford does not post all its positions online, so don’t hesitate to get in touch.",
+   "seo": {
+    "title": "Jobs | Oxford",
+    "description": "Explore the endless possibilities for your career growth with Oxford. Not all positions are posted online, so get in touch via our contact form."
+   },
+   "heroImage": "/images/site/2023-07-untitled-design.webp"
+  }
+ },
+ "indexes": {
+  "solutions": {
+   "path": "/solutions/",
+   "title": "Solutions",
+   "seo": {
+    "title": "Digital, Operational & Life Sciences Solutions | Oxford",
+    "description": "Explore Oxford transformation solutions across technology, operations, and life sciences. Modernize, optimize performance, and scale up."
+   },
+   "summary": "Focused capability areas across technology, operations, and life sciences that help organizations modernize, operate, and scale with confidence.",
+   "heroImage": "/images/site/2026-04-solutions-2.webp"
+  },
+  "industries": {
+   "path": "/industries/",
+   "title": "Industries",
+   "seo": {
+    "title": "Industries We Serve | Consulting & Services | Oxford",
+    "description": "Life sciences, technology, healthcare, energy, and more. See how Oxford delivers consulting and operational services in your industry."
+   },
+   "summary": "We partner with organizations across key industries, delivering the specialized services, expertise, and scalable delivery models needed to accelerate transformation, strengthen operations, and achieve measurable results.",
+   "heroImage": "/images/site/2026-04-industries-7.webp"
+  },
+  "services": {
+   "path": "/services/",
+   "title": "Services",
+   "seo": {
+    "title": "Professional Services & Delivery Models | Oxford",
+    "description": "Staffing, co-managed, and fully managed delivery models. Choose the level of support that fits your project, your team, and your budget."
+   },
+   "summary": "Flexible service models designed to meet your exact business needs, whether you need a single consultant or fully managed project teams.",
+   "heroImage": "/images/site/2026-04-services-2.webp"
+  },
+  "partners": {
+   "path": "/partners/",
+   "title": "Partners",
+   "seo": {
+    "title": "Partners | Oxford",
+    "description": "We collaborate with leading enterprise platforms to deliver scalable, integrated solutions that align with your technology strategy."
+   },
+   "summary": "We collaborate with leading enterprise platforms to deliver scalable, integrated solutions that align with your technology strategy."
+  }
+ }
+}
