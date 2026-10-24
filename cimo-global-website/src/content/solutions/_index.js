@@ -37,7 +37,7 @@ export default {
             { slug: 'cloud', text: 'We plan migrations, tune workloads, and bring financial and security discipline to cloud estates so they keep paying off after the move.' },
             { slug: 'cybersecurity', text: 'We build security programs around governance, identity, data protection, and response readiness, so risk is managed as a routine part of operations.' },
             { slug: 'data-center-mission-critical-solutions', text: 'We staff and support data center programs across design, construction, power, and IT, helping critical facilities come online and stay available.' },
-            { slug: 'digital-operations-manufacturing', text: 'We link plant-floor technology with enterprise systems and data, giving operations leaders a clearer, more dependable view of production.' },
+            { slug: 'digital-operations-manufacturing', text: 'We link plant-floor technology with enterprise systems and data, giving operations managers a clearer, more dependable view of production.' },
             { slug: 'enterprise-applications', text: 'We modernize, integrate, and support core business applications so information moves cleanly between functions and processes stay simple.' },
             { slug: 'technology-infrastructure', text: 'We reinforce networks, identity services, and day-to-day infrastructure operations so the systems behind your business stay stable and secure.' },
             { slug: 'iot-consulting-services', text: 'We help you plan, connect, and manage IoT devices and the data they produce, turning sensor networks into useful operational insight.' },
@@ -68,7 +68,7 @@ export default {
         {
           id: 'healthcare-information',
           description:
-            'Expertise that improves the accuracy, flow, and usefulness of health data for care teams, administrators, and finance leaders.',
+            'Expertise that improves the accuracy, flow, and usefulness of health data for care teams, administrators, and finance teams.',
           items: [
             { slug: 'health-information-management', text: 'We support coding, clinical documentation, and revenue cycle operations so records are accurate, compliant, and properly reimbursed.' },
             { slug: 'health-information-technology', text: 'We optimize EHR platforms, connect clinical systems, and build analytics that give providers a clearer picture of care and operations.' },

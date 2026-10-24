@@ -29,7 +29,7 @@ export default {
       title: 'Digital Operations Capabilities',
       intro: [
         'We help you plan, build, and improve OT environments that link the shop floor to the rest of the business, with security and resilience designed in from the start.',
-        'Our work starts from the operator’s and technician’s point of view. We connect plant systems, edge devices, cloud services, and enterprise data so frontline teams get clear, timely information and leadership gets the visibility it needs to plan.',
+        'Our work starts from the operator’s and technician’s point of view. We connect plant systems, edge devices, cloud services, and enterprise data so frontline teams get clear, timely information and management gets the visibility it needs to plan.',
       ],
       variant: 'icon',
       columns: 3,

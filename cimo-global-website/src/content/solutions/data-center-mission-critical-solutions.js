@@ -43,7 +43,7 @@ export default {
           icon: 'Plug',
         },
         {
-          title: 'Construction Management and Site Leadership',
+          title: 'Construction Management and Site Supervision',
           text: 'We provide construction managers, superintendents, safety professionals, engineers, and project leads who coordinate complex builds and protect quality, safety, and schedule when downtime is not an option.',
           icon: 'HardHat',
         },
@@ -108,7 +108,7 @@ export default {
           text: 'Project managers, program leads, and technical delivery specialists who guide infrastructure programs from design through launch.',
         },
         {
-          title: 'Construction, Safety, and Site Leadership',
+          title: 'Construction, Safety, and Site Management',
           text: 'Construction and site managers, superintendents, safety managers, and EHS professionals who run field execution, coordinate subcontractors, and enforce safety and quality.',
         },
         {

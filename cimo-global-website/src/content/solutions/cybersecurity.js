@@ -75,7 +75,7 @@ export default {
       eyebrow: 'Outcomes',
       title: 'The CIMO Global Impact',
       intro:
-        'Good security work shows up as fewer surprises, faster recovery, and smoother audits. We help you connect security activity to the business results leaders care about.',
+        'Good security work shows up as fewer surprises, faster recovery, and smoother audits. We help you connect security activity to the business results executives care about.',
       items: [
         { title: 'Consistent Protection Everywhere', text: 'Security controls extend across infrastructure, applications, cloud, and operations instead of stopping at departmental lines.' },
         { title: 'Smaller Attack Surface', text: 'Sound architecture, tighter controls, and better governance close common gaps and lower the chance of an incident.' },

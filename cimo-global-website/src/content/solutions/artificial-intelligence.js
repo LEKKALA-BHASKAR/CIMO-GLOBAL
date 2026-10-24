@@ -34,7 +34,7 @@ export default {
       items: [
         {
           title: 'AI Strategy and Roadmaps',
-          text: 'We work with leadership to decide where AI should earn its place and where it shouldn’t. The resulting roadmap ties each initiative to an owner, a business result, and the controls it needs.',
+          text: 'We work with your executives to decide where AI should earn its place and where it shouldn’t. The resulting roadmap ties each initiative to an owner, a business result, and the controls it needs.',
           icon: 'Compass',
         },
         {
@@ -133,8 +133,8 @@ export default {
           text: 'Change consultants, learning designers, and communications professionals who build AI literacy and help new tools take hold.',
         },
         {
-          title: 'Program and Delivery Leadership',
-          text: 'Program and project leaders who coordinate complex AI initiatives, manage risk, and keep stakeholders aligned as work moves from pilot to production.',
+          title: 'Program and Delivery Management',
+          text: 'Program and project managers who coordinate complex AI initiatives, manage risk, and keep stakeholders aligned as work moves from pilot to production.',
         },
       ],
     },
@@ -192,7 +192,7 @@ export default {
         {
           title: 'Workforce Enablement',
           items: [
-            'Build working AI knowledge for leaders and staff',
+            'Build working AI knowledge for executives and staff',
             'Support adoption with targeted change and communication',
             'Develop internal ownership so capability stays in-house',
           ],
