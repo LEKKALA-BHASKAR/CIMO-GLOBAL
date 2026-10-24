@@ -76,7 +76,7 @@ export default {
       items: [
         { title: 'Support Across the Lifecycle', text: 'Help that runs from early development through late-stage readiness and the hand-off to commercial teams.' },
         { title: 'Quality and Regulatory Fit', text: 'Lean, efficient development processes that still meet regulatory expectations and quality system requirements.' },
-        { title: 'Control and Visibility', text: 'Governance, documentation, and reporting that let leaders see status clearly and decide with confidence.' },
+        { title: 'Control and Visibility', text: 'Governance, documentation, and reporting that let program heads see status clearly and decide with confidence.' },
         { title: 'Delivery That Scales', text: 'Adaptable support sized to product complexity, portfolio breadth, and organizational maturity.' },
       ],
     },

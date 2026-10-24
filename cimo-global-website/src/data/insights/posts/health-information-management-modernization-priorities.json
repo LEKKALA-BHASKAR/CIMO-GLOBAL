@@ -1,0 +1,131 @@
+{
+  "slug": "health-information-management-modernization-priorities",
+  "type": "blog",
+  "typeLabel": "Blog",
+  "title": "Health Information Management Modernization: Where to Focus First",
+  "excerpt": "HIM teams sit at the center of documentation, coding, release of information, and data integrity. Modernizing well means sequencing technology, workflow, and workforce changes around the problems that matter most.",
+  "date": "2026-06-15",
+  "tags": [
+    "Healthcare"
+  ],
+  "image": "/images/cimo/pool-healthcare-technology.webp",
+  "imageAlt": "A clinician reviewing patient information on a digital screen in a hospital setting",
+  "readMins": 4,
+  "facts": {},
+  "blocks": [
+    {
+      "t": "p",
+      "x": "Health information management teams carry responsibilities that touch nearly every part of a healthcare organization. They safeguard the legal medical record, support accurate coding and reimbursement, manage release of information, maintain the master patient index, and help ensure documentation supports quality reporting and compliance. As care delivery, regulation, and technology have changed, many HIM functions have been modernized unevenly, with new tools layered on older processes."
+    },
+    {
+      "t": "p",
+      "x": "Leaders considering a broader modernization effort face a long list of possible improvements. The challenge is deciding where to start. The priorities below reflect where modernization tends to have the most practical effect."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Patient identity and record integrity"
+    },
+    {
+      "t": "p",
+      "x": "Duplicate and overlaid patient records create clinical risk, billing problems, and downstream data quality issues. They tend to multiply after mergers, system conversions, and the addition of new registration channels such as online scheduling and patient portals."
+    },
+    {
+      "t": "p",
+      "x": "Strengthening patient identity management usually combines better matching logic in the enterprise master patient index, clearer registration standards, routine duplicate review, and feedback loops to the front-end teams where errors originate. It is foundational work that makes almost every other improvement more reliable."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Clinical documentation and coding workflows"
+    },
+    {
+      "t": "p",
+      "x": "Coding accuracy depends on documentation quality, and both depend on how clinicians, documentation specialists, and coders work together. Modernization here often involves computer-assisted coding tools, better query workflows, and tighter coordination between clinical documentation improvement and coding teams."
+    },
+    {
+      "t": "p",
+      "x": "Technology helps, but workflow matters just as much. Look at how queries are generated, how quickly clinicians respond, where records wait, and how coders and documentation specialists share findings. Small changes to routing and communication can reduce backlogs and rework."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Release of information and patient access"
+    },
+    {
+      "t": "p",
+      "x": "Requests for records come from patients, providers, payers, attorneys, and government agencies, each with different rules. At the same time, interoperability and information-blocking rules have raised expectations for timely electronic access."
+    },
+    {
+      "t": "p",
+      "x": "Modernizing release of information typically means centralizing request intake, automating routine requests where appropriate, standardizing review of sensitive information, and making sure patient portals and electronic exchange are configured correctly. Clear tracking of each request from receipt to fulfillment helps with both service and compliance."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Remote work and workforce models"
+    },
+    {
+      "t": "p",
+      "x": "Many HIM functions, including coding, abstraction, and record review, can be performed remotely, and many organizations have moved in that direction. Remote and hybrid models broaden the talent pool, but they also require secure access, productivity and quality monitoring, and deliberate attention to training and team connection."
+    },
+    {
+      "t": "p",
+      "x": "Workforce planning is a modernization priority in its own right. Experienced coders and HIM professionals are in demand, and their expertise is hard to replace. Consider how internal teams, contract professionals, and outsourced services can work together to cover backlogs, specialty coding, and system transitions without overloading permanent staff."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Data governance and analytics"
+    },
+    {
+      "t": "p",
+      "x": "HIM teams are natural stewards of health data quality. As organizations expand their use of analytics, population health tools, and AI, the need for clear data definitions, ownership, and quality monitoring grows."
+    },
+    {
+      "t": "p",
+      "x": "Positioning HIM as a partner in data governance, rather than solely a records function, helps organizations trust the data they rely on. That includes participating in decisions about data standards, reviewing how documentation flows into reporting, and helping define how sensitive information is protected."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Systems consolidation and legacy records"
+    },
+    {
+      "t": "p",
+      "x": "After EHR transitions and mergers, many organizations keep older systems running solely to provide access to historical records. These legacy systems carry ongoing licensing, support, and security costs."
+    },
+    {
+      "t": "p",
+      "x": "An archiving strategy that preserves legally required records in an accessible, secure repository can allow legacy platforms to be retired. HIM should be closely involved in defining what must be retained, for how long, and how it will be accessed for release of information and legal holds."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "How to sequence the work"
+    },
+    {
+      "t": "p",
+      "x": "Not every priority can be addressed at once. A practical approach is to start with areas that are both high-risk and foundational, then build on them."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Assess current performance across HIM functions, focusing on backlogs, quality findings, and compliance exposure as your teams already measure them.",
+        "Fix foundational issues such as patient identity and record integrity early.",
+        "Pair every technology change with workflow redesign and training.",
+        "Plan workforce coverage for transition periods so daily operations do not suffer.",
+        "Involve HIM leaders in enterprise technology and data decisions from the start."
+      ]
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Keep the people at the center"
+    },
+    {
+      "t": "p",
+      "x": "HIM modernization succeeds when the professionals doing the work help shape it. They know where records stall, which rules are misunderstood, and which workarounds exist for good reasons. Involving them early, supporting them through change, and treating their expertise as a strategic asset will do more for a modernization effort than any single tool."
+    }
+  ]
+}

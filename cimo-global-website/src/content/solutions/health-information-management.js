@@ -6,10 +6,10 @@ export default {
   seo: {
     title: 'Health Information Management & Coding | CIMO Global',
     description:
-      'CIMO Global supports HIM teams with inpatient, outpatient, and risk adjustment coding, audits, outsourcing, education, advisory, and interim leadership.',
+      'CIMO Global supports HIM teams with inpatient, outpatient, and risk adjustment coding, audits, outsourcing, education, advisory, and interim management.',
   },
   summary:
-    'CIMO Global provides HIM coding, audits, outsourcing, education, advisory, and interim leadership that help healthcare organizations code accurately, stay compliant, and protect revenue.',
+    'CIMO Global provides HIM coding, audits, outsourcing, education, advisory, and interim management that help healthcare organizations code accurately, stay compliant, and protect revenue.',
   hero: {
     eyebrow: 'Healthcare Information & Analytics',
     title: 'Health Information Management',
@@ -28,7 +28,7 @@ export default {
       eyebrow: 'What we deliver',
       title: 'How We Support Health Information Management',
       intro:
-        'Our HIM services cover coding, quality, education, and leadership, so you can bring us in for one need or several.',
+        'Our HIM services cover coding, quality, education, and management, so you can bring us in for one need or several.',
       variant: 'icon',
       columns: 3,
       items: [
@@ -68,8 +68,8 @@ export default {
           icon: 'Lightbulb',
         },
         {
-          title: 'Interim HIM Leadership',
-          text: 'Experienced leaders who steady HIM operations during transitions and guide teams through process and performance improvements.',
+          title: 'Interim HIM Management',
+          text: 'Experienced HIM managers who steady operations during transitions and guide teams through process and performance improvements.',
           icon: 'UserCheck',
         },
         {
@@ -117,7 +117,7 @@ export default {
     {
       type: 'cta',
       title: 'Strengthen Your HIM Operations',
-      body: ['Talk with CIMO Global about coding, audits, or HIM leadership support for your organization.'],
+      body: ['Talk with CIMO Global about coding, audits, or interim HIM management for your organization.'],
       primary: { label: 'Contact Us', to: '/contact/' },
     },
   ],

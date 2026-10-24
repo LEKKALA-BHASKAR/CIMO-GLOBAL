@@ -1,0 +1,130 @@
+{
+  "slug": "why-computer-system-validation-projects-run-late",
+  "type": "industry-commentary",
+  "typeLabel": "Industry Commentary",
+  "title": "Why Computer System Validation Projects Run Late",
+  "excerpt": "Validation delays rarely come from the testing itself. They come from untestable requirements, late risk decisions, documentation built after the fact, and review cycles nobody planned for.",
+  "date": "2026-09-08",
+  "tags": [
+    "Life Sciences"
+  ],
+  "image": "/images/cimo/pool-lab-research.webp",
+  "imageAlt": "A scientist working with samples at a laboratory bench",
+  "readMins": 5,
+  "facts": {},
+  "blocks": [
+    {
+      "t": "p",
+      "x": "Computer system validation has a reputation for being slow. Teams implementing a new quality management system, laboratory platform, or manufacturing execution system often find that validation becomes the long pole in the schedule, pushing go-live dates back and frustrating everyone involved."
+    },
+    {
+      "t": "p",
+      "x": "It is easy to blame the regulations or the volume of documentation. In practice, delays usually trace back to a smaller set of planning and coordination problems that show up early and compound over time. Understanding them makes them much easier to prevent."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Requirements that are not testable"
+    },
+    {
+      "t": "p",
+      "x": "Validation depends on requirements that can be verified. A requirement stating that a system should be user-friendly cannot be tested. A requirement describing exactly which roles can approve a record, under what conditions, and with what audit trail can."
+    },
+    {
+      "t": "p",
+      "x": "When user requirements are written loosely, the gaps surface during test script development or, worse, during execution. Testers ask what a requirement means, the business has to clarify, scripts are rewritten, and the traceability matrix has to be rebuilt. Investing time up front in clear, specific, testable requirements is one of the most effective ways to protect the schedule."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Risk assessment done too late or too broadly"
+    },
+    {
+      "t": "p",
+      "x": "Modern validation approaches, including risk-based thinking and computer software assurance, encourage teams to focus testing effort where the risk to product quality, patient safety, and data integrity is highest. That only works if the risk assessment happens early and drives the test strategy."
+    },
+    {
+      "t": "p",
+      "x": "When risk assessment is treated as a formality completed after the test plan, teams end up testing everything with the same rigor. That inflates the volume of scripts, evidence, and review work without improving confidence where it matters. Assessing risk too vaguely causes the opposite problem: reviewers are unsure whether the testing is adequate, which leads to rework."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Vendor documentation that is not leveraged"
+    },
+    {
+      "t": "p",
+      "x": "Many regulated systems are configured from commercial software that the vendor has already tested extensively. Leveraging that vendor documentation, after an appropriate supplier assessment, can substantially reduce the testing the customer needs to perform. Yet teams often fail to request it early, discover late that it does not meet their needs, or simply do not trust it, and end up re-testing standard functionality."
+    },
+    {
+      "t": "p",
+      "x": "Assessing the vendor and its documentation at the start of the project, and deciding explicitly what will be leveraged, avoids duplicated effort and keeps testing focused on the configuration and integrations specific to the organization."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Configuration that keeps changing"
+    },
+    {
+      "t": "p",
+      "x": "Validation assumes a stable system. When configuration changes continue while test scripts are being written or executed, scripts break, evidence becomes outdated, and test cycles have to be repeated. This is especially common in agile implementations where the business continues to refine requirements late in the project."
+    },
+    {
+      "t": "p",
+      "x": "A clear configuration freeze before formal testing, combined with a controlled change process afterward, keeps the validation baseline stable. Informal testing can and should happen earlier, but formal execution needs a fixed target."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Documentation produced after the fact"
+    },
+    {
+      "t": "p",
+      "x": "When teams treat documentation as something to finish once the real work is done, they create a backlog at precisely the moment the schedule is tightest. Reconstructing rationale, collecting evidence, and filling in traceability after the fact is slower and more error-prone than capturing it as work happens."
+    },
+    {
+      "t": "p",
+      "x": "Good documentation practice habits, templates prepared in advance, and electronic tools for test execution and evidence capture all help. So does agreeing early on what level of documentation is actually required, so that teams do not over-produce out of caution."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Review cycles nobody planned"
+    },
+    {
+      "t": "p",
+      "x": "Every validation deliverable needs review and approval, often by quality assurance, the system owner, and sometimes IT or business process owners. These reviewers usually have other responsibilities. If their time is not planned, documents wait in queues, comments arrive late, and revisions trigger further rounds."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Identify reviewers and approvers for each deliverable at the start of the project.",
+        "Agree on turnaround expectations and reserve reviewer time around key milestones.",
+        "Hold short walkthroughs before formal review so major issues surface early.",
+        "Align on templates and acceptance criteria so reviewers are not debating format."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Planning reviews as real work, with real capacity, removes one of the most common and least visible sources of delay."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Validation expertise brought in too late"
+    },
+    {
+      "t": "p",
+      "x": "Many projects bring validation specialists in only once configuration is largely complete. By then, decisions about requirements, architecture, and vendor selection have already shaped what validation will require. Involving validation and quality early, even in a light advisory role, helps teams make choices that are easier to validate and avoids surprises later."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Treat validation as part of delivery"
+    },
+    {
+      "t": "p",
+      "x": "The common thread is that validation runs late when it is treated as a separate phase that happens after the real project. When it is planned alongside requirements, design, and configuration, it becomes a predictable part of delivery rather than the final obstacle before go-live."
+    }
+  ]
+}

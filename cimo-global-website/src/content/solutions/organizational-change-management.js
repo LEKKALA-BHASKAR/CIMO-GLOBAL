@@ -6,7 +6,7 @@ export default {
   seo: {
     title: 'Organizational Change Management | CIMO Global',
     description:
-      'CIMO Global delivers change management sized to each initiative, with readiness checks, stakeholder analysis, communications, training, and adoption tracking.',
+      'CIMO Global delivers change management sized to each initiative: readiness checks, stakeholder analysis, communications, training, and adoption tracking.',
   },
   summary:
     'CIMO Global helps organizations get people to adopt new systems and ways of working, with change support sized to the scope, speed, and risk of each initiative.',
@@ -59,7 +59,7 @@ export default {
         },
         {
           title: 'Adoption and Reinforcement',
-          text: 'After go-live, reinforcement keeps new habits in place. Leadership involvement, performance support, refresher training, adoption metrics, and feedback loops help prevent backsliding.',
+          text: 'After go-live, reinforcement keeps new habits in place. Executive sponsorship, performance support, refresher training, adoption metrics, and feedback loops help prevent backsliding.',
           icon: 'RefreshCw',
         },
       ],
@@ -78,7 +78,7 @@ export default {
         { title: 'Less Resistance and Disruption', text: 'Matching the change approach to real impact and risk means fewer surprises and smoother transitions.' },
         { title: 'Faster Business Value', text: 'Communication, enablement, and training fit your context, so new systems and processes deliver value sooner.' },
         { title: 'Lasting Change, Light Overhead', text: 'Reinforcement is proportionate to the change, so new behaviors stick without extra bureaucracy.' },
-        { title: 'Clear View of Adoption and Risk', text: 'Leaders get practical insight into readiness, adoption progress, and early warning signs.' },
+        { title: 'Clear View of Adoption and Risk', text: 'Executives get practical insight into readiness, adoption progress, and early warning signs.' },
       ],
     },
     {
@@ -94,7 +94,7 @@ export default {
         { title: 'Adaptive by Design', text: 'Our methods scale with scope, complexity, and risk, giving enterprise programs, functional initiatives, and targeted projects the right amount of support.', icon: 'Settings2' },
         { title: 'Business and Operating Model Insight', text: 'We look at how change affects operations, technology, risk, and performance so the effort stays tied to business priorities.', icon: 'Briefcase' },
         { title: 'Structured, Flexible Frameworks', text: 'Established change models, strengthened with diagnostics, analytics, and governance, guide how adoption is planned, measured, and adjusted.', icon: 'Layers' },
-        { title: 'Coordinated Delivery', text: 'We provide leadership, oversight, and accountability while staying flexible about how support is delivered.', icon: 'Workflow' },
+        { title: 'Coordinated Delivery', text: 'We provide direction, oversight, and accountability while staying flexible about how support is delivered.', icon: 'Workflow' },
         { title: 'Flexible Engagement Models', text: 'Staffing, co-managed, or fully managed delivery, matched to your needs.', icon: 'Handshake' },
         { title: 'Tied to Business Value', text: 'Adoption goals are linked directly to business outcomes, so you can show what the change achieved.', icon: 'Target' },
       ],

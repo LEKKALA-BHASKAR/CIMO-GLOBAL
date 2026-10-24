@@ -32,7 +32,7 @@ export default {
       title: 'A Shorter Path to the Expertise You Need',
       body: [
         'We introduce professionals who bring strong technical depth and the working style to settle into an established team without friction.',
-        'When a project ramps up, a key person leaves, or a niche skill is missing, our recruiters search our network and the wider market to close the gap. That covers deeply technical specialists as well as hard-to-fill leadership roles.',
+        'When a project ramps up, a key person leaves, or a niche skill is missing, our recruiters search our network and the wider market to close the gap. That covers deeply technical specialists as well as hard-to-fill senior roles.',
       ],
       image: '/images/cimo/pool-recruiter-conversation.webp',
       imageAlt: 'Recruiter in conversation with a candidate during an interview',

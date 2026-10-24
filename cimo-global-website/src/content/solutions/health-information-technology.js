@@ -79,7 +79,7 @@ export default {
       image: '/images/cimo/pool-datacenter.webp',
       imageAlt: 'Rows of servers in a secure data center',
       items: [
-        { title: 'Data You Can Act On', text: 'More consistent, higher-quality health information lets leaders decide with confidence and supports care delivery, reporting, and financial results.' },
+        { title: 'Data You Can Act On', text: 'More consistent, higher-quality health information lets decision makers act with confidence and supports care delivery, reporting, and financial results.' },
         { title: 'More Efficient Clinicians and Staff', text: 'Well-tuned systems and workflows remove administrative friction, giving teams more time for patients.' },
         { title: 'Stronger Compliance and Documentation', text: 'Better documentation standards and aligned workflows reduce compliance risk and support accurate reporting to payers and regulators.' },
         { title: 'Better Experience for Patients and Providers', text: 'Connected systems mean fewer delays, clearer communication, and a more coordinated experience for everyone involved.' },

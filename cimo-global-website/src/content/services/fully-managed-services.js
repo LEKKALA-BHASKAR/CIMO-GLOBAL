@@ -5,21 +5,21 @@ export default {
   seo: {
     title: 'Fully Managed Services & Program Delivery | CIMO Global',
     description:
-      'CIMO Global takes ownership of execution, resourcing, governance, and reporting so your leaders can focus on strategy and outcomes.',
+      'CIMO Global takes ownership of execution, resourcing, governance, and reporting so your executives can focus on strategy and outcomes.',
   },
   summary:
-    'CIMO Global owns execution, staffing, governance, and performance for your program, giving your leaders room to focus on strategy while we answer for delivery.',
+    'CIMO Global owns execution, staffing, governance, and performance for your program, giving your executives room to focus on strategy while we answer for delivery.',
   cardImage: '/images/cimo/service-fully-managed-services.webp',
   cardBody: [
     'Hand us ownership of a program, from planning and staffing through execution and reporting.',
-    'Our delivery leaders take single-point accountability for timelines, quality, and results, keeping you informed at every stage.',
+    'Our delivery managers take single-point accountability for timelines, quality, and results, keeping you informed at every stage.',
   ],
   hero: {
     eyebrow: 'Services',
     title: 'Fully Managed Services',
     headline: 'Hand over the delivery. Keep sight of the outcomes.',
     body: [
-      'Some initiatives need one party to own the result. With CIMO Global’s Fully Managed Services, we take responsibility for execution, staffing, governance, and performance, so your leaders can concentrate on strategy while we deliver against agreed outcomes.',
+      'Some initiatives need one party to own the result. With CIMO Global’s Fully Managed Services, we take responsibility for execution, staffing, governance, and performance, so your executives can concentrate on strategy while we deliver against agreed outcomes.',
     ],
     image: '/images/cimo/service-fully-managed-services.webp',
     imageAlt: 'Delivery lead presenting program progress to a group of stakeholders',
@@ -54,8 +54,8 @@ export default {
           text: 'Structured oversight gives you transparency and steady, measurable progress.',
         },
         {
-          title: 'Named Delivery Leaders and Clear Escalation',
-          text: 'Experienced leaders keep the work aligned and resolve issues before they grow.',
+          title: 'Named Delivery Managers and Clear Escalation',
+          text: 'Experienced delivery managers keep the work aligned and resolve issues before they grow.',
         },
         {
           title: 'Measures Linked to Business Goals',
@@ -68,7 +68,7 @@ export default {
       id: 'differentiators',
       title: 'How We Run a Fully Managed Engagement',
       intro:
-        'Strong governance, experienced leadership, and repeatable delivery practices are what make outcomes dependable.',
+        'Strong governance, experienced management, and repeatable delivery practices are what make outcomes dependable.',
       variant: 'icon',
       columns: 3,
       items: [
@@ -84,7 +84,7 @@ export default {
         },
         {
           title: 'Accountability for Results',
-          text: 'CIMO Global engagement and delivery leaders oversee schedule, quality, and financial performance as your single point of accountability.',
+          text: 'CIMO Global engagement and delivery managers oversee schedule, quality, and financial performance as your single point of accountability.',
           icon: 'Target',
         },
         {
@@ -104,7 +104,7 @@ export default {
       id: 'industries',
       title: 'Managed Delivery Grounded in Industry Context',
       intro:
-        'Our delivery leaders understand the technical, operational, and regulatory conditions of the sectors we serve. That grounding helps us plan realistically, anticipate constraints, and deliver programs that hold up in your environment.',
+        'Our delivery managers understand the technical, operational, and regulatory conditions of the sectors we serve. That grounding helps us plan realistically, anticipate constraints, and deliver programs that hold up in your environment.',
     },
     {
       type: 'steps',
@@ -137,7 +137,7 @@ export default {
       type: 'cta',
       title: 'Put Your Next Program in Experienced Hands',
       body: [
-        'When predictable delivery and measurable results matter, CIMO Global brings the leadership, structure, and accountability to carry the work.',
+        'When predictable delivery and measurable results matter, CIMO Global brings the direction, structure, and accountability to carry the work.',
         'Talk with us about turning a complex initiative into a well-run program.',
       ],
       primary: { label: 'Get in Touch', to: '/contact/' },

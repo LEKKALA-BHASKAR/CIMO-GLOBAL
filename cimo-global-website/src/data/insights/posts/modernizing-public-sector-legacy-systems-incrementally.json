@@ -1,0 +1,132 @@
+{
+  "slug": "modernizing-public-sector-legacy-systems-incrementally",
+  "type": "blog",
+  "typeLabel": "Blog",
+  "title": "Modernizing Public-Sector Legacy Systems One Step at a Time",
+  "excerpt": "Large replacement programs carry large risks. Incremental modernization lets agencies improve services, reduce dependence on aging platforms, and build internal capability without betting everything on a single cutover.",
+  "date": "2026-08-24",
+  "tags": [
+    "Public Sector",
+    "Government"
+  ],
+  "image": "/images/cimo/pool-city-skyline.webp",
+  "imageAlt": "A city skyline with civic and office buildings at dusk",
+  "readMins": 5,
+  "facts": {},
+  "blocks": [
+    {
+      "t": "p",
+      "x": "Many public agencies depend on systems built decades ago and extended, patched, and integrated ever since. They often still work, but they are expensive to maintain, hard to change, and dependent on a shrinking pool of people who understand them. Replacing them feels urgent."
+    },
+    {
+      "t": "p",
+      "x": "The traditional answer has been a large replacement program: define every requirement, procure a new platform, build it out, and cut over. Those programs can succeed, but they carry significant risk. Requirements change during long procurement cycles, budgets shift with legislative sessions, and a single cutover concentrates risk into one moment. An incremental approach spreads that risk out and delivers value along the way."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Understand what the system actually does"
+    },
+    {
+      "t": "p",
+      "x": "Before changing anything, map what the legacy system does today. That includes the documented functions and the undocumented ones: the batch job that produces a report one division depends on, the manual workaround that compensates for a known defect, the integration another agency quietly relies on."
+    },
+    {
+      "t": "p",
+      "x": "This discovery work is often underestimated. Talk to the people who use the system daily, review code and data flows where possible, and catalog interfaces to other systems. The result should be a clear picture of capabilities, dependencies, and pain points."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Break the system into pieces worth moving"
+    },
+    {
+      "t": "p",
+      "x": "Incremental modernization works by carving the system into capabilities that can be modernized separately. Common candidates include public-facing services such as applications, payments, and status lookups; internal workflows such as case management steps and approvals; reporting and analytics; and data storage."
+    },
+    {
+      "t": "p",
+      "x": "Prioritize based on user impact, risk, and technical feasibility. A public-facing service that frustrates residents and can be rebuilt with a modern front end, while still reading from the legacy back end, is often a strong first candidate. It delivers visible improvement without requiring the core system to change immediately."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Use patterns that let old and new coexist"
+    },
+    {
+      "t": "p",
+      "x": "Several well-established patterns make incremental change possible. Placing an API layer in front of the legacy system lets new applications use its data and functions without being tightly coupled to it. Routing specific transactions to new components while others continue through the old system, often called the strangler pattern, lets functionality migrate piece by piece. Replicating data into a modern store supports new reporting and analytics without touching the system of record."
+    },
+    {
+      "t": "p",
+      "x": "These patterns add some complexity during the transition, so they need careful design and governance. But they allow agencies to retire legacy functions gradually rather than all at once."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Align procurement with incremental delivery"
+    },
+    {
+      "t": "p",
+      "x": "Procurement can be the biggest obstacle to incremental modernization. Large, fixed-scope contracts written around a complete replacement do not fit well with an approach that learns and adjusts as it goes."
+    },
+    {
+      "t": "p",
+      "x": "Where rules allow, agencies have more flexibility with modular contracts for discrete components, agile delivery arrangements that define outcomes and working practices rather than exhaustive specifications, and staffing or co-managed arrangements that add capacity to internal teams. Engaging procurement and legal partners early helps identify which options are available and how to use them responsibly."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Build internal capability as you go"
+    },
+    {
+      "t": "p",
+      "x": "Modernization is an opportunity to strengthen the agency's own technical capability. Pair outside specialists with internal staff, document decisions and architecture as they are made, and plan explicitly for knowledge transfer. The goal is an agency that can own, maintain, and keep improving its systems after any individual project ends."
+    },
+    {
+      "t": "p",
+      "x": "This matters for legacy knowledge as well. The people who understand the old system are invaluable during transition. Involve them in design, give them time to share what they know, and recognize that their expertise is part of what makes the transition safe."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Measure progress in terms residents and staff notice"
+    },
+    {
+      "t": "p",
+      "x": "Incremental programs need to show progress to sustain support. Choose measures that matter to the people the system serves and the people who run it."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Time for a resident to complete a common transaction.",
+        "Volume of calls or visits caused by system limitations.",
+        "Time for staff to process a typical case.",
+        "Legacy functions retired or no longer in daily use.",
+        "Frequency and duration of unplanned outages."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Reporting on these regularly keeps leadership, oversight bodies, and the public informed and builds confidence for the next increment."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Plan for security and accessibility from the start"
+    },
+    {
+      "t": "p",
+      "x": "New components should meet current security, privacy, and accessibility requirements from the first release. Modernization often exposes legacy data through new channels, so access controls, logging, and data protection need careful attention. Accessibility is equally important for public services and is far easier to build in than to retrofit."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Keep the end state in view"
+    },
+    {
+      "t": "p",
+      "x": "Incremental does not mean aimless. Maintain a target architecture that describes where the agency is heading, and revisit it as you learn. Each increment should move closer to that target, retire something old, or reduce risk. Over time, the legacy system shrinks until what remains can be replaced or retired with far less disruption than a single large cutover would have required."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "onboarding-contractors-productive-week-one",
+  "type": "blog",
+  "typeLabel": "Blog",
+  "title": "Onboarding Contractors So They're Productive in Week One",
+  "excerpt": "Much of a contractor's first week is lost to waiting: for access, for equipment, for context. A short list of work completed before day one changes that.",
+  "date": "2026-07-13",
+  "tags": [
+    "Business Services"
+  ],
+  "image": "/images/cimo/pool-remote-collaboration.webp",
+  "imageAlt": "A professional on a video call with remote teammates from a home workspace",
+  "readMins": 5,
+  "facts": {},
+  "blocks": [
+    {
+      "t": "p",
+      "x": "Organizations bring in contractors because they need skills or capacity quickly. Then, all too often, those contractors spend their first days waiting. Waiting for a laptop. Waiting for system access. Waiting for someone to explain what the project is and where the documentation lives. Every day of waiting costs money and erodes the momentum that justified the engagement in the first place."
+    },
+    {
+      "t": "p",
+      "x": "Getting contractors productive in their first week is not complicated, but it does require doing the work before they arrive. Here is a practical approach."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Start onboarding before the start date"
+    },
+    {
+      "t": "p",
+      "x": "The single biggest improvement most organizations can make is to treat onboarding as something that begins when an offer is accepted, not when the contractor shows up. Access requests, equipment orders, background checks, and compliance training can usually start in parallel as soon as the start date is confirmed."
+    },
+    {
+      "t": "p",
+      "x": "Assign one person on the hiring side to own the pre-start checklist. That person does not have to complete every step, but they should track each item and escalate anything that is stuck."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Know exactly what access is needed"
+    },
+    {
+      "t": "p",
+      "x": "Access delays are the most common reason contractors sit idle. They happen because nobody specified exactly which systems, repositories, environments, and shared folders the role requires, or because approval chains are unclear."
+    },
+    {
+      "t": "p",
+      "x": "For roles you fill repeatedly, maintain a standard access profile listing everything a person in that role typically needs. For new roles, have the hiring manager specify access as part of the request, not after the contractor arrives. Where approvals depend on people who are hard to reach, name a backup approver in advance."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Have equipment ready and tested"
+    },
+    {
+      "t": "p",
+      "x": "If the contractor will use company equipment, it should be imaged, configured, and tested before day one, with the right software installed and network connectivity confirmed. If the contractor will use their own device or their firm's device, confirm the security requirements and any software or virtual desktop setup ahead of time."
+    },
+    {
+      "t": "p",
+      "x": "A short test session before the start date, where the contractor logs in and confirms they can reach key systems, catches problems while there is still time to fix them."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Prepare a written orientation"
+    },
+    {
+      "t": "p",
+      "x": "A concise orientation document saves hours of repeated explanation. It does not need to be elaborate. It should answer the questions every new team member has."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "What is this project or team trying to accomplish, and why does it matter?",
+        "Who are the key people, and what does each of them own?",
+        "Where do the documentation, code, tickets, and shared files live?",
+        "What tools does the team use to communicate, and what are the norms?",
+        "What are the working hours, meeting rhythms, and expectations for availability?",
+        "Who should the contractor go to with questions, and how?"
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Keep it current. An outdated orientation document can be worse than none at all, because it sends people down the wrong path with confidence."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Assign a buddy, not just a manager"
+    },
+    {
+      "t": "p",
+      "x": "Managers are often too busy to answer every small question a new contractor has. Pair each contractor with a peer who knows the work and has time set aside to help during the first couple of weeks. The buddy can walk through the codebase or process, explain unwritten conventions, and make introductions."
+    },
+    {
+      "t": "p",
+      "x": "This is especially valuable for remote contractors, who cannot learn by overhearing conversations or stopping by someone's desk."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Give them real work early"
+    },
+    {
+      "t": "p",
+      "x": "Contractors are usually hired because they are experienced, and most want to contribute quickly. Identify a small, well-defined first task before they start: a defect to fix, a document to review, a test to write, a process to observe and map. It should be meaningful but achievable within the first few days."
+    },
+    {
+      "t": "p",
+      "x": "Completing a real task early builds confidence, exercises access and tools, and reveals any remaining gaps while they are still easy to address."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Check in at the end of week one"
+    },
+    {
+      "t": "p",
+      "x": "A brief conversation at the end of the first week helps both sides. Ask what slowed them down, what is still unclear, and what would help. Use the answers to fix the immediate problem and to improve the process for the next person."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Work with your staffing partner"
+    },
+    {
+      "t": "p",
+      "x": "A good staffing partner can take much of this work off your plate. That can include coordinating background checks and compliance requirements, confirming equipment and access needs with your team, preparing the contractor with information about your environment, and checking in during the first weeks to catch issues early. Make sure your partner knows your onboarding process and who to contact when something is blocked."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Measure and improve"
+    },
+    {
+      "t": "p",
+      "x": "Track one simple measure, such as how long it takes a new contractor to complete their first meaningful task. Watch how it changes as you refine the process. Small improvements to pre-start preparation tend to pay off quickly, and they benefit every contractor who follows."
+    }
+  ]
+}

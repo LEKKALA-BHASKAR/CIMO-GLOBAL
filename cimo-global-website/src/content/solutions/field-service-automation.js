@@ -6,7 +6,7 @@ export default {
   seo: {
     title: 'Field Service & Automation | CIMO Global',
     description:
-      'CIMO Global modernizes field service with digital workflows, smarter scheduling and dispatch, asset visibility, and reporting that improves service quality.',
+      'CIMO Global modernizes field service with digital workflows, smarter scheduling and dispatch, asset visibility, and reporting that lifts service quality.',
   },
   summary:
     'CIMO Global helps organizations connect field technicians, office teams, assets, and systems so service is planned, delivered, and measured with far less guesswork.',
@@ -16,7 +16,7 @@ export default {
     headline: 'Field Operations That Run on Shared Data, Not Guesswork',
     body: [
       'Many field service teams still react to problems as they appear, working from disconnected tools and incomplete information. That costs time, money, and customer goodwill.',
-      'CIMO Global helps organizations bring people, processes, and technology into one connected service model. We provide strategy, implementation leadership, and operating know-how so your field teams can deliver dependable service and keep assets running.',
+      'CIMO Global helps organizations bring people, processes, and technology into one connected service model. We provide strategy, implementation direction, and operating know-how so your field teams can deliver dependable service and keep assets running.',
     ],
     image: '/images/cimo/solution-field-service-automation.webp',
     imageAlt: 'Field technician using a tablet to service industrial equipment on site',
@@ -59,7 +59,7 @@ export default {
         },
         {
           title: 'Operational Insights and Reporting',
-          text: 'Dashboards and analytics give leaders a clear view of field activity, workforce performance, and asset health, so they can act on facts.',
+          text: 'Dashboards and analytics give managers a clear view of field activity, workforce performance, and asset health, so they can act on facts.',
           icon: 'ChartLine',
         },
       ],
@@ -76,7 +76,7 @@ export default {
         { title: 'One Connected System', text: 'Customer demand, asset performance, workforce activity, and back-office operations are designed to work together.' },
         { title: 'Faster Time to Value', text: 'Phased delivery puts the highest-impact capabilities in place first.' },
         { title: 'Consistent Performance at Scale', text: 'Less variation from job to job, with stronger compliance and repeatable results.' },
-        { title: 'Decisions Based on Data', text: 'Performance measures and analytics help leaders tune operations, place resources well, and match service to business priorities.' },
+        { title: 'Decisions Based on Data', text: 'Performance measures and analytics help managers tune operations, place resources well, and match service to business priorities.' },
         { title: 'More Productive Technicians', text: 'Better tools and information free technicians to spend more time on skilled, high-value work.' },
       ],
     },

@@ -1,0 +1,118 @@
+{
+  "slug": "preparing-for-an-s4hana-move",
+  "type": "blog",
+  "typeLabel": "Blog",
+  "title": "Preparing for an S/4HANA Move: What to Settle Before You Start",
+  "excerpt": "A move to SAP S/4HANA is as much a business decision as a technical one. Clarity on approach, data, custom code, and people will shape the program long before the first system is built.",
+  "date": "2026-05-04",
+  "tags": [
+    "SAP"
+  ],
+  "image": "/images/cimo/pool-team-collaboration.webp",
+  "imageAlt": "A project team collaborating around a conference table with laptops",
+  "readMins": 4,
+  "facts": {},
+  "blocks": [
+    {
+      "t": "p",
+      "x": "For organizations running SAP ECC, a move to SAP S/4HANA is either on the horizon or already underway. The decision to move is usually settled. The harder questions are how to move, what to bring along, and how to prepare the organization for change. Programs that answer those questions early tend to run more smoothly than those that discover them along the way."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Choose an approach that fits your goals"
+    },
+    {
+      "t": "p",
+      "x": "There are three broad paths. A new implementation, often called greenfield, starts fresh with standard processes and moves only the data you need. A system conversion, often called brownfield, converts the existing system and preserves configuration and history. Selective data transition approaches sit in between, allowing organizations to reshape parts of their landscape while carrying over selected data and processes."
+    },
+    {
+      "t": "p",
+      "x": "The right choice depends on how well current processes serve the business, how much customization exists, how much history needs to be retained, and how much change the organization can absorb. A company with heavily customized processes that no longer reflect how it works may benefit from a fresh start. A company with stable, well-designed processes may prefer a conversion that minimizes disruption. Make this decision deliberately, with business leaders involved, rather than defaulting to whichever option seems faster."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Understand your custom code"
+    },
+    {
+      "t": "p",
+      "x": "Most long-running ECC systems carry significant custom code. Some of it is essential. Much of it may be unused, redundant with standard functionality now available, or incompatible with the simplified data model in S/4HANA."
+    },
+    {
+      "t": "p",
+      "x": "Run custom code analysis early to understand what is used, what needs adapting, and what can be retired. Usage data from production systems is particularly valuable here. Every piece of custom code you retire before the move is one less thing to remediate, test, and maintain afterward."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Start data cleanup now"
+    },
+    {
+      "t": "p",
+      "x": "Data quality problems that are tolerable in an existing system become blockers in a migration. Duplicate business partners, incomplete material masters, inconsistent customer and vendor records, and open items that should have been closed long ago all need attention."
+    },
+    {
+      "t": "p",
+      "x": "Data cleanup takes longer than most teams expect and depends heavily on business knowledge, not just technical effort. Starting early, assigning data owners, and defining what clean looks like for each key object will pay off throughout the program. Business partner conversion, which brings customer and vendor records together, deserves particular attention."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Review your integration landscape"
+    },
+    {
+      "t": "p",
+      "x": "SAP systems rarely stand alone. Interfaces to warehouses, banks, tax engines, e-commerce platforms, manufacturing systems, and reporting tools all need to be inventoried and assessed. Some will work with minimal change. Others will need to be rebuilt or replaced, especially where older integration technologies are involved."
+    },
+    {
+      "t": "p",
+      "x": "An integration inventory, with an owner and a criticality rating for each interface, helps scope the work and plan testing. It is also a good opportunity to consolidate and modernize integration patterns."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Plan the people side early"
+    },
+    {
+      "t": "p",
+      "x": "Technology is only part of an S/4HANA program. New user experiences, changed transactions, redesigned processes, and new reporting tools all affect how people work. Change management and training are often underfunded and started too late."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Identify the roles and teams most affected and engage them early in design.",
+        "Build a network of business champions who can test, give feedback, and support peers.",
+        "Communicate clearly and repeatedly about what is changing, when, and why.",
+        "Design training around real tasks in each role, not generic system navigation.",
+        "Plan for support after go-live, when questions and issues peak."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Business process owners need to be available throughout the program, not just at kickoff and sign-off. Backfilling their day-to-day responsibilities, through internal reassignment or contract support, is often what makes that availability possible."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Line up the right skills"
+    },
+    {
+      "t": "p",
+      "x": "S/4HANA programs draw on functional consultants, technical developers, data migration specialists, integration architects, testers, and change management professionals, often at different points in the timeline. Experienced SAP talent is in steady demand, so planning resourcing early matters."
+    },
+    {
+      "t": "p",
+      "x": "Think about which capabilities you want to build internally for the long term and which you need only for the program. A mix of internal staff, partner-led workstreams, and specialists brought in for specific phases can give the program what it needs without overcommitting."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Do the homework before the program starts"
+    },
+    {
+      "t": "p",
+      "x": "Many of these activities, including custom code analysis, data cleanup, integration inventory, and stakeholder engagement, can begin before a formal program is launched. Doing that groundwork early reduces uncertainty, sharpens estimates, and gives the program a stronger start. It also gives leadership a clearer basis for deciding on approach, timing, and investment."
+    }
+  ]
+}

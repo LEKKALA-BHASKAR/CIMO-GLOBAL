@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "staffing-co-managed-or-fully-managed-delivery",
+    "type": "blog",
+    "title": "Staffing, Co-Managed, or Fully Managed: How to Choose the Right Delivery Model",
+    "excerpt": "The right engagement model depends less on budget than on who owns the outcome, who directs the work, and how much management capacity you really have. Here is a practical way to decide.",
+    "date": "2026-10-19",
+    "tags": [
+      "Business Services"
+    ],
+    "image": "/images/cimo/pool-recruiter-conversation.webp",
+    "imageAlt": "A recruiter and a professional in conversation across a table in a bright office",
+    "readMins": 5
+  },
+  {
+    "slug": "ai-adoption-roadmap-that-survives-operations",
+    "type": "industry-commentary",
+    "title": "Building an AI Adoption Roadmap That Survives Contact With Operations",
+    "excerpt": "AI roadmaps tend to look convincing in a slide deck and fragile on the front line. The difference is rarely the model. It is ownership, data, workflow fit, and the unglamorous work of running something in production.",
+    "date": "2026-10-05",
+    "tags": [
+      "Technologies"
+    ],
+    "image": "/images/cimo/pool-consulting-workshop.webp",
+    "imageAlt": "A consulting workshop with team members mapping ideas on a whiteboard",
+    "readMins": 5
+  },
+  {
+    "slug": "cloud-cost-governance-basics",
+    "type": "blog",
+    "title": "Cloud Cost Governance Basics: FinOps Without the Jargon",
+    "excerpt": "Cloud bills rarely spiral because of one bad decision. They grow through many small ones nobody was asked to own. A few plain habits around visibility, ownership, and review go a long way.",
+    "date": "2026-09-21",
+    "tags": [
+      "AWS",
+      "Technologies"
+    ],
+    "image": "/images/cimo/pool-datacenter.webp",
+    "imageAlt": "Rows of server racks in a dimly lit data center aisle",
+    "readMins": 4
+  },
+  {
+    "slug": "why-computer-system-validation-projects-run-late",
+    "type": "industry-commentary",
+    "title": "Why Computer System Validation Projects Run Late",
+    "excerpt": "Validation delays rarely come from the testing itself. They come from untestable requirements, late risk decisions, documentation built after the fact, and review cycles nobody planned for.",
+    "date": "2026-09-08",
+    "tags": [
+      "Life Sciences"
+    ],
+    "image": "/images/cimo/pool-lab-research.webp",
+    "imageAlt": "A scientist working with samples at a laboratory bench",
+    "readMins": 5
+  },
+  {
+    "slug": "modernizing-public-sector-legacy-systems-incrementally",
+    "type": "blog",
+    "title": "Modernizing Public-Sector Legacy Systems One Step at a Time",
+    "excerpt": "Large replacement programs carry large risks. Incremental modernization lets agencies improve services, reduce dependence on aging platforms, and build internal capability without betting everything on a single cutover.",
+    "date": "2026-08-24",
+    "tags": [
+      "Public Sector",
+      "Government"
+    ],
+    "image": "/images/cimo/pool-city-skyline.webp",
+    "imageAlt": "A city skyline with civic and office buildings at dusk",
+    "readMins": 5
+  },
+  {
+    "slug": "securing-ot-environments-manufacturing-energy",
+    "type": "industry-commentary",
+    "title": "Securing OT Environments in Manufacturing and Energy",
+    "excerpt": "Operational technology was built for reliability and safety, not connectivity. As plants and grids become more connected, security has to work with the realities of uptime, legacy equipment, and the people who run them.",
+    "date": "2026-08-03",
+    "tags": [
+      "Energy",
+      "Consumer & Industrial"
+    ],
+    "image": "/images/cimo/pool-factory-automation.webp",
+    "imageAlt": "Robotic arms and automated equipment on a factory production line",
+    "readMins": 4
+  },
+  {
+    "slug": "onboarding-contractors-productive-week-one",
+    "type": "blog",
+    "title": "Onboarding Contractors So They're Productive in Week One",
+    "excerpt": "Much of a contractor's first week is lost to waiting: for access, for equipment, for context. A short list of work completed before day one changes that.",
+    "date": "2026-07-13",
+    "tags": [
+      "Business Services"
+    ],
+    "image": "/images/cimo/pool-remote-collaboration.webp",
+    "imageAlt": "A professional on a video call with remote teammates from a home workspace",
+    "readMins": 5
+  },
+  {
+    "slug": "health-information-management-modernization-priorities",
+    "type": "blog",
+    "title": "Health Information Management Modernization: Where to Focus First",
+    "excerpt": "HIM teams sit at the center of documentation, coding, release of information, and data integrity. Modernizing well means sequencing technology, workflow, and workforce changes around the problems that matter most.",
+    "date": "2026-06-15",
+    "tags": [
+      "Healthcare"
+    ],
+    "image": "/images/cimo/pool-healthcare-technology.webp",
+    "imageAlt": "A clinician reviewing patient information on a digital screen in a hospital setting",
+    "readMins": 4
+  },
+  {
+    "slug": "preparing-for-an-s4hana-move",
+    "type": "blog",
+    "title": "Preparing for an S/4HANA Move: What to Settle Before You Start",
+    "excerpt": "A move to SAP S/4HANA is as much a business decision as a technical one. Clarity on approach, data, custom code, and people will shape the program long before the first system is built.",
+    "date": "2026-05-04",
+    "tags": [
+      "SAP"
+    ],
+    "image": "/images/cimo/pool-team-collaboration.webp",
+    "imageAlt": "A project team collaborating around a conference table with laptops",
+    "readMins": 4
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "slug": "securing-ot-environments-manufacturing-energy",
+  "type": "industry-commentary",
+  "typeLabel": "Industry Commentary",
+  "title": "Securing OT Environments in Manufacturing and Energy",
+  "excerpt": "Operational technology was built for reliability and safety, not connectivity. As plants and grids become more connected, security has to work with the realities of uptime, legacy equipment, and the people who run them.",
+  "date": "2026-08-03",
+  "tags": [
+    "Energy",
+    "Consumer & Industrial"
+  ],
+  "image": "/images/cimo/pool-factory-automation.webp",
+  "imageAlt": "Robotic arms and automated equipment on a factory production line",
+  "readMins": 4,
+  "facts": {},
+  "blocks": [
+    {
+      "t": "p",
+      "x": "Operational technology runs the physical world: the control systems, sensors, programmable logic controllers, and human-machine interfaces that keep production lines moving, pipelines flowing, and power reaching customers. For a long time, these environments were isolated by design. That isolation has steadily eroded as organizations connect plants and field assets to enterprise networks, cloud analytics, remote support, and vendor platforms."
+    },
+    {
+      "t": "p",
+      "x": "The result is a set of environments that are increasingly reachable but were never designed with modern threats in mind. Securing them requires a different approach than securing corporate IT, one that starts from safety and availability rather than confidentiality."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Priorities are different on the plant floor"
+    },
+    {
+      "t": "p",
+      "x": "In IT, the usual priority is protecting data. In OT, the priority is keeping processes safe and running. A security control that causes a controller to reboot or a network to slow down can have physical consequences, from spoiled batches to equipment damage to safety incidents."
+    },
+    {
+      "t": "p",
+      "x": "That difference shapes everything. Patching may only be possible during planned outages. Active scanning can disrupt fragile devices. Endpoint agents may not be supported on older systems or may affect vendor support agreements. Security teams that bring IT practices into OT without adapting them tend to meet resistance, often for good reason."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Start with an accurate inventory"
+    },
+    {
+      "t": "p",
+      "x": "You cannot protect what you do not know is there. Many facilities lack a complete, current inventory of their OT assets, including firmware versions, network connections, and remote access paths. Equipment installed long ago by contractors or integrators may not be documented anywhere."
+    },
+    {
+      "t": "p",
+      "x": "Passive network monitoring tools designed for industrial protocols can build an inventory without disturbing devices. Combine that with site walkdowns and conversations with operators and maintenance staff, who often know about connections that never made it into any diagram."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Segment networks deliberately"
+    },
+    {
+      "t": "p",
+      "x": "Segmentation is one of the most effective controls available in OT. Reference models such as the Purdue model, and the zones-and-conduits approach in the ISA/IEC 62443 series of standards, provide a structure for separating enterprise systems from control systems and for separating control systems from one another."
+    },
+    {
+      "t": "p",
+      "x": "In practice, this means placing a well-managed boundary, often an industrial demilitarized zone, between corporate and plant networks, restricting traffic to what is specifically needed, and avoiding flat networks where any device can reach any other. Segmentation limits how far an intrusion can spread and makes monitoring more meaningful."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Control remote access tightly"
+    },
+    {
+      "t": "p",
+      "x": "Remote access is one of the most common paths into OT environments. Vendors, integrators, and internal engineers all need it, and over the years many sites accumulate a patchwork of modems, remote desktop tools, and shared accounts."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Consolidate remote access through a small number of managed, monitored paths.",
+        "Require individual accounts and multifactor authentication for every user, including vendors.",
+        "Grant access for specific sessions and time windows rather than leaving it permanently open.",
+        "Record or log sessions on critical systems so activity can be reviewed.",
+        "Remove access promptly when contracts end or roles change."
+      ]
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Monitor for what normal looks like"
+    },
+    {
+      "t": "p",
+      "x": "OT networks tend to be more predictable than IT networks. The same devices talk to each other in the same ways, often on fixed schedules. That predictability is an advantage, because deviations from normal behavior stand out. Industrial monitoring tools can alert on new devices, unexpected communication paths, or unusual commands sent to controllers."
+    },
+    {
+      "t": "p",
+      "x": "Monitoring only helps if someone responds. Define who reviews alerts, how OT and IT security teams coordinate, and when operations must be involved before any action is taken."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Plan incident response with operations"
+    },
+    {
+      "t": "p",
+      "x": "Incident response in OT cannot follow an IT playbook unchanged. Isolating a compromised laptop is routine. Isolating a controller may stop a process mid-cycle. Response plans should be built jointly by security, engineering, and operations, with clear decision rights about when to shut down, when to run in a degraded mode, and when to continue under close observation."
+    },
+    {
+      "t": "p",
+      "x": "Exercises help. Walking through a realistic scenario with plant leadership, control engineers, and security staff reveals gaps in communication and authority far more effectively than a document review."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Bridge the skills gap"
+    },
+    {
+      "t": "p",
+      "x": "One of the hardest parts of OT security is finding people who understand both industrial processes and cybersecurity. Control engineers know the systems deeply but may not have security training. Security professionals know threats but may not understand process constraints. Cross-training, joint teams, and specialists who have worked in both worlds help close that gap."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Make it part of operations, not a project"
+    },
+    {
+      "t": "p",
+      "x": "OT security is never finished. New equipment arrives, vendors change, and connections multiply. The organizations that make steady progress treat security as part of how plants and field assets are operated and maintained, with clear ownership, regular review, and leadership that understands the link between security and safety."
+    }
+  ]
+}

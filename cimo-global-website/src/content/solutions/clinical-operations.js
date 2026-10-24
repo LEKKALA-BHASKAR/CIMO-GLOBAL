@@ -39,7 +39,7 @@ export default {
         },
         {
           title: 'Trial Execution and Oversight',
-          text: 'We put structured oversight in place so sponsor teams, CROs, and other providers stay coordinated. Leaders get the visibility they need to make timely calls while the study is underway.',
+          text: 'We put structured oversight in place so sponsor teams, CROs, and other providers stay coordinated. Decision makers get the visibility they need to make timely calls while the study is underway.',
           icon: 'Eye',
         },
         {
@@ -74,7 +74,7 @@ export default {
       image: '/images/cimo/pool-healthcare-technology.webp',
       imageAlt: 'Healthcare professionals working with digital clinical technology',
       items: [
-        { title: 'Control and Visibility', text: 'Governance, reporting, and oversight routines that give leaders a clear view of risk and progress.' },
+        { title: 'Control and Visibility', text: 'Governance, reporting, and oversight routines that give management a clear view of risk and progress.' },
         { title: 'Connected Systems and Data', text: 'Clinical platforms mapped to real workflows, which improves coordination and the quality of study data.' },
         { title: 'Inspection Readiness', text: 'Documentation habits and processes built so audits and inspections are routine rather than disruptive.' },
         { title: 'Delivery That Scales', text: 'Support sized to the complexity of each study, the breadth of the portfolio, and the maturity of your organization.' },

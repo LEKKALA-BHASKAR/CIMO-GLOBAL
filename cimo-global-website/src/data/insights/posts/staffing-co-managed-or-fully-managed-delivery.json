@@ -1,0 +1,121 @@
+{
+  "slug": "staffing-co-managed-or-fully-managed-delivery",
+  "type": "blog",
+  "typeLabel": "Blog",
+  "title": "Staffing, Co-Managed, or Fully Managed: How to Choose the Right Delivery Model",
+  "excerpt": "The right engagement model depends less on budget than on who owns the outcome, who directs the work, and how much management capacity you really have. Here is a practical way to decide.",
+  "date": "2026-10-19",
+  "tags": [
+    "Business Services"
+  ],
+  "image": "/images/cimo/pool-recruiter-conversation.webp",
+  "imageAlt": "A recruiter and a professional in conversation across a table in a bright office",
+  "readMins": 5,
+  "facts": {},
+  "blocks": [
+    {
+      "t": "p",
+      "x": "Most organizations reach for outside help the same way: they notice a gap, open a requisition, and ask a partner to fill it. That works well when the gap is a person. It works less well when the gap is a capability, a team, or an outcome nobody inside has time to own. Choosing the delivery model before choosing the people saves a lot of rework later."
+    },
+    {
+      "t": "p",
+      "x": "There are three broad models worth understanding: staff augmentation, co-managed delivery, and fully managed delivery. Each one moves a different amount of responsibility across the table. None is inherently better. The right choice depends on what you need to control and what you are willing to hand off."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Staff augmentation: you direct the work"
+    },
+    {
+      "t": "p",
+      "x": "In a staffing model, the partner finds, vets, and employs skilled professionals who join your team and take direction from your managers. You set priorities, review the work, and own the result. The partner owns sourcing, compliance, payroll, and the replacement process if a fit does not work out."
+    },
+    {
+      "t": "p",
+      "x": "This model fits when you already have strong leadership and clear processes, and the constraint is simply capacity or a specialized skill. It is also the most flexible option. You can scale up for a release, a regulatory deadline, or a seasonal peak and scale back down without restructuring."
+    },
+    {
+      "t": "p",
+      "x": "The tradeoff is management load. Every augmented professional is another person your leaders must onboard, prioritize, and coach. If your managers are already stretched, adding headcount can slow a team down before it speeds it up."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Co-managed delivery: you share the work"
+    },
+    {
+      "t": "p",
+      "x": "Co-managed delivery splits accountability. Your organization typically keeps ownership of strategy, architecture, and key decisions, while the partner takes responsibility for a defined scope: a workstream, a support tier, a testing function, or a set of deliverables. The partner brings its own leads, who manage day-to-day execution and report against agreed measures."
+    },
+    {
+      "t": "p",
+      "x": "This model works well when you want to keep institutional knowledge and decision rights close, but you do not want to supervise every task. It is common in system implementations, application support, and validation work, where an internal owner sets the direction and an external team runs the engine."
+    },
+    {
+      "t": "p",
+      "x": "The key to making co-managed delivery succeed is a clear line between the two sides. Ambiguity about who approves what, who escalates to whom, and who owns a defect is where these engagements struggle. A short responsibility matrix agreed at the start prevents most of those problems."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Fully managed delivery: the partner owns the outcome"
+    },
+    {
+      "t": "p",
+      "x": "In a fully managed model, you define the outcome and the service levels, and the partner owns how the work gets done. Staffing, tooling, process, and quality management sit with the partner. You manage the relationship and the results rather than the people."
+    },
+    {
+      "t": "p",
+      "x": "This model fits mature, well-understood functions where the work can be described in terms of outputs: ongoing application management, infrastructure operations, service desk, or a recurring reporting process. It frees internal leaders to focus on the work that differentiates the business."
+    },
+    {
+      "t": "p",
+      "x": "The tradeoff is control and transition effort. Moving a function to a managed model requires documenting how it runs today, agreeing on what good looks like, and planning a careful handover. Skipping that groundwork is the most common reason managed engagements disappoint."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Questions that point to the right model"
+    },
+    {
+      "t": "p",
+      "x": "Before deciding, work through a few honest questions with the people who will live with the result."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Who should own the outcome if something goes wrong: an internal leader, a shared team, or the partner?",
+        "Do your managers have real capacity to direct additional people, or are they already at their limit?",
+        "Is the work well defined enough to describe in outputs and service levels, or is it still evolving?",
+        "How much institutional knowledge needs to stay inside the organization long term?",
+        "How quickly do you need to scale up, and how likely is it that you will scale back down?"
+      ]
+    },
+    {
+      "t": "p",
+      "x": "If the answers point toward internal ownership and strong management capacity, staffing is usually the simplest path. If you want to keep decisions close but need someone else to run execution, co-managed delivery is a good middle ground. If the work is stable and the goal is to free up leadership attention, a fully managed model is worth exploring."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Models can change over time"
+    },
+    {
+      "t": "p",
+      "x": "The choice is not permanent. Many engagements start as staff augmentation while a team learns what a function really requires, shift to co-managed delivery once the scope is clear, and eventually become a managed service when the work is routine. Others move in the opposite direction, bringing a function back in-house after a partner has stabilized it."
+    },
+    {
+      "t": "p",
+      "x": "What matters is making the choice deliberately and revisiting it as circumstances change. A good partner should be willing to recommend a lighter model when it fits, and to tell you when the work has outgrown the current arrangement."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "A practical starting point"
+    },
+    {
+      "t": "p",
+      "x": "If you are unsure, start by writing a one-page description of the problem: what needs to get done, who currently owns it, what is not working, and what success would look like by the end of the next planning cycle. That page usually makes the right model obvious. It also gives any partner you talk to a much better basis for a useful conversation."
+    }
+  ]
+}

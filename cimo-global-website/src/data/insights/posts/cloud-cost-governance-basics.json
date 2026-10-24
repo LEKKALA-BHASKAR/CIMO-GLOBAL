@@ -1,0 +1,123 @@
+{
+  "slug": "cloud-cost-governance-basics",
+  "type": "blog",
+  "typeLabel": "Blog",
+  "title": "Cloud Cost Governance Basics: FinOps Without the Jargon",
+  "excerpt": "Cloud bills rarely spiral because of one bad decision. They grow through many small ones nobody was asked to own. A few plain habits around visibility, ownership, and review go a long way.",
+  "date": "2026-09-21",
+  "tags": [
+    "AWS",
+    "Technologies"
+  ],
+  "image": "/images/cimo/pool-datacenter.webp",
+  "imageAlt": "Rows of server racks in a dimly lit data center aisle",
+  "readMins": 4,
+  "facts": {},
+  "blocks": [
+    {
+      "t": "p",
+      "x": "Cloud spending has a way of surprising people. The first few months after a migration look reasonable, then the bill starts creeping upward, and before long finance is asking questions nobody in engineering can answer quickly. The cause is rarely a single mistake. It is usually dozens of small decisions made by people who were never asked to think about cost."
+    },
+    {
+      "t": "p",
+      "x": "FinOps is the industry term for managing cloud spend collaboratively across engineering, finance, and the business. The ideas behind it are straightforward, even if the vocabulary can be off-putting. This guide covers the basics in plain language."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Make spending visible to the people who cause it"
+    },
+    {
+      "t": "p",
+      "x": "Engineers make most cloud cost decisions, often without seeing the cost. They choose instance sizes, storage classes, data transfer patterns, and how long test environments stay running. If they never see what those choices cost, they cannot be expected to optimize them."
+    },
+    {
+      "t": "p",
+      "x": "The first step is getting cost data in front of the teams that generate it, in a form they can act on. On AWS, that typically means activating cost allocation tags, using Cost Explorer views, and setting budget alerts scoped to specific teams or applications. Other platforms offer equivalents. The goal is that any team can answer a simple question: what did we spend last month, and on what?"
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Tag consistently, from the start"
+    },
+    {
+      "t": "p",
+      "x": "Visibility depends on knowing who owns each resource. A tagging standard defines a short list of required labels, such as application, environment, cost center, and owner, and applies them to everything that gets provisioned."
+    },
+    {
+      "t": "p",
+      "x": "The hard part is enforcement. Tags added manually after the fact tend to be incomplete. It is far more reliable to require tags in infrastructure-as-code templates and to block or flag resources created without them. Untagged spend should be treated as a problem to fix, not a category to report."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Assign ownership, not just budgets"
+    },
+    {
+      "t": "p",
+      "x": "A budget without an owner is just a number. Every significant area of spend should have a named team responsible for understanding it, explaining changes, and acting when it drifts. That team does not need to approve every resource, but it should review spend regularly and know where the money is going."
+    },
+    {
+      "t": "p",
+      "x": "Finance plays an important role too. Finance partners help translate technical spend into business terms, forecast future costs, and flag when spending patterns diverge from plans. The most effective setups have engineering and finance looking at the same data together."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Focus on the common sources of waste"
+    },
+    {
+      "t": "p",
+      "x": "Most organizations find the same handful of issues when they first look closely at their cloud bill. Addressing them does not require advanced tooling."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Idle resources: development and test environments left running overnight and on weekends, or servers that outlived the project that needed them.",
+        "Oversized resources: instances provisioned for peak load that rarely arrives, or databases sized generously just to be safe.",
+        "Forgotten storage: old snapshots, unattached volumes, and log data retained far longer than any policy requires.",
+        "Data transfer: architectures that move data between regions or out of the cloud more than necessary.",
+        "Missed commitments: steady, predictable workloads running at on-demand rates instead of using savings plans or reserved capacity."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Each of these can be found with built-in reporting. Scheduling non-production environments to shut down outside working hours, and reviewing rightsizing recommendations on a regular cadence, are two of the simplest habits to adopt."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Build a regular review rhythm"
+    },
+    {
+      "t": "p",
+      "x": "Cost governance works best as a routine, not a crisis response. A monthly review where each owning team looks at its spend, explains significant changes, and agrees on any actions keeps costs from drifting quietly. Larger commitment decisions, such as purchasing savings plans, can be reviewed less often with finance involved."
+    },
+    {
+      "t": "p",
+      "x": "Keep the review short and focused. The purpose is not to defend every line item but to make sure someone is paying attention and that surprises are caught early."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Make cost part of design conversations"
+    },
+    {
+      "t": "p",
+      "x": "The most effective cost decisions happen before anything is built. When teams review an architecture, cost should sit alongside performance, security, and reliability as a design consideration. That does not mean always choosing the cheapest option. It means understanding the cost implications of a choice and making it deliberately."
+    },
+    {
+      "t": "p",
+      "x": "Some teams add a simple cost estimate to their design templates or pull request checklists. Others include a cost check in their release readiness review. Small prompts like these build cost awareness into everyday work without slowing anyone down."
+    },
+    {
+      "t": "h",
+      "l": 2,
+      "x": "Start small and build the habit"
+    },
+    {
+      "t": "p",
+      "x": "You do not need a dedicated FinOps team or a new platform to begin. Pick one application or business unit, get its spend visible and tagged, assign an owner, and hold a monthly review. Once that pattern works, extend it. Over time, cost awareness becomes part of how teams operate rather than something imposed from outside."
+    }
+  ]
+}
