@@ -4,17 +4,20 @@ import { ArrowRight } from 'lucide-react'
 import SectionHeader from '../ui/SectionHeader.jsx'
 import { ArrowLink } from '../ui/Button.jsx'
 import Img from '../ui/Img.jsx'
+import Icon from '../ui/Icon.jsx'
 import InsightCard from '../cards/InsightCard.jsx'
 import { catalog, loadInsightsIndex } from '../../lib/content.js'
 import { industryOrder, serviceOrder, solutionGroups, offMenuSolutions } from '../../data/taxonomy.js'
 import { serviceModelsIntro } from '../../data/site.js'
+import { hasImage } from '../../lib/images.js'
+import BrandArt from '../brand/BrandArt.jsx'
 
 export function ServiceModels({ s = {} }) {
   return (
     <>
       <SectionHeader
         eyebrow={s.eyebrow || 'How we engage'}
-        title={s.title || 'Explore Our Service Models'}
+        title={s.title || 'Three Ways to Work With Us'}
         intro={s.intro || serviceModelsIntro}
       />
       <ul className="model-grid" role="list">
@@ -24,7 +27,7 @@ export function ServiceModels({ s = {} }) {
           return (
             <li key={slug} className="model-card">
               <div className="model-card__media">
-                <Img src={m.cardImage || m.heroImage} alt="" />
+                {hasImage(m.cardImage) ? <Img src={m.cardImage} alt="" /> : <div className="model-card__art"><BrandArt /></div>}
                 <span className="model-card__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
               </div>
               <div className="model-card__body">
@@ -44,7 +47,7 @@ export function SolutionGroups({ s = {} }) {
   const groups = solutionGroups.filter((g) => !s.groups || s.groups.includes(g.id))
   return (
     <>
-      <SectionHeader eyebrow={s.eyebrow || 'Solutions'} title={s.title || 'Comprehensive Solutions Across Technology, Science & Operations'} intro={s.intro} />
+      <SectionHeader eyebrow={s.eyebrow || 'Solutions'} title={s.title || 'Solutions Across Technology, Science, and Operations'} intro={s.intro} />
       <div className={`sol-groups sol-groups--${groups.length}`}>
         {groups.map((g) => (
           <div key={g.id} className="sol-group">
@@ -76,7 +79,7 @@ export function IndustryGrid({ s = {} }) {
     <>
       <SectionHeader
         eyebrow={s.eyebrow || 'Industries'}
-        title={s.title || 'Deep Expertise Across Critical Industries'}
+        title={s.title || 'Industries We Serve'}
         intro={s.intro}
         align={s.align}
       />
@@ -86,7 +89,7 @@ export function IndustryGrid({ s = {} }) {
           if (!ind) return null
           return (
             <li key={slug} className="industry-card">
-              {ind.icon && <Img src={ind.icon} alt="" className="industry-card__icon" width="48" height="48" />}
+              {ind.iconName && <span className="industry-card__icon"><Icon name={ind.iconName} /></span>}
               <h3 className="industry-card__title">
                 <Link to={ind.path} className="stretched-link">{ind.title}</Link>
               </h3>

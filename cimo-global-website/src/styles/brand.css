@@ -1,0 +1,56 @@
+/* ---------- CIMO Global logo ---------- */
+.cimo-logo { display: inline-flex; align-items: center; gap: 10px; color: var(--c-ink); line-height: 1; }
+.cimo-logo--dark { color: #fff; }
+.cimo-logo__word { display: grid; gap: 3px; }
+.cimo-logo__name { font-weight: 800; font-size: 1.375rem; letter-spacing: 0.06em; }
+.cimo-logo__sub { font-weight: 600; font-size: 0.625rem; letter-spacing: 0.42em; color: var(--c-text-muted); padding-left: 1px; }
+.cimo-logo--dark .cimo-logo__sub { color: var(--c-on-dark-muted); }
+.cimo-mark { overflow: visible; color: var(--c-ink); flex: none; }
+.cimo-logo--dark .cimo-mark { color: #fff; }
+.cimo-mark__orbit { transform-origin: 24px 24px; transform-box: view-box; }
+.cimo-mark__core { transform-origin: 24px 24px; transform-box: view-box; }
+
+/* load-in: orbit draws, core pops, node travels a full orbit into place, wordmark rises */
+.cimo-mark--animate .cimo-mark__arc { stroke-dasharray: 100; stroke-dashoffset: 100; animation: cimo-draw 1.1s 0.1s var(--ease) forwards; }
+.cimo-mark--animate .cimo-mark__core { transform: scale(0); animation: cimo-pop 0.6s 0.35s cubic-bezier(.3,1.6,.5,1) forwards; }
+.cimo-mark--animate .cimo-mark__orbit { transform: rotate(-360deg); opacity: 0; animation: cimo-orbit 1.4s 0.25s var(--ease) forwards; }
+.cimo-logo--animate .cimo-logo__word > * { opacity: 0; transform: translateY(6px); animation: cimo-rise 0.6s var(--ease) forwards; }
+.cimo-logo--animate .cimo-logo__name { animation-delay: 0.55s; }
+.cimo-logo--animate .cimo-logo__sub { animation-delay: 0.75s; }
+/* hover: the satellite takes another lap */
+a:hover > .cimo-logo .cimo-mark__orbit, .cimo-logo:hover .cimo-mark__orbit { animation: cimo-lap 1s var(--ease); opacity: 1; transform: none; }
+.cimo-mark__node { filter: drop-shadow(0 0 3px rgb(18 201 168 / 0.8)); }
+
+@keyframes cimo-draw { to { stroke-dashoffset: 0; } }
+@keyframes cimo-pop { to { transform: scale(1); } }
+@keyframes cimo-orbit { 0% { opacity: 0; transform: rotate(-360deg); } 15% { opacity: 1; } 100% { opacity: 1; transform: rotate(0deg); } }
+@keyframes cimo-lap { from { transform: rotate(-360deg); } to { transform: rotate(0deg); } }
+@keyframes cimo-rise { to { opacity: 1; transform: none; } }
+
+/* ---------- Brand artwork ---------- */
+.brand-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.brand-art__orbits { transform-origin: 640px 260px; transform-box: view-box; animation: art-breathe 9s ease-in-out infinite; }
+.brand-art__spin { transform-origin: 640px 260px; transform-box: view-box; animation: art-spin 24s linear infinite; }
+.brand-art__nodes circle { animation: art-pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.brand-art__net { animation: art-fade 6s ease-in-out infinite alternate; }
+@keyframes art-spin { to { transform: rotate(360deg); } }
+@keyframes art-breathe { 50% { transform: scale(1.03); } }
+@keyframes art-pulse { 0%, 100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.7); } }
+@keyframes art-fade { from { opacity: 0.55; } to { opacity: 1; } }
+
+/* Branded hero background when a page has no photo */
+.hero-brand-bg { position: absolute; inset: 0; z-index: -1; background: radial-gradient(120% 120% at 100% 0%, #13306b 0%, var(--c-dark) 55%); overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cimo-mark--animate .cimo-mark__arc { stroke-dashoffset: 0; animation: none; }
+  .cimo-mark--animate .cimo-mark__core, .cimo-mark--animate .cimo-mark__orbit { transform: none; opacity: 1; animation: none; }
+  .cimo-logo--animate .cimo-logo__word > * { opacity: 1; transform: none; animation: none; }
+  .brand-art *, .brand-art__orbits, .brand-art__spin { animation: none !important; }
+}
+
+/* Keep text legible: artwork fades out toward the text column */
+.hero-brand-bg .brand-art, .home-hero__art { -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.35) 30%, #000 60%); mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.35) 30%, #000 60%); }
+@media (max-width: 899px) {
+  .hero-brand-bg .brand-art, .home-hero__art { -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgb(0 0 0 / 0.25) 50%, #000 100%); mask-image: linear-gradient(180deg, transparent 0%, rgb(0 0 0 / 0.25) 50%, #000 100%); }
+}
+.home-hero__emblem .cimo-mark { color: #fff; }

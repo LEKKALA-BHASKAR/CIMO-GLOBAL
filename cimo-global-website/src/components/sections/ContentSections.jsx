@@ -4,7 +4,8 @@ import SmartLink from '../ui/SmartLink.jsx'
 import Button, { ArrowLink } from '../ui/Button.jsx'
 import Img from '../ui/Img.jsx'
 import SectionHeader from '../ui/SectionHeader.jsx'
-import { toArray } from '../../lib/format.js'
+import Icon from '../ui/Icon.jsx'
+import { toArray, slugify } from '../../lib/format.js'
 
 /** Replace occurrences of link texts inside a string with links. */
 export function RichText({ text, links }) {
@@ -89,7 +90,8 @@ export function Cards({ s }) {
               <div className="card__media"><Img src={it.image} alt={it.imageAlt || ''} /></div>
             )}
             <div className="card__body">
-              {variant === 'icon' && it.image && <Img src={it.image} alt="" className="card__icon" width="56" height="56" />}
+              {it.icon && <span className="card__icon-wrap"><Icon name={it.icon} /></span>}
+              {!it.icon && variant === 'icon' && it.image && <Img src={it.image} alt="" className="card__icon" width="56" height="56" />}
               {variant === 'plain' && s.numbered && <span className="card__index">{String(i + 1).padStart(2, '0')}</span>}
               {it.title && (
                 <h3 className="card__title">
@@ -296,7 +298,7 @@ export function Logos({ s }) {
           <li key={l.name} className="logo-card">
             <Img src={l.image} alt={`${l.name} partner badge`} />
             <p className="logo-card__name">{l.name}</p>
-            {l.to && <ArrowLink to={l.to} aria-label={`Learn more about Oxford and ${l.name}`}>Learn more</ArrowLink>}
+            {l.to && <ArrowLink to={l.to} aria-label={`Learn more about ${l.name}`}>Learn more</ArrowLink>}
           </li>
         ))}
       </ul>
@@ -311,7 +313,7 @@ export function Matrix({ s }) {
       <SectionHeader eyebrow={s.eyebrow || 'Compare service models'} title={s.title} intro={s.intro} />
       <div className="matrix" role="region" aria-labelledby={capId} tabIndex={0}>
         <table>
-          <caption id={capId} className="visually-hidden">Who owns each responsibility under each Oxford service model</caption>
+          <caption id={capId} className="visually-hidden">Who owns each responsibility under each CIMO Global engagement model</caption>
           <thead>
             <tr>
               <th scope="col">Responsibility</th>
@@ -323,7 +325,7 @@ export function Matrix({ s }) {
               <tr key={r.label}>
                 <th scope="row">{r.label}</th>
                 {r.values.map((v, i) => (
-                  <td key={i}><span className={`pill pill--${v.toLowerCase()}`}>{v}</span></td>
+                  <td key={i}><span className={`pill pill--${slugify(v)}`}>{v}</span></td>
                 ))}
               </tr>
             ))}
@@ -332,8 +334,8 @@ export function Matrix({ s }) {
       </div>
       <div className="matrix__legend" aria-hidden="true">
         <span className="pill pill--client">Client</span> led by your team
-        <span className="pill pill--shared">Shared</span> client + Oxford
-        <span className="pill pill--oxford">Oxford</span> led by Oxford
+        <span className="pill pill--shared">Shared</span> client + CIMO Global
+        <span className="pill pill--cimo-global">CIMO Global</span> led by CIMO Global
       </div>
       {s.cta && (
         <div className="matrix__cta">

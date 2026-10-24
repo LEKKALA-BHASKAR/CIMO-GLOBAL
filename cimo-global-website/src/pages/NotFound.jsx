@@ -4,7 +4,7 @@ import { useHead } from '../lib/head.jsx'
 import Button from '../components/ui/Button.jsx'
 
 export default function NotFound() {
-  useHead({ title: 'Page not found | Oxford', description: 'The page you were looking for could not be found.', noindex: true })
+  useHead({ title: 'Page not found | CIMO Global', description: 'The page you were looking for could not be found.', noindex: true })
   return (
     <section className="section not-found">
       <div className="container container--narrow">

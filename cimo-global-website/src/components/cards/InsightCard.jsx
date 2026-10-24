@@ -1,6 +1,8 @@
 import { Link } from 'react-router'
 import { Clock } from 'lucide-react'
 import Img from '../ui/Img.jsx'
+import BrandArt from '../brand/BrandArt.jsx'
+import { hasImage } from '../../lib/images.js'
 import { formatDate } from '../../lib/format.js'
 import { insightTypes } from '../../data/taxonomy.js'
 
@@ -12,12 +14,12 @@ export default function InsightCard({ entry, headingLevel = 3, priority = false,
   return (
     <article className="insight-card">
       <div className="insight-card__media">
-        {entry.image ? (
+        {hasImage(entry.image) ? (
           <Img src={entry.image} alt="" priority={priority} />
         ) : (
-          <div className="insight-card__placeholder" aria-hidden="true" />
+          <div className="insight-card__placeholder" aria-hidden="true"><BrandArt /></div>
         )}
-        <span className="insight-card__type tag tag--yellow">{typeLabel(entry.type)}</span>
+        <span className="insight-card__type tag tag--accent">{typeLabel(entry.type)}</span>
       </div>
       <div className="insight-card__body">
         <H className="insight-card__title">

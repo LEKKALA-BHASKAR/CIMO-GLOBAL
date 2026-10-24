@@ -8,18 +8,17 @@ import { catalog, loadInsightsIndex } from '../lib/content.js'
 import { useHead } from '../lib/head.jsx'
 import { matchesQuery } from './InsightsIndex.jsx'
 
-const SECTION_LABEL = { solutions: 'Solution', industries: 'Industry', services: 'Service', partners: 'Partner', pages: 'Page', indexes: 'Overview' }
+const SECTION_LABEL = { solutions: 'Solution', industries: 'Industry', services: 'Service', platforms: 'Platform', pages: 'Page', indexes: 'Overview' }
 const EXTRA = [
-  { title: 'Contact', path: '/contact/', summary: 'Get in touch with Oxford, find office locations across the United States and Europe.', kind: 'pages' },
+  { title: 'Contact', path: '/contact/', summary: 'Get in touch with CIMO Global about talent, delivery, or careers.', kind: 'pages' },
   { title: 'Hire Talent', path: '/contact/hire-talent/', summary: 'Tell us about your project — from an individual specialist to a full project solutions team.', kind: 'pages' },
-  { title: 'Join Our Network', path: '/join-our-network/', summary: 'Connect with an Oxford recruiter about consulting opportunities that match your goals.', kind: 'pages' },
-  { title: 'Global Locations', path: '/global/', summary: 'Regional Oxford websites and offices across North America and Europe.', kind: 'pages' },
-  { title: 'Insights', path: '/insights/', summary: 'Case studies, blogs, news and industry commentary.', kind: 'indexes' },
+  { title: 'Join Our Network', path: '/join-our-network/', summary: 'Connect with a CIMO Global recruiter about consulting opportunities that match your goals.', kind: 'pages' },
+  { title: 'Insights', path: '/insights/', summary: 'Articles and industry commentary from the CIMO Global team.', kind: 'indexes' },
 ]
 
 function pageEntries() {
   const out = []
-  for (const kind of ['industries', 'solutions', 'services', 'partners', 'pages', 'indexes']) {
+  for (const kind of ['industries', 'solutions', 'services', 'platforms', 'pages', 'indexes']) {
     for (const e of Object.values(catalog[kind])) out.push({ kind, title: e.title, path: e.path, summary: e.summary || e.seo?.description || '', headline: e.headline || '' })
   }
   return [...out, ...EXTRA]
@@ -41,7 +40,7 @@ export default function SearchPage() {
   const [params, setParams] = useSearchParams()
   const q = (params.get('q') || '').trim()
   const index = use(loadInsightsIndex())
-  useHead({ title: q ? `Search: ${q} | Oxford` : 'Search | Oxford', description: 'Search Oxford Global Resources pages and insights.', path: '/search/', noindex: true })
+  useHead({ title: q ? `Search: ${q} | CIMO Global` : 'Search | CIMO Global', description: 'Search CIMO Global pages and insights.', path: '/search/', noindex: true })
 
   const words = q.toLowerCase().split(/\s+/).filter(Boolean)
   const pages = useMemo(() => {
@@ -57,7 +56,7 @@ export default function SearchPage() {
 
   return (
     <>
-      <PageHero hero={{ eyebrow: 'Search', title: 'Search Oxford' }} breadcrumbs={[{ label: 'Home', to: '/' }, { label: 'Search' }]} variant="plain">
+      <PageHero hero={{ eyebrow: 'Search', title: 'Search CIMO Global' }} breadcrumbs={[{ label: 'Home', to: '/' }, { label: 'Search' }]} variant="plain">
         <form
           role="search"
           className="site-search"
@@ -82,7 +81,7 @@ export default function SearchPage() {
             <div className="search-suggest">
               <p className="muted">Popular searches:</p>
               <ul className="chip-list" role="list">
-                {['SAP', 'Cybersecurity', 'Clinical', 'Validation', 'Epic', 'Energy', 'Workday', 'Change management'].map((s) => (
+                {['SAP', 'Cybersecurity', 'Clinical', 'Validation', 'Cloud', 'Energy', 'Workday', 'Change management'].map((s) => (
                   <li key={s}><Link className="chip" to={`/search/?q=${encodeURIComponent(s)}`}>{s}</Link></li>
                 ))}
               </ul>

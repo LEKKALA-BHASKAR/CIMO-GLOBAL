@@ -7,7 +7,7 @@ const modules = {
   solutions: import.meta.glob('../content/solutions/*.js'),
   industries: import.meta.glob('../content/industries/*.js'),
   services: import.meta.glob('../content/services/*.js'),
-  partners: import.meta.glob('../content/partners/*.js'),
+  platforms: import.meta.glob('../content/platforms/*.js'),
   pages: import.meta.glob('../content/pages/*.js'),
 }
 const insightBodies = import.meta.glob('../data/insights/posts/*.json', { import: 'default' })
@@ -55,7 +55,7 @@ export function preloadForPath(pathname) {
   const parts = pathname.split('/').filter(Boolean)
   const jobs = []
   const [a, b, c] = parts
-  if (['solutions', 'industries', 'services', 'partners'].includes(a)) jobs.push(loadPage(a, b || '_index'))
+  if (['solutions', 'industries', 'services', 'platforms'].includes(a)) jobs.push(loadPage(a, b || '_index'))
   if (a === 'insights' && c) jobs.push(loadInsight(c))
   const pageEntry = Object.entries(catalog.pages).find(([, v]) => v.path === `/${parts.join('/')}/`)
   if (pageEntry) jobs.push(loadPage('pages', pageEntry[0]))

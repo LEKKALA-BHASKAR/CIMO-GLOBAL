@@ -21,17 +21,20 @@ const template = await readFile(path.join(dist, 'index.html'), 'utf8')
 const { render, catalog, loadInsightsIndex } = await import(pathToFileURL(path.join(ssrDir, 'entry-server.js')).href)
 
 const staticRoutes = [
-  '/', '/about-us/', '/contact/', '/contact/hire-talent/', '/join-our-network/', '/contact-i-am-talent/',
-  '/insights/', '/global/', '/search/', '/sitemap/',
+  '/', '/about-us/', '/contact/', '/contact/hire-talent/', '/join-our-network/',
+  '/insights/', '/search/', '/sitemap/',
 ]
 const routes = new Set(staticRoutes)
-for (const kind of ['industries', 'solutions', 'services', 'partners', 'pages', 'indexes']) {
+for (const kind of ['industries', 'solutions', 'services', 'platforms', 'pages', 'indexes']) {
   for (const e of Object.values(catalog[kind])) routes.add(e.path)
 }
 const insights = await loadInsightsIndex()
 for (const e of insights) routes.add(`/insights/${e.type}/${e.slug}/`)
 
-const fill = (head, html) => template.replace('<!--app-head-->', head).replace('<!--app-html-->', html)
+const fill = (head, html, route) =>
+  template
+    .replace('<!--app-head-->', head)
+    .replace('<div id="root"><!--app-html--></div>', `<div id="root" data-route="${route}">${html}</div>`)
 
 let ok = 0
 const failures = []
@@ -41,7 +44,7 @@ for (const route of routes) {
     const { html, head } = await render(route)
     const file = path.join(dist, route, 'index.html')
     await mkdir(path.dirname(file), { recursive: true })
-    await writeFile(file, fill(head, html))
+    await writeFile(file, fill(head, html, route))
     ok++
   } catch (err) {
     failures.push(`${route}: ${err.message}`)
@@ -51,11 +54,11 @@ for (const route of routes) {
 // 404 page served by static hosts for unknown URLs
 {
   const { html, head } = await render('/__not-found__/')
-  await writeFile(path.join(dist, '404.html'), fill(head, html))
+  await writeFile(path.join(dist, '404.html'), fill(head, html, '404'))
 }
 
-// Search engines: the /search/ results page and the duplicate legacy talent URL are not indexed
-const noIndex = new Set(['/search/', '/contact-i-am-talent/'])
+// The /search/ results page is not indexed
+const noIndex = new Set(['/search/'])
 const sitemapRoutes = [...routes].filter((r) => !noIndex.has(r))
 const robots = ['User-agent: *', 'Allow: /', 'Disallow: /search/']
 if (siteUrl) {

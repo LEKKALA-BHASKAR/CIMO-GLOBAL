@@ -1,18 +1,13 @@
 import { useRef, useState } from 'react'
 import { CheckCircle2, AlertCircle, Info } from 'lucide-react'
 import { Link } from 'react-router'
-import { company } from '../../data/site.js'
-import SmartLink from '../ui/SmartLink.jsx'
+import { company, phoneHref } from '../../data/site.js'
 
-// Consent wording used on Oxford's HubSpot forms (oxfordcorp.com/contact/).
-const CONSENT =
-  'I would like to receive Oxford news, valuable insights into industry trends, project best practices, and overall solutions to support me in my role.'
+const CONSENT = 'Send me occasional CIMO Global updates and insights. I can unsubscribe at any time.'
 
-// "How can we help you?" options on oxfordcorp.com/contact/
-export const INQUIRY_TYPES = ['Discuss a Business Need', 'Join Our Talent Network', 'General Enquiry', 'Internal Careers']
+export const INQUIRY_TYPES = ['Discuss a business need', 'Join the talent network', 'General question', 'Careers at CIMO Global']
 
-// "What area of expertise best aligns with your experience?" options on oxfordcorp.com/contact-i-am-talent/
-const EXPERTISE = ['Technologies', 'Life Sciences', 'Consumer & Industrial', 'Healthcare', 'Health Information', 'Energy', 'Business Services', 'Government', 'Public Sector']
+const EXPERTISE = ['Technology', 'Life Sciences', 'Consumer & Industrial', 'Healthcare', 'Health Information', 'Energy', 'Business Services', 'Government', 'Public Sector']
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 const PHONE = /^[+()\-.\s\d]{7,}$/
@@ -94,7 +89,9 @@ function useDemoForm(fieldsFor) {
     const data = Object.fromEntries(new FormData(form))
     setSent({ name: data.firstname })
   }
-  const onBlur = (e) => {
+  // Clear or update a field's error as the user corrects it (on change, not blur: validating on
+  // blur would shift the layout on mousedown and make the Submit click miss).
+  const onFieldChange = (e) => {
     const n = e.target.name
     if (!errors[n] || !rules[n]) return
     const errs = validate(e.currentTarget, [n])
@@ -105,7 +102,7 @@ function useDemoForm(fieldsFor) {
       return next
     })
   }
-  return { errors, sent, setSent, onSubmit, onBlur, summaryRef }
+  return { errors, sent, setSent, onSubmit, onFieldChange, summaryRef }
 }
 
 function ErrorSummary({ errors, summaryRef }) {
@@ -130,8 +127,8 @@ export function DemoNotice() {
     <p className="demo-notice">
       <Info aria-hidden="true" />
       <span>
-        This static site validates your entries in the browser but does <strong>not</strong> transmit or store them. To reach Oxford now, call{' '}
-        <a href={company.phoneHref}>{company.phone}</a>.
+        This static site validates your entries in the browser but does <strong>not</strong> transmit or store them.
+        {company.phone && <> To reach us now, call <a href={phoneHref}>{company.phone}</a>.</>}
       </span>
     </p>
   )
@@ -143,9 +140,9 @@ function Success({ name, onReset, children }) {
       <CheckCircle2 aria-hidden="true" />
       <h3>Thanks{name ? `, ${name}` : ''} — your details are valid.</h3>
       <p>
-        This is a demonstration form on a static site, so nothing was sent to Oxford. In production, connect this form to Oxford’s
-        form service (Oxford currently uses HubSpot) to deliver submissions. Meanwhile you can reach the team at{' '}
-        <a href={company.phoneHref}>{company.phone}</a>.
+        This is a demonstration form on a static site, so nothing was sent. Connect the form to CIMO Global’s form or CRM
+        service before launch to deliver submissions.
+        {company.phone && <> Meanwhile you can reach the team at <a href={phoneHref}>{company.phone}</a>.</>}
       </p>
       {children}
       <button type="button" className="btn btn--outline btn--sm" onClick={onReset}>Start over</button>
@@ -176,23 +173,23 @@ function TalentFields({ errors }) {
   )
 }
 
-/** Contact form with Oxford's inquiry types; fields adapt to the selected inquiry. */
+/** Contact form; fields adapt to the selected inquiry type. */
 export function InquiryForm({ defaultInquiry = '', title = 'Send us a message' }) {
   const [inquiry, setInquiry] = useState(defaultInquiry)
-  const isTalent = inquiry === 'Join Our Talent Network'
-  const isCareers = inquiry === 'Internal Careers'
+  const isTalent = inquiry === INQUIRY_TYPES[1]
+  const isCareers = inquiry === INQUIRY_TYPES[3]
   const fieldsFor = () => {
     const base = ['inquiry', 'firstname', 'lastname', 'email', 'phone']
     if (isTalent) return [...base, 'country', 'expertise', 'resume', 'linkedin']
     if (isCareers) return [...base, 'message']
     return [...base, 'company', 'jobtitle', 'message']
   }
-  const { errors, sent, setSent, onSubmit, onBlur, summaryRef } = useDemoForm(fieldsFor)
+  const { errors, sent, setSent, onSubmit, onFieldChange, summaryRef } = useDemoForm(fieldsFor)
 
   if (sent) return <Success name={sent.name} onReset={() => setSent(null)} />
 
   return (
-    <form className="form" noValidate onSubmit={onSubmit} onBlur={onBlur} aria-labelledby="form-title">
+    <form className="form" noValidate onSubmit={onSubmit} onChange={onFieldChange} aria-labelledby="form-title">
       <h2 id="form-title" className="form__title">{title}</h2>
       <p className="form__required-note">Fields marked <span aria-hidden="true">*</span><span className="visually-hidden">with an asterisk</span> are required.</p>
       <ErrorSummary errors={errors} summaryRef={summaryRef} />
@@ -202,9 +199,7 @@ export function InquiryForm({ defaultInquiry = '', title = 'Send us a message' }
       </Field>
       {isCareers && (
         <p className="form__aside">
-          Looking to join Oxford’s internal team? You can also browse{' '}
-          <SmartLink to={company.internalJobsUrl}>open positions on Workday</SmartLink> or read about{' '}
-          <Link to="/careers/careers/">internal careers</Link>.
+          Interested in joining the CIMO Global team? Read about <Link to="/careers/careers/">careers at CIMO Global</Link>, then tell us about the role you’re looking for.
         </p>
       )}
       <div className="form__grid">
@@ -231,18 +226,18 @@ export function InquiryForm({ defaultInquiry = '', title = 'Send us a message' }
   )
 }
 
-/** Recruiter connection form — fields match oxfordcorp.com/contact-i-am-talent/. */
+/** Recruiter connection form for consultants and candidates. */
 export function TalentForm() {
   const fieldsFor = () => ['firstname', 'lastname', 'email', 'phone', 'country', 'expertise', 'resume', 'linkedin']
-  const { errors, sent, setSent, onSubmit, onBlur, summaryRef } = useDemoForm(fieldsFor)
+  const { errors, sent, setSent, onSubmit, onFieldChange, summaryRef } = useDemoForm(fieldsFor)
   if (sent)
     return (
       <Success name={sent.name} onReset={() => setSent(null)}>
-        <p><Link to="/all-jobs/">Search current job opportunities</Link> while you wait.</p>
+        <p>Meanwhile, read about <Link to="/careers/consultant-careers/">consulting with CIMO Global</Link>.</p>
       </Success>
     )
   return (
-    <form className="form" noValidate onSubmit={onSubmit} onBlur={onBlur} aria-labelledby="form-title">
+    <form className="form" noValidate onSubmit={onSubmit} onChange={onFieldChange} aria-labelledby="form-title">
       <h2 id="form-title" className="form__title">Tell us about yourself</h2>
       <p className="form__required-note">Fields marked <span aria-hidden="true">*</span><span className="visually-hidden">with an asterisk</span> are required.</p>
       <ErrorSummary errors={errors} summaryRef={summaryRef} />

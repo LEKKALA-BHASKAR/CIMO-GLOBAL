@@ -1,10 +1,10 @@
 # Content schema
 
 Every content-driven page is a plain JavaScript module that `export default`s one page object.
-Pages are rendered by shared templates (`src/templates/*`) through the section renderer
-(`src/components/sections/SectionRenderer.jsx`). Content must be **source-grounded**: every
-sentence must come from (or faithfully condense) the Oxford source page in `sourceUrl`.
-Do not invent statistics, clients, certifications, people or claims.
+Pages are rendered by shared templates (`src/pages/*`) through the section renderer
+(`src/components/sections/SectionRenderer.jsx`). Copy is original CIMO Global writing (see
+REWRITE-BRIEF.md). Do not invent statistics, clients, certifications, people or other factual claims;
+add verified company facts to `src/data/site.js`.
 
 ## Page object
 
@@ -13,8 +13,7 @@ export default {
   slug: 'cybersecurity',               // URL segment
   title: 'Cybersecurity',              // short name used in nav, cards, breadcrumbs
   group: 'technology-digital',         // solutions only: see groups below
-  sourceUrl: 'https://www.oxfordcorp.com/solutions/cybersecurity/',
-  seo: { title: 'Cybersecurity Consulting Services | Oxford', description: '...' }, // from source <title>/<meta>
+  seo: { title: 'Cybersecurity Services | CIMO Global', description: '...' }, // ≤ 60 / ≤ 155 chars
   summary: 'One or two sentences used on index cards and in search results.',
   icon: '/images/site/....webp',      // optional: small icon (industries)
   hero: {
@@ -84,5 +83,6 @@ Internal links use `to: '/path/'` (trailing slash). External links use full `htt
 
 ## Images
 
-Use only local paths listed in `research/img-map.json` (source URL → local `/images/...` path).
-Never reference `oxfordcorp.com` image URLs directly. Decorative icon images get `imageAlt: ''`.
+Images live in `public/images/cimo/`. A referenced image that is not present yet falls back to the
+animated brand artwork, so pages never show broken images. Card icons use `icon: '<LucideName>'`
+(see `src/components/ui/Icon.jsx` for the available names).

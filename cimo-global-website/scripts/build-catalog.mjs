@@ -1,7 +1,7 @@
 // Compiles lightweight metadata (titles, summaries, card fields) from every content module into
 // src/data/catalog.json, so navigation and index pages don't have to bundle full page content.
 // Also validates cross-links and image paths. Runs automatically before `dev` and `build`.
-import { readdir, writeFile, access } from 'node:fs/promises'
+import { readdir, writeFile, access, stat } from 'node:fs/promises'
 import { pathToFileURL, fileURLToPath } from 'node:url'
 import path from 'node:path'
 
@@ -11,18 +11,16 @@ const kinds = {
   solutions: '/solutions/',
   industries: '/industries/',
   services: '/services/',
-  partners: '/partners/',
+  platforms: '/platforms/',
 }
 // standalone pages: module name → route
 export const pageRoutes = {
   'about-us': '/about-us/',
   'consultant-careers': '/careers/consultant-careers/',
   'internal-careers': '/careers/careers/',
-  'sales-academy': '/oxford-sales-academy/',
-  'legal-notice': '/legal-notice/',
+  'terms-of-use': '/terms-of-use/',
   'privacy-policy': '/privacy-policy/',
   'applicant-cybersecurity': '/hiring-notice-cybersecurity-tips-for-consultants/',
-  'modern-slavery-statement': '/modern-slavery-statement/',
   jobs: '/all-jobs/',
 }
 
@@ -34,7 +32,7 @@ const collectImages = (obj) => {
   for (const [k, v] of Object.entries(obj)) {
     if (typeof v === 'string' && v.startsWith('/images/')) images.add(v)
     else if (typeof v === 'object') collectImages(v)
-    if (typeof v === 'string' && /oxfordcorp\.com\/wp-content/.test(v)) problems.push(`hotlinked image: ${v}`)
+    if (typeof v === 'string' && /oxfordcorp\.com|\/images\/site\//.test(v)) problems.push(`legacy reference: ${v}`)
     void k
   }
 }
@@ -44,7 +42,7 @@ async function load(file) {
   return (await import(url)).default
 }
 
-const catalog = { solutions: {}, industries: {}, services: {}, partners: {}, pages: {}, indexes: {} }
+const catalog = { solutions: {}, industries: {}, services: {}, platforms: {}, pages: {}, indexes: {} }
 
 for (const [kind, base] of Object.entries(kinds)) {
   const dir = path.join(contentDir, kind)
@@ -61,7 +59,7 @@ for (const [kind, base] of Object.entries(kinds)) {
     if (m.slug !== slug) problems.push(`${kind}/${f}: slug "${m.slug}" does not match filename`)
     catalog[kind][slug] = {
       path: `${base}${slug}/`,
-      ...pick(m, ['slug', 'title', 'summary', 'group', 'icon', 'cardText', 'cardImage', 'cardBody', 'logo', 'logoAlt', 'region', 'seo', 'insightTags']),
+      ...pick(m, ['slug', 'title', 'summary', 'group', 'iconName', 'cardText', 'cardImage', 'cardBody', 'seo', 'insightTags']),
       heroImage: m.hero?.image,
       headline: m.hero?.headline,
     }
@@ -89,10 +87,18 @@ for (const kind of Object.keys(kinds)) {
   }
 }
 
-// Validate images exist
+// Image manifest: which referenced images exist. Missing ones render brand artwork instead.
+const present = []
+const missing = []
 for (const img of images) {
-  try { await access(path.join(root, 'public', img)) } catch { problems.push(`missing image: ${img}`) }
+  try { await access(path.join(root, 'public', img)); present.push(img) } catch { missing.push(img) }
 }
+try {
+  for (const f of await readdir(path.join(root, 'public/images/cimo'))) if (f.endsWith('.webp')) present.push(`/images/cimo/${f}`)
+} catch { /* folder may not exist yet */ }
+await writeFile(path.join(root, 'src/data/images.json'), JSON.stringify([...new Set(present)].sort()))
+if (missing.length) console.warn(`[catalog] ${missing.length} referenced image(s) not supplied yet (brand artwork shown instead):\n  - ` + missing.sort().join('\n  - '))
+void stat
 
 await writeFile(path.join(root, 'src/data/catalog.json'), JSON.stringify(catalog, null, 1))
 const counts = Object.entries(catalog).map(([k, v]) => `${k}: ${Object.keys(v).length}`).join(', ')

@@ -1,6 +1,6 @@
 import { use, Suspense } from 'react'
 import { useParams, Link } from 'react-router'
-import { ArrowLeft, Clock, CalendarDays, ExternalLink } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Clock, CalendarDays } from 'lucide-react'
 import Breadcrumbs, { breadcrumbJsonLd } from '../components/navigation/Breadcrumbs.jsx'
 import { SectionFrame } from '../components/sections/SectionRenderer.jsx'
 import { Prose, CtaBand } from '../components/sections/ContentSections.jsx'
@@ -13,14 +13,11 @@ import { typeLabel } from '../components/cards/InsightCard.jsx'
 import { company } from '../data/site.js'
 import NotFound from './NotFound.jsx'
 
-// Closing band used on every insight on oxfordcorp.com ("Quality. Commitment. Trust.")
 const POST_CTA = {
-  title: 'Quality. Commitment. Trust.',
-  body: [
-    'Whether you want to advance your business or your career, Oxford is here to help. With 40 years’ experience, we know that a great partnership is key to success. Start a conversation today.',
-  ],
+  title: 'Put These Ideas to Work',
+  body: ['Whether you need specialists for a project or you’re looking for your next assignment, the CIMO Global team is ready to talk.'],
   primary: { label: 'I’m looking for talent', to: '/contact/hire-talent/' },
-  secondary: { label: 'I am talent', to: '/careers/consultant-careers/' },
+  secondary: { label: 'I’m looking for work', to: '/join-our-network/' },
 }
 
 export default function InsightDetail() {
@@ -49,7 +46,7 @@ function Article({ post, type }) {
     ...(SITE_URL && post.image ? { image: SITE_URL + post.image, mainEntityOfPage: SITE_URL + path } : {}),
   }
   useHead({
-    title: `${post.title} | Oxford`,
+    title: `${post.title} | CIMO Global`,
     description: post.excerpt,
     path,
     image: post.image,
@@ -67,7 +64,7 @@ function Article({ post, type }) {
           <Breadcrumbs items={crumbs} />
           <div className="article-hero__grid">
             <div className="article-hero__text">
-              <p className="article-hero__type"><span className="tag tag--yellow">{typeLabel(post.type)}</span></p>
+              <p className="article-hero__type"><span className="tag tag--accent">{typeLabel(post.type)}</span></p>
               <h1>{post.title}</h1>
               {post.excerpt && <p className="article-hero__dek">{post.excerpt}</p>}
               <p className="article-hero__meta">
@@ -111,14 +108,9 @@ function Article({ post, type }) {
             <Prose s={{ blocks: post.blocks }} />
             <div className="article-source">
               <p>
-                Originally published by {company.name} on{' '}
-                <time dateTime={post.date}>{formatDate(post.date)}</time>.
+                Published by {company.name} on <time dateTime={post.date}>{formatDate(post.date)}</time>.
               </p>
-              <a href={post.sourceUrl} target="_blank" rel="noopener noreferrer" className="link-arrow">
-                <span>View on oxfordcorp.com</span>
-                <ExternalLink aria-hidden="true" />
-                <span className="visually-hidden"> (opens in a new tab)</span>
-              </a>
+              <Link to="/contact/" className="link-arrow"><span>Discuss this topic with us</span><ArrowRight aria-hidden="true" /></Link>
             </div>
             <Link to={`/insights/?type=${post.type}`} className="back-link">
               <ArrowLeft aria-hidden="true" /> More {typeLabel(post.type).toLowerCase()} articles

@@ -4,310 +4,309 @@
    "path": "/solutions/artificial-intelligence/",
    "slug": "artificial-intelligence",
    "title": "Artificial Intelligence",
-   "summary": "AI strategy, governance, readiness, pilot delivery, and adoption programs that move AI from interest to everyday use and measurable business value.",
+   "summary": "AI planning, data readiness, governance, pilots, and adoption support that help organizations turn promising ideas into AI their people rely on.",
    "group": "technology-digital",
    "seo": {
-    "title": "AI Consulting & Implementation Services | Oxford",
-    "description": "Accelerate AI adoption with strategy, governance, and scalable delivery. Oxford turns enterprise AI into measurable business value."
+    "title": "AI Strategy & Implementation | CIMO Global",
+    "description": "CIMO Global helps you choose, govern, and scale AI use cases, from data readiness and pilots to adoption, with flexible ways to engage."
    },
    "insightTags": [
     "Technologies"
    ],
-   "heroImage": "/images/site/2026-03-ai.webp",
-   "headline": "Accelerate AI Adoption That Delivers Business Value"
+   "heroImage": "/images/cimo/solution-artificial-intelligence.webp",
+   "headline": "Put AI to Work Where It Counts"
   },
   "clinical-operations": {
    "path": "/solutions/clinical-operations/",
    "slug": "clinical-operations",
    "title": "Clinical Operations",
-   "summary": "We help life sciences organizations plan and execute clinical trials with confidence, improving operating models and oversight so studies remain compliant, efficient, and review-ready.",
+   "summary": "CIMO Global helps sponsors run clinical studies with tighter control, clearer accountability, and records that hold up to review, from first feasibility work to final close-out.",
    "group": "science-technology",
    "seo": {
-    "title": "Clinical Operations Services & Staffing | Oxford",
-    "description": "Scale clinical trials with study start-up, monitoring, systems, and regulatory readiness support from Oxford clinical operations experts."
+    "title": "Clinical Operations Consulting | CIMO Global",
+    "description": "CIMO Global supports clinical trials from start-up through close-out with oversight models, vendor governance, systems support, and inspection readiness."
    },
    "insightTags": [
     "Life Sciences"
    ],
-   "heroImage": "/images/site/2026-04-clinical-operation-1.webp",
-   "headline": "Delivering Disciplined, Scalable Clinical Operations"
+   "heroImage": "/images/cimo/solution-clinical-operations.webp",
+   "headline": "Clinical Trials Run With Control From Start-Up to Close-Out"
   },
   "cloud": {
    "path": "/solutions/cloud/",
    "slug": "cloud",
    "title": "Cloud",
-   "summary": "Cloud strategy, migration, optimization, FinOps, and governance that turn cloud into a well-managed business capability delivering sustained performance and value.",
+   "summary": "Cloud planning, migration, optimization, FinOps, and governance that keep cloud environments performing well and spending under control long after the move.",
    "group": "technology-digital",
    "seo": {
-    "title": "Cloud Solutions | Oxford Global Resources",
-    "description": "Optimize cloud performance, cost, and scalability. We deliver cloud strategy, migration, and FinOps solutions that drive measurable business value."
+    "title": "Cloud Strategy, Migration & FinOps | CIMO Global",
+    "description": "CIMO Global helps you plan, migrate, optimize, and govern cloud environments so they stay fast, secure, and cost-aware as you grow."
    },
    "insightTags": [
     "Technologies",
     "AWS"
    ],
-   "heroImage": "/images/site/2026-04-cloud-5.webp",
-   "headline": "Accelerate Cloud Optimization for Performance, Cost Control, and Scale"
+   "heroImage": "/images/cimo/solution-cloud.webp",
+   "headline": "Cloud That Keeps Earning Its Keep"
   },
   "cybersecurity": {
    "path": "/solutions/cybersecurity/",
    "slug": "cybersecurity",
    "title": "Cybersecurity",
-   "summary": "Security strategy, governance, architecture, identity, and threat protection programs aligned to business risk and transformation priorities.",
+   "summary": "Risk-based security programs spanning strategy, governance, architecture, identity, data protection, testing, and incident response.",
    "group": "technology-digital",
    "seo": {
-    "title": "Cybersecurity Consulting Services | Oxford",
-    "description": "Reduce risk with cybersecurity strategy, governance, identity, and threat protection. Oxford builds resilience with senior practitioners."
+    "title": "Cybersecurity Consulting | CIMO Global",
+    "description": "CIMO Global builds risk-based security programs covering governance, architecture, identity, data protection, testing, and incident response."
    },
    "insightTags": [
     "Technologies"
    ],
-   "heroImage": "/images/site/2026-03-cybersecurity.webp",
-   "headline": "Protect Your Business with Modern and Resilient Cybersecurity Solutions"
+   "heroImage": "/images/cimo/solution-cybersecurity.webp",
+   "headline": "Security That Keeps Pace with Your Business"
   },
   "data-center-mission-critical-solutions": {
    "path": "/solutions/data-center-mission-critical-solutions/",
    "slug": "data-center-mission-critical-solutions",
    "title": "Data Center & Mission-Critical Solutions",
-   "summary": "Engineering and construction, energy and power, and IT and network expertise to plan, build, commission, and operate data center and mission-critical infrastructure.",
+   "summary": "Engineering, construction, power, and IT and network specialists who help plan, build, commission, and operate data centers and other mission-critical facilities.",
    "group": "technology-digital",
    "seo": {
-    "title": "Data Center & Mission-Critical Services | Oxford",
-    "description": "Engineering, energy, and IT expertise for data center and mission-critical infrastructure, through staffing, co-managed, or managed models."
+    "title": "Data Center & Mission-Critical Services | CIMO Global",
+    "description": "CIMO Global supplies engineering, construction, power, and IT expertise to plan, build, commission, and run data centers and critical facilities."
    },
    "insightTags": [
     "Technologies",
     "Energy"
    ],
-   "heroImage": "/images/site/2026-08-data-centers-1.webp",
-   "headline": "Deliver Mission-Critical Data Center Infrastructure That Performs, End to End"
+   "heroImage": "/images/cimo/solution-data-center-mission-critical-solutions.webp",
+   "headline": "The Expertise to Build and Run Critical Facilities"
   },
   "digital-operations-manufacturing": {
    "path": "/solutions/digital-operations-manufacturing/",
    "slug": "digital-operations-manufacturing",
    "title": "Digital Operations & Manufacturing",
-   "summary": "Operational technology modernization that connects industrial systems with IT, cloud platforms, and enterprise data to improve performance, reduce risk, and enable real-time decisions.",
+   "summary": "OT modernization that links plant-floor systems with IT, cloud, and enterprise data, improving uptime, quality, and visibility across operations.",
    "group": "technology-digital",
    "seo": {
-    "title": "Digital Operations & Manufacturing Solutions | Oxford",
-    "description": "Connect IT and OT to improve performance, safety, and visibility. Our Digital Operations & Manufacturing solutions provide expert support for Industry 4.0."
+    "title": "Digital Operations & Manufacturing | CIMO Global",
+    "description": "CIMO Global connects plant-floor OT with IT, cloud, and enterprise data to improve uptime, quality, safety, and real-time visibility."
    },
    "insightTags": [
     "Technologies",
     "Consumer & Industrial"
    ],
-   "heroImage": "/images/site/2026-04-dxot-3.webp",
-   "headline": "Connect, Modernize, and Strengthen Your Digital Operations Ecosystem"
+   "heroImage": "/images/cimo/solution-digital-operations-manufacturing.webp",
+   "headline": "Bring the Plant Floor and the Enterprise Together"
   },
   "enterprise-applications": {
    "path": "/solutions/enterprise-applications/",
    "slug": "enterprise-applications",
    "title": "Enterprise Applications",
-   "summary": "Enhancement, modernization, integration, and independent assurance for ERP, CRM, HRIS, supply chain, and other core enterprise applications.",
+   "summary": "Enhancement, modernization, integration, and independent assurance for ERP, CRM, HRIS, supply chain, finance, and quality applications.",
    "group": "technology-digital",
    "seo": {
-    "title": "Enterprise Applications Solutions | Modernize & Scale",
-    "description": "Modernize enterprise applications to improve integration, scalability, and performance. Drive smarter decisions with ERP, CRM, cloud, and data solutions."
+    "title": "Enterprise Applications Services | CIMO Global",
+    "description": "CIMO Global enhances, modernizes, and integrates ERP, CRM, HRIS, and supply chain applications, with independent assurance and adoption support."
    },
    "insightTags": [
     "Technologies"
    ],
-   "heroImage": "/images/site/2026-04-enterprise-applications-2.webp",
-   "headline": "Modernize Your Core Systems to Build a Smarter, More Scalable Business"
+   "heroImage": "/images/cimo/solution-enterprise-applications.webp",
+   "headline": "Core Systems That Keep Up with Your Business"
   },
   "field-service-automation": {
    "path": "/solutions/field-service-automation/",
    "slug": "field-service-automation",
    "title": "Field Service & Automation",
-   "summary": "Connected, data-driven field service operations that integrate people, processes, and technology to improve service quality, asset reliability, and customer experience.",
+   "summary": "CIMO Global helps organizations connect field technicians, office teams, assets, and systems so service is planned, delivered, and measured with far less guesswork.",
    "group": "operational-transformation",
    "seo": {
-    "title": "Field Service & Automation | Optimize Field Operations",
-    "description": "Modernize field service with FSA solutions. Improve scheduling, asset visibility, and workflows to boost efficiency, service quality, and customer experience."
+    "title": "Field Service & Automation | CIMO Global",
+    "description": "CIMO Global modernizes field service with digital workflows, smarter scheduling and dispatch, asset visibility, and reporting that lifts service quality."
    },
    "insightTags": [
     "Consumer & Industrial",
     "Energy"
    ],
-   "heroImage": "/images/site/2026-04-field-service-automation-4.webp",
-   "headline": "Transform Field Operations Through Connected, Intelligent Service Delivery"
+   "heroImage": "/images/cimo/solution-field-service-automation.webp",
+   "headline": "Field Operations That Run on Shared Data, Not Guesswork"
   },
   "health-information-management": {
    "path": "/solutions/health-information-management/",
    "slug": "health-information-management",
    "title": "Health Information Management",
-   "summary": "HIM coding, audits, outsourcing, education, advisory, and interim leadership that strengthen coding accuracy, compliance, and revenue integrity for healthcare organizations.",
+   "summary": "CIMO Global provides HIM coding, audits, outsourcing, education, advisory, and interim management that help healthcare organizations code accurately, stay compliant, and protect revenue.",
    "group": "healthcare-information",
    "seo": {
-    "title": "Health Information Management | HIM & Coding Services",
-    "description": "Optimize HIM with expert coding, audits, and outsourcing. Improve compliance, revenue integrity, and data accuracy for stronger healthcare performance."
+    "title": "Health Information Management & Coding | CIMO Global",
+    "description": "CIMO Global supports HIM teams with inpatient, outpatient, and risk adjustment coding, audits, outsourcing, education, advisory, and interim management."
    },
    "insightTags": [
     "Healthcare"
    ],
-   "heroImage": "/images/site/2026-04-him-2.webp",
-   "headline": "Modernizing HIM for Accuracy, Compliance, and Scalable Growth"
+   "heroImage": "/images/cimo/solution-health-information-management.webp",
+   "headline": "Accurate Coding, Strong Compliance, and HIM Operations Ready to Grow"
   },
   "health-information-technology": {
    "path": "/solutions/health-information-technology/",
    "slug": "health-information-technology",
    "title": "Health Information Technology",
-   "summary": "Modernized health information systems, improved data quality, and streamlined clinical and administrative workflows that support secure, accurate, and accessible health information across the care continuum.",
+   "summary": "CIMO Global helps providers and health systems modernize clinical systems, connect data across the care continuum, and simplify the workflows that clinicians and staff rely on every day.",
    "group": "healthcare-information",
    "seo": {
-    "title": "Health IT Solutions | EHR, Data & Workflow Optimization",
-    "description": "Modernize health IT systems, improve EHR performance, and enhance data quality. Streamline workflows, strengthen security, and enable better patient care."
+    "title": "Health IT and EHR Optimization | CIMO Global",
+    "description": "CIMO Global improves health IT with EHR optimization, interoperability, workflow redesign, virtual care support, data quality, and stronger security."
    },
    "insightTags": [
     "Healthcare"
    ],
-   "heroImage": "/images/site/2026-04-hit.webp",
-   "headline": "Strengthen Health Data, Systems, and Workflows for Better Care and Operational Performance"
+   "heroImage": "/images/cimo/solution-health-information-technology.webp",
+   "headline": "Connected Health Data and Systems That Support Better Care"
   },
   "iot-consulting-services": {
    "path": "/solutions/iot-consulting-services/",
    "slug": "iot-consulting-services",
    "title": "IoT Consulting Services",
-   "summary": "Experienced IoT consultants who design, develop, and deploy connected products and platforms, from embedded systems and hardware to cloud, data intelligence, and security.",
+   "summary": "IoT consultants who design, build, test, and deploy connected products and platforms, covering embedded systems, hardware, connectivity, cloud, data, and security.",
    "group": "technology-digital",
    "seo": {
-    "title": "IoT Consulting Services | End-to-End IoT Solutions",
-    "description": "Accelerate your IoT strategy with expert consultants from Oxford. From embedded systems to AI integration, we deliver secure, scalable IoT solutions."
+    "title": "IoT Consulting Services | CIMO Global",
+    "description": "CIMO Global IoT consultants design, build, test, and connect smart devices and platforms, from embedded firmware and hardware to cloud and analytics."
    },
    "insightTags": [
     "Technologies"
    ],
-   "heroImage": "/images/site/2025-06-iot-1.webp",
-   "headline": "Expert IoT Consultants to Power Your Connected Future"
+   "heroImage": "/images/cimo/solution-iot-consulting-services.webp",
+   "headline": "Specialists Who Turn Connected Ideas into Working Products"
   },
   "laboratory-services": {
    "path": "/solutions/laboratory-services/",
    "slug": "laboratory-services",
    "title": "Laboratory Services",
-   "summary": "Skilled scientific professionals and targeted lab services, with expertise in LIMS, laboratory automation, and quality assurance, that help labs remain audit-ready, productive, and resilient in highly regulated, data-driven environments.",
+   "summary": "CIMO Global provides scientific talent and focused lab services, including LIMS, automation, and quality support, so regulated laboratories stay productive and ready for audit.",
    "group": "science-technology",
-   "region": "International (EN) site",
    "seo": {
-    "title": "Laboratory Services | LIMS, QA & Lab Staffing Solutions",
-    "description": "Optimize lab operations with LIMS, QA, and staffing solutions. Improve compliance, data integrity, and efficiency in regulated laboratory environments."
+    "title": "Laboratory Services and Lab Staffing | CIMO Global",
+    "description": "CIMO Global supports regulated labs with scientific talent, FSP teams, LIMS and automation projects, and quality support that keeps labs audit-ready."
    },
    "insightTags": [
     "Life Sciences"
    ],
-   "heroImage": "/images/site/2026-04-lab-services.webp",
-   "headline": "Specialized End-to-End Lab Solutions That Keep Your Laboratory Environment Moving Forward"
+   "heroImage": "/images/cimo/solution-laboratory-services.webp",
+   "headline": "Lab Talent and Services That Keep Your Science Moving"
   },
   "manufacturing-operations": {
    "path": "/solutions/manufacturing-operations/",
    "slug": "manufacturing-operations",
    "title": "Manufacturing & Operations",
-   "summary": "We help life sciences organizations strengthen manufacturing and operational models that improve process control, inspection readiness, and performance from scale-up through commercial production.",
+   "summary": "CIMO Global helps life sciences manufacturers tighten process control, stay inspection-ready, and prepare operations for scale-up and commercial production.",
    "group": "science-technology",
    "seo": {
-    "title": "Life Sciences Manufacturing & Operations | Oxford",
-    "description": "Improve manufacturing performance, compliance, and scalability with operational excellence, quality integration, and inspection readiness."
+    "title": "Life Sciences Manufacturing Support | CIMO Global",
+    "description": "CIMO Global helps regulated manufacturers improve process control, embed quality, manage deviations, and prepare for scale-up and inspections."
    },
    "insightTags": [
     "Life Sciences"
    ],
-   "heroImage": "/images/site/2026-04-manufacturing-operations.webp",
-   "headline": "Strengthening Manufacturing Performance, Compliance, and Operational Control"
+   "heroImage": "/images/cimo/solution-manufacturing-operations.webp",
+   "headline": "Reliable, Compliant Production at Every Scale"
   },
   "organizational-change-management": {
    "path": "/solutions/organizational-change-management/",
    "slug": "organizational-change-management",
    "title": "Organizational Change Management",
-   "summary": "Adaptive, adoption-driven Organizational Change Management that scales to the scope, pace, and risk of each initiative, aligning stakeholders, communication, enablement, and training to real business needs.",
+   "summary": "CIMO Global helps organizations get people to adopt new systems and ways of working, with change support sized to the scope, speed, and risk of each initiative.",
    "group": "operational-transformation",
    "seo": {
-    "title": "Organizational Change Management | Drive Adoption",
-    "description": "Drive successful transformation with adaptive OCM. Improve adoption, reduce resistance, and align stakeholders through tailored change management strategies."
+    "title": "Organizational Change Management | CIMO Global",
+    "description": "CIMO Global delivers change management sized to each initiative: readiness checks, stakeholder analysis, communications, training, and adoption tracking."
    },
    "insightTags": [
     "Business Services"
    ],
-   "heroImage": "/images/site/2025-10-ocm-whitepaper-1.webp",
-   "headline": "Enable Successful Transformation Through Adaptive, Adoption-Driven Change"
+   "heroImage": "/images/cimo/solution-organizational-change-management.webp",
+   "headline": "Change That People Adopt, Not Just Endure"
   },
   "post-market-surveillance": {
    "path": "/solutions/post-market-surveillance/",
    "slug": "post-market-surveillance",
    "title": "Post-Market Surveillance",
-   "summary": "We help life sciences organizations design and operate inspection-ready surveillance programs that support ongoing safety monitoring, regulatory reporting, product improvements, and risk management across the product lifecycle.",
+   "summary": "CIMO Global helps life sciences companies build surveillance programs that track product safety after launch, meet reporting obligations, and feed lessons back into quality and design.",
    "group": "science-technology",
    "seo": {
-    "title": "Post-Market Surveillance Services | Oxford",
-    "description": "Strengthen vigilance, CAPA, and quality alignment with structured post-market surveillance support for life sciences organizations."
+    "title": "Post-Market Surveillance Services | CIMO Global",
+    "description": "CIMO Global helps life sciences teams run inspection-ready surveillance: complaint handling, vigilance reporting, signal detection, and CAPA alignment."
    },
    "insightTags": [
     "Life Sciences"
    ],
-   "heroImage": "/images/site/2026-04-post-market-surveillance-3.webp",
-   "headline": "Strengthening Safety, Compliance, and Control Across the Product Lifecycle"
+   "heroImage": "/images/cimo/solution-post-market-surveillance.webp",
+   "headline": "Keep Watch on Product Safety Long After Launch"
   },
   "product-and-software-development-testing": {
    "path": "/solutions/product-and-software-development-testing/",
    "slug": "product-and-software-development-testing",
    "title": "Product and Software Development & Testing",
-   "summary": "End-to-end product and software delivery, from concept and design through development, testing, and launch, integrating engineering, quality assurance, and compliance-focused testing.",
+   "summary": "CIMO Global takes software and product work from idea to release, combining requirements, engineering, design, and rigorous testing, including work in regulated industries.",
    "group": "product-innovation",
    "seo": {
-    "title": "Software Development & QA Testing Services | Oxford",
-    "description": "Design, build, and test high-quality software and products with scalable engineering, QA, and compliance-driven delivery from Oxford."
+    "title": "Software Development & QA Testing | CIMO Global",
+    "description": "CIMO Global designs, builds, and tests software and products, with engineering, QA automation, DevOps, and support for regulated development."
    },
    "insightTags": [
     "Technologies"
    ],
-   "heroImage": "/images/site/2026-04-software-development.webp",
-   "headline": "Accelerate Innovation and Build High-Quality Products with Scalable Development and Testing Solutions"
+   "heroImage": "/images/cimo/solution-product-and-software-development-testing.webp",
+   "headline": "Build, Test, and Ship Products That Hold Up in the Real World"
   },
   "product-development": {
    "path": "/solutions/product-development/",
    "slug": "product-development",
    "title": "Product Development",
-   "summary": "We help life sciences organizations strengthen product development models that support timely progress, regulatory alignment, and consistent quality from early development through commercialization.",
+   "summary": "CIMO Global helps life sciences teams move products from early concept to commercial launch with clear governance, traceable records, and fewer surprises along the way.",
    "group": "science-technology",
    "seo": {
-    "title": "Life Sciences Product Development Services | Oxford",
-    "description": "Advance product development with design control, risk management, governance, and regulatory readiness support from Oxford specialists."
+    "title": "Life Sciences Product Development | CIMO Global",
+    "description": "CIMO Global supports life sciences product development with planning, design control, risk management, and readiness for submission and transfer."
    },
    "insightTags": [
     "Life Sciences"
    ],
-   "heroImage": "/images/site/2026-05-product-development-banner.webp",
-   "headline": "Advancing Life Sciences Products"
+   "heroImage": "/images/cimo/solution-product-development.webp",
+   "headline": "Move Life Sciences Products Forward With Fewer Surprises"
   },
   "regulatory-compliance": {
    "path": "/solutions/regulatory-compliance/",
    "slug": "regulatory-compliance",
    "title": "Regulatory & Compliance",
-   "summary": "We help life sciences organizations design, strengthen, and operate regulatory and quality frameworks that support product safety and effectiveness, reduce risk, and enable progress across development, manufacturing, and post-market activities.",
+   "summary": "CIMO Global helps life sciences organizations build and run regulatory and quality frameworks that protect patients, reduce compliance risk, and keep development, production, and post-market work moving.",
    "group": "science-technology",
    "seo": {
-    "title": "Life Sciences Regulatory & Compliance Services | Oxford",
-    "description": "Strengthen compliance across the product lifecycle with regulatory strategy, quality systems, audit readiness, and risk management support."
+    "title": "Regulatory & Compliance Consulting | CIMO Global",
+    "description": "CIMO Global helps life sciences firms build quality systems, prepare for inspections, remediate gaps, and manage risk across the product lifecycle."
    },
    "insightTags": [
     "Life Sciences"
    ],
-   "heroImage": "/images/site/2026-04-regulatory-and-compliance.webp",
-   "headline": "Building Confidence Across Regulatory and Quality Obligations"
+   "heroImage": "/images/cimo/solution-regulatory-compliance.webp",
+   "headline": "Meet Regulatory and Quality Obligations With Confidence"
   },
   "technology-infrastructure": {
    "path": "/solutions/technology-infrastructure/",
    "slug": "technology-infrastructure",
    "title": "Technology Infrastructure",
-   "summary": "Infrastructure modernization across hybrid and multi-cloud environments, networks, data centers, and operations that reduces complexity and improves performance and resilience.",
+   "summary": "Modernization of hybrid and multi-cloud environments, networks, data centers, edge sites, and infrastructure operations for better reliability and less complexity.",
    "group": "technology-digital",
    "seo": {
-    "title": "Technology Infrastructure Solutions | Cloud & Network",
-    "description": "Modernize IT infrastructure with cloud, network, and security solutions. Improve performance, resilience, and scalability for agile business operations."
+    "title": "Technology Infrastructure Services | CIMO Global",
+    "description": "CIMO Global modernizes hybrid cloud, network, data center, and edge infrastructure, with security, automation, and continuity built in."
    },
    "insightTags": [
     "Technologies"
    ],
-   "heroImage": "/images/site/2026-04-technology-infrastructure-5.webp",
-   "headline": "Build an Agile and Scalable Foundation for Modern Business Operations"
+   "heroImage": "/images/cimo/solution-technology-infrastructure.webp",
+   "headline": "A Dependable Foundation for Everything You Run"
   }
  },
  "industries": {
@@ -315,137 +314,137 @@
    "path": "/industries/business-services/",
    "slug": "business-services",
    "title": "Business Services",
-   "summary": "We provide business services providers with the specialized expertise and flexible support needed to streamline processes, enhance customer and employee experiences, and deliver sustainable performance improvements.",
-   "icon": "/images/site/2026-01-business_services_icon-1.webp",
-   "cardText": "Improving operational efficiency, customer experience, and organizational performance across consulting, HR, design, and administrative functions.",
+   "summary": "CIMO Global helps business services firms simplify processes, improve client and employee experiences, and sustain better performance.",
+   "iconName": "Briefcase",
+   "cardText": "Operational, technology, and delivery support for consulting, HR, design, and professional services firms.",
    "seo": {
-    "title": "Business Services Consulting Solutions | Oxford",
-    "description": "Optimize operations, modernize systems, and lift performance with flexible consulting and delivery support built for business services."
+    "title": "Business Services Consulting | CIMO Global",
+    "description": "Flexible consulting, ERP, and delivery support that helps business services firms improve processes, modernize systems, and scale programs."
    },
    "insightTags": [
     "Business Services"
    ],
-   "heroImage": "/images/site/2026-03-fully-managed-services-4.webp",
-   "headline": "Driving Operational Excellence Across Business Services"
+   "heroImage": "/images/cimo/industry-business-services.webp",
+   "headline": "Stronger Delivery for Business Services Firms"
   },
   "consumer-industrial": {
    "path": "/industries/consumer-industrial/",
    "slug": "consumer-industrial",
    "title": "Consumer & Industrial",
-   "summary": "We help consumer and industrial organizations optimize operations, modernize processes, and bring exceptional products to market with confidence through strategic expertise, flexible delivery models, and actionable insights.",
-   "icon": "/images/site/2026-01-consumer_industrial_icon.webp",
-   "cardText": "Enabling product development, manufacturing optimization, supply chain improvements, and operational excellence across consumer goods and industrial sectors.",
+   "summary": "CIMO Global helps consumer and industrial companies run leaner operations, update aging processes, and launch products with confidence.",
+   "iconName": "Factory",
+   "cardText": "Product development, plant optimization, and supply chain support for consumer goods and industrial manufacturers.",
    "seo": {
-    "title": "Consumer & Industrial Consulting Services | Oxford",
-    "description": "Modernize operations, transform manufacturing, and drive innovation with Oxford consulting, engineering, and operational support teams."
+    "title": "Consumer & Industrial Consulting | CIMO Global",
+    "description": "Engineering, manufacturing, and technology specialists who help consumer and industrial companies modernize plants, supply chains, and products."
    },
    "insightTags": [
     "Consumer & Industrial"
    ],
-   "heroImage": "/images/site/2026-03-website-graphics-1920-x-1080-5.webp",
-   "headline": "Redefining Possibilities Across Consumer and Industrial Markets"
+   "heroImage": "/images/cimo/industry-consumer-industrial.webp",
+   "headline": "Building Stronger Operations for Consumer and Industrial Companies"
   },
   "energy": {
    "path": "/industries/energy/",
    "slug": "energy",
    "title": "Energy",
-   "summary": "We partner with utilities, power producers, and energy suppliers to deliver integrated engineering, IT, operational, and modernization support that enhances performance and builds resilient, future-ready systems.",
-   "icon": "/images/site/2026-01-energy_icon.webp",
-   "cardText": "Strengthening the energy value chain with engineering, operational, and environmental expertise that supports safe, reliable, and efficient energy operations.",
+   "summary": "CIMO Global supports utilities, power producers, and energy suppliers with engineering, IT, and operations expertise that strengthens reliability and resilience.",
+   "iconName": "Zap",
+   "cardText": "Engineering, operations, and environmental expertise that helps energy organizations run safe, reliable, and efficient assets.",
    "seo": {
-    "title": "Energy Engineering & Operational Services | Oxford",
-    "description": "Engineering, operational, and regulatory expertise to improve reliability, strengthen infrastructure, and keep energy operations compliant."
+    "title": "Energy Engineering & Operations Support | CIMO Global",
+    "description": "Engineering, IT, and compliance specialists who help utilities and energy producers modernize assets, improve reliability, and stay compliant."
    },
    "insightTags": [
     "Energy"
    ],
-   "heroImage": "/images/site/2026-03-energy.webp",
-   "headline": "Powering the Future of Energy Through Expertise and Innovation"
+   "heroImage": "/images/cimo/industry-energy.webp",
+   "headline": "Reliable Expertise for a Changing Energy Landscape"
   },
   "government": {
    "path": "/industries/government/",
    "slug": "government",
    "title": "Government",
-   "summary": "We partner with federal, state, and local agencies, as well as government contractors, to deliver the specialized expertise, structured delivery models, and scalable support needed to achieve mission success.",
-   "icon": "/images/site/2026-01-government_icon.webp",
-   "cardText": "Supporting federal, state, and local agencies and contractors with expertise in program delivery, cybersecurity, engineering, and operational support to achieve mission success.",
+   "summary": "CIMO Global supports federal, state, and local agencies and government contractors with specialized expertise and structured, scalable delivery.",
+   "iconName": "Landmark",
+   "cardText": "Program delivery, cybersecurity, engineering, and operations support for government agencies and the contractors who serve them.",
    "seo": {
-    "title": "Government Consulting & Program Delivery | Oxford",
-    "description": "Oxford helps government agencies and contractors improve performance, strengthen security, and reach mission outcomes with expert teams."
+    "title": "Government Program Delivery & Consulting | CIMO Global",
+    "description": "Engineering, cybersecurity, and program delivery specialists who help government agencies and contractors meet mission goals."
    },
    "insightTags": [
     "Government"
    ],
-   "heroImage": "/images/site/2026-03-government-1.webp",
-   "headline": "Empowering Government Programs Through Expertise and Agility"
+   "heroImage": "/images/cimo/industry-government.webp",
+   "headline": "Disciplined Delivery for Mission-Driven Programs"
   },
   "healthcare": {
    "path": "/industries/healthcare/",
    "slug": "healthcare",
    "title": "Healthcare",
-   "summary": "We help hospitals, clinics, and healthcare systems optimize workflows, enhance data management, and accelerate digital transformation so they can focus on improving patient outcomes.",
-   "icon": "/images/site/2026-01-healthcare_icon.webp",
-   "cardText": "Helping hospitals, clinics, and healthcare systems modernize systems, improve workflows, strengthen data quality, and enhance patient and provider experiences.",
+   "summary": "CIMO Global helps hospitals, clinics, and health systems improve workflows, manage data better, and modernize technology so clinicians can focus on care.",
+   "iconName": "HeartPulse",
+   "cardText": "Systems modernization, workflow improvement, and data quality support for hospitals, clinics, and health systems.",
    "seo": {
-    "title": "Healthcare IT & Digital Health Consulting | Oxford",
-    "description": "Modernize clinical and administrative systems, improve patient care, and lift operational performance with Oxford healthcare specialists."
+    "title": "Healthcare IT & Operations Consulting | CIMO Global",
+    "description": "Healthcare IT, revenue cycle, and HIM specialists who help hospitals and clinics modernize systems and improve the patient experience."
    },
    "insightTags": [
     "Healthcare"
    ],
-   "heroImage": "/images/site/2026-03-healthcare.webp",
-   "headline": "Advancing Care Through Healthcare Expertise"
+   "heroImage": "/images/cimo/industry-healthcare.webp",
+   "headline": "Better Systems Behind Better Care"
   },
   "life-sciences": {
    "path": "/industries/life-sciences/",
    "slug": "life-sciences",
    "title": "Life Sciences",
-   "summary": "We partner with pharmaceutical, biotechnology, and medical technology organizations to deliver the services, expertise, and execution support needed to drive operational excellence across the entire product lifecycle.",
-   "icon": "/images/site/2026-01-life_sciences_icon.webp",
-   "cardText": "Supporting pharmaceutical, biotechnology, and medical technology organizations across the full product lifecycle with scientific, regulatory, operational, and digital expertise.",
+   "summary": "CIMO Global gives pharmaceutical, biotech, and medtech organizations the scientific, regulatory, and digital expertise to move products through every lifecycle stage.",
+   "iconName": "Dna",
+   "cardText": "Scientific, regulatory, quality, and digital expertise for pharma, biotech, and medtech teams, from discovery through post-market.",
    "seo": {
-    "title": "Life Sciences Consulting & Staffing | Oxford",
-    "description": "Oxford supports pharma, biotech, and medical device teams with clinical, regulatory, quality, and manufacturing consultants who deliver."
+    "title": "Life Sciences Consulting & Talent | CIMO Global",
+    "description": "Clinical, regulatory, quality, manufacturing, and digital specialists for pharma, biotech, and medtech teams, from early research to post-market."
    },
    "insightTags": [
     "Life Sciences"
    ],
-   "heroImage": "/images/site/2026-03-life-sciences-2.webp",
-   "headline": "Advancing Innovation Across the Life Sciences Ecosystem"
+   "heroImage": "/images/cimo/industry-life-sciences.webp",
+   "headline": "Moving Science Forward, From Lab Bench to Patient"
   },
   "public-sector": {
    "path": "/industries/public-sector/",
    "slug": "public-sector",
    "title": "Public Sector",
-   "summary": "We partner with state and local governments, colleges, universities, and publicly funded organizations to deliver the expertise and structured service models needed to improve outcomes efficiently and responsibly.",
-   "icon": "/images/site/2026-01-public_sector_icon.webp",
-   "cardText": "Helping colleges, universities, and public institutions enhance operations, modernize systems, and strengthen service delivery through scalable consulting and technology services.",
+   "summary": "CIMO Global works with state and local governments, colleges, universities, and publicly funded organizations to improve outcomes efficiently and responsibly.",
+   "iconName": "GraduationCap",
+   "cardText": "Operations, systems modernization, and service delivery support for colleges, universities, and public institutions.",
    "seo": {
-    "title": "Public Sector Consulting & Services | Oxford",
-    "description": "Oxford supports universities, state and local agencies, and public institutions with consulting, operational, and technology expertise."
+    "title": "Public Sector & Higher Ed Consulting | CIMO Global",
+    "description": "Consulting, technology, and program support that helps universities, state and local agencies, and public institutions modernize and serve better."
    },
    "insightTags": [
     "Public Sector"
    ],
-   "heroImage": "/images/site/2026-03-public-sector-2.webp",
-   "headline": "Helping Public Institutions Deliver Impact Through Expertise and Scalable Services"
+   "heroImage": "/images/cimo/industry-public-sector.webp",
+   "headline": "Helping Public Institutions Serve Their Communities Better"
   },
   "technology": {
    "path": "/industries/technology/",
    "slug": "technology",
    "title": "Technology",
-   "summary": "From product design to enterprise transformation, Oxford delivers the services, expertise, and support technology organizations need to design next-generation products, modernize infrastructure, leverage AI, and develop custom software.",
-   "icon": "/images/site/2026-01-technologies_icon.webp",
-   "cardText": "Driving innovation through services in product engineering, software development, cloud, data, and enterprise modernization across the technology ecosystem.",
+   "summary": "CIMO Global helps technology companies design new products, modernize infrastructure, put AI to work, and build the software their business runs on.",
+   "iconName": "Cpu",
+   "cardText": "Product engineering, software, cloud, data, and modernization expertise for companies across the technology sector.",
    "seo": {
-    "title": "Technology Consulting & Digital Engineering Services - Oxford Global Resources",
-    "description": "Oxford delivers specialized technology and IT expertise to help organizations accelerate innovation, strengthen infrastructure, and drive digital transformation."
+    "title": "Technology Consulting & Engineering | CIMO Global",
+    "description": "Software, hardware, semiconductor, cloud, and data specialists who help technology companies build products and modernize infrastructure."
    },
    "insightTags": [
     "Technologies"
    ],
-   "heroImage": "/images/site/2026-03-technology.webp",
-   "headline": "Driving Innovation Through Technology Expertise"
+   "heroImage": "/images/cimo/industry-technology.webp",
+   "headline": "Engineering Talent for Companies That Build Technology"
   }
  },
  "services": {
@@ -453,216 +452,193 @@
    "path": "/services/co-managed-services/",
    "slug": "co-managed-services",
    "title": "Co-Managed Services",
-   "summary": "A partnership-driven model that blends your team’s institutional knowledge with Oxford’s specialized expertise, with a dedicated Engagement Manager, while you maintain ownership and strategic direction.",
-   "cardImage": "/images/site/2026-03-co-managed-services.webp",
+   "summary": "A shared delivery model that pairs your team’s knowledge of the business with CIMO Global specialists and a dedicated Engagement Manager, while you keep strategic direction.",
+   "cardImage": "/images/cimo/service-co-managed-services.webp",
    "cardBody": [
-    "Our co-managed services model combines your in-house expertise with our specialized talent to deliver partnership-driven project execution.",
-    "Through your dedicated Engagement Manager we share accountability, strengthen capabilities, and drive smarter, faster results while you maintain control."
+    "Combine your internal team with CIMO Global specialists and divide responsibility for delivery in a way that suits the project.",
+    "A dedicated Engagement Manager oversees our people, budget, and deliverables, while strategic decisions stay with you."
    ],
    "seo": {
-    "title": "Co-Managed Services & Project Delivery | Oxford",
-    "description": "Blend your team with Oxford experts to improve delivery, add flexibility, and reach project outcomes without giving up control."
+    "title": "Co-Managed Services & Shared Delivery | CIMO Global",
+    "description": "Pair your internal team with CIMO Global specialists and an Engagement Manager. Share delivery accountability while you keep strategic control."
    },
    "insightTags": [
     "Business Services"
    ],
-   "heroImage": "/images/site/2026-03-co-managed-services.webp",
-   "headline": "Partnership-Powered Delivery. Stronger Together."
+   "heroImage": "/images/cimo/service-co-managed-services.webp",
+   "headline": "Shared delivery, with you still setting direction."
   },
   "fully-managed-services": {
    "path": "/services/fully-managed-services/",
    "slug": "fully-managed-services",
    "title": "Fully Managed Services",
-   "summary": "Oxford assumes full responsibility for execution, resourcing, governance, and performance so your team can focus on strategy while we deliver measurable outcomes.",
-   "cardImage": "/images/site/2026-03-fully-managed-services.webp",
+   "summary": "CIMO Global owns execution, staffing, governance, and performance for your program, giving your executives room to focus on strategy while we answer for delivery.",
+   "cardImage": "/images/cimo/service-fully-managed-services.webp",
    "cardBody": [
-    "Our Fully Managed Services function as an extension of your organization, taking ownership of program delivery from planning through execution so you can stay focused on strategy.",
-    "Supported by our Program Management Office and Engagement Managers, we ensure accountability and measurable impact and ROI across every phase of your project."
+    "Hand us ownership of a program, from planning and staffing through execution and reporting.",
+    "Our delivery managers take single-point accountability for timelines, quality, and results, keeping you informed at every stage."
    ],
    "seo": {
-    "title": "Fully Managed Services & Program Delivery | Oxford",
-    "description": "End-to-end program ownership with structured governance, expert teams, and measurable results. Oxford runs delivery, you get outcomes."
+    "title": "Fully Managed Services & Program Delivery | CIMO Global",
+    "description": "CIMO Global takes ownership of execution, resourcing, governance, and reporting so your executives can focus on strategy and outcomes."
    },
    "insightTags": [
     "Business Services"
    ],
-   "heroImage": "/images/site/2026-04-fully-managed-services-6.webp",
-   "headline": "Outcome-Led Delivery. Managed End-to-End."
+   "heroImage": "/images/cimo/service-fully-managed-services.webp",
+   "headline": "Hand over the delivery. Keep sight of the outcomes."
   },
   "staffing-services": {
    "path": "/services/staffing-services/",
    "slug": "staffing-services",
    "title": "Staffing Services",
-   "summary": "On-demand access to skilled, pre-vetted professionals worldwide, from a single specialist to a project-ready team, ready to contribute from day one.",
-   "cardImage": "/images/site/2026-03-staffing-services.webp",
+   "summary": "Screened professionals placed on your terms, from one hard-to-find specialist to a complete project team, prepared to be productive soon after they start.",
+   "cardImage": "/images/cimo/service-staffing-services.webp",
    "cardBody": [
-    "Our Staffing Services provide flexible access to highly skilled, pre-vetted professionals ready to deliver from day one.",
-    "Whether you need short-term support, specialized expertise, or rapid team expansion, we deliver the Right Talent. Right Now."
+    "Add skilled, screened professionals to your team when the work calls for them, on contract, contract-to-hire, or permanent terms.",
+    "You keep direction of the work. We handle sourcing, vetting, and placement so the right person arrives ready to contribute."
    ],
    "seo": {
-    "title": "Staffing Solutions & Talent Services - Oxford Global Resources",
-    "description": "Access skilled, pre-vetted professionals fast with Oxford’s staffing solutions. Flexible talent services designed to scale with your business needs."
+    "title": "Staffing Services & Specialist Talent | CIMO Global",
+    "description": "Bring in screened specialists or full project teams with CIMO Global staffing services: contract, contract-to-hire, direct hire, and project resourcing."
    },
    "insightTags": [
     "Business Services"
    ],
-   "heroImage": "/images/site/2026-03-staffing-services.webp",
-   "headline": "The Right Talent. Right Now."
+   "heroImage": "/images/cimo/service-staffing-services.webp",
+   "headline": "Specialist talent, placed when your plans need it."
   }
  },
- "partners": {
+ "platforms": {
   "aws": {
-   "path": "/partners/aws/",
+   "path": "/platforms/aws/",
    "slug": "aws",
    "title": "AWS",
-   "summary": "As an AWS Advanced Consulting Partner, Oxford combines deep AWS expertise with flexible delivery models to help you scale, modernize legacy systems, and optimize cloud spend.",
-   "logo": "/images/site/2024-11-aws.webp",
-   "logoAlt": "AWS Partner badge",
+   "summary": "Practical AWS experience across cloud strategy, migration, DevOps, security, and cost optimization, delivered through flexible service models.",
    "seo": {
-    "title": "AWS Consulting & Cloud Migration Services | Oxford",
-    "description": "Accelerate cloud migration with 2,000+ AWS consultants in the Oxford network. Expert support to cut cost, lift performance, and scale."
+    "title": "AWS Expertise: Cloud Migration & Modernization | CIMO Global",
+    "description": "CIMO Global practitioners help you plan, migrate, secure, and optimize workloads on AWS, with staffing, co-managed, or fully managed delivery."
    },
    "insightTags": [
     "AWS"
    ],
-   "heroImage": "/images/site/2025-05-aws-1.webp"
+   "heroImage": "/images/cimo/platform-aws.webp",
+   "headline": "Cloud work on AWS, planned and delivered by practitioners who have done it before."
   },
   "salesforce": {
-   "path": "/partners/salesforce/",
+   "path": "/platforms/salesforce/",
    "slug": "salesforce",
    "title": "Salesforce",
-   "summary": "As a Salesforce Consulting Partner, Oxford provides access to certified Salesforce professionals and flexible delivery models across CRM, analytics, marketing automation, and more.",
-   "logo": "/images/site/2025-06-salesforce_partner_badge_rgb.webp",
-   "logoAlt": "Salesforce Partner badge",
+   "summary": "Salesforce practitioners who implement, integrate, and extend the platform across CRM, analytics, marketing automation, and AI, through flexible service models.",
    "seo": {
-    "title": "Salesforce Consulting & CRM Services | Oxford",
-    "description": "700+ Salesforce consultants ready to deploy. Oxford delivers CRM implementation, AI-driven solutions, and flexible delivery models."
+    "title": "Salesforce Expertise: CRM & AI Delivery | CIMO Global",
+    "description": "CIMO Global practitioners implement, integrate, and extend Salesforce across Sales, Service, Marketing, Data Cloud, and Agentforce."
    },
    "insightTags": [
     "Salesforce"
    ],
-   "heroImage": "/images/site/2022-05-digital_platform_build_for_global_biotech_organization_resized-1-scale.webp"
+   "heroImage": "/images/cimo/platform-salesforce.webp",
+   "headline": "Get more from Salesforce with people who know the platform well."
   },
   "sap": {
-   "path": "/partners/sap/",
+   "path": "/platforms/sap/",
    "slug": "sap",
    "title": "SAP",
-   "summary": "A network of over 8,300 skilled SAP consultants combined with flexible delivery models to support SAP S/4HANA migrations, SAP ECC optimization, and ongoing support end-to-end.",
-   "logo": "/images/site/2024-11-sap-converted-302x302-1.webp",
-   "logoAlt": "SAP Partner badge",
+   "summary": "Functional and technical SAP practitioners for S/4HANA migrations, ECC optimization, and ongoing support, delivered through flexible service models.",
    "seo": {
-    "title": "SAP Consulting Services & S/4HANA Experts | Oxford",
-    "description": "8,300 SAP consultants and 6,000+ projects delivered. Oxford supports S/4HANA migration, rollout, and optimization with flexible teams."
+    "title": "SAP Expertise: S/4HANA & ECC Support | CIMO Global",
+    "description": "CIMO Global practitioners support S/4HANA migrations, ECC optimization, and ongoing SAP work across finance, supply chain, HR, and analytics."
    },
    "insightTags": [
     "SAP"
    ],
-   "heroImage": "/images/site/2024-10-sap-3.webp"
+   "heroImage": "/images/cimo/platform-sap.webp",
+   "headline": "Experienced SAP practitioners for every stage of your roadmap."
   },
   "workday": {
-   "path": "/partners/workday/",
+   "path": "/platforms/workday/",
    "slug": "workday",
    "title": "Workday",
-   "summary": "As a certified Global Workday Services Partner, Oxford combines access to top-tier Workday consultants with flexible delivery models to support your Workday initiatives.",
-   "logo": "/images/site/2025-09-wday-partners-logo-services-partner-4x.webp",
-   "logoAlt": "Workday Services Partner badge",
+   "summary": "Workday practitioners for HCM, financials, planning, and integrations, available through staffing, co-managed, or fully managed delivery.",
    "seo": {
-    "title": "Workday Consulting & HCM Services | Oxford",
-    "description": "8,800+ Workday consultants in the Oxford network. HCM and financials expertise for deployment, optimization, and ongoing support."
+    "title": "Workday Expertise: HCM & Financials | CIMO Global",
+    "description": "CIMO Global practitioners support Workday HCM, Financials, Adaptive Planning, and integrations from deployment through optimization and support."
    },
    "insightTags": [
     "Workday"
    ],
-   "heroImage": "/images/site/2023-07-salesforce.webp"
+   "heroImage": "/images/cimo/platform-workday.webp",
+   "headline": "Workday support from people who understand HR and finance."
   }
  },
  "pages": {
   "about-us": {
    "path": "/about-us/",
    "title": "About Us",
-   "summary": "Oxford Global Resources is a global professional services and consulting partner trusted by leading industry organizations to solve complex challenges and deliver outcomes at scale.",
+   "summary": "CIMO Global is a professional services and talent solutions company that helps organizations staff, run, and deliver critical initiatives with clarity and accountability.",
    "seo": {
-    "title": "About Oxford Global Resources | Our Story & Scale",
-    "description": "900+ employees, 3,400+ consultants working today, and 75,000+ projects completed. See how Oxford delivers specialist talent and services."
+    "title": "About CIMO Global | Talent & Professional Services",
+    "description": "Learn how CIMO Global combines specialized talent, structured delivery, and industry knowledge to help organizations move important work forward."
    },
-   "heroImage": "/images/site/2023-07-about-us-1.webp"
+   "heroImage": "/images/cimo/page-about.webp"
   },
   "consultant-careers": {
    "path": "/careers/consultant-careers/",
    "title": "Consultant Careers",
-   "summary": "The world’s leading companies rely on our consultants to solve their complex challenges and deliver results. Find meaningful work that aligns with your skills, goals, and ambition.",
+   "summary": "CIMO Global connects experienced consultants with assignments that use their expertise, and supports them before, during, and after each engagement.",
    "seo": {
-    "title": "Consultant Careers & Contract Jobs | Oxford",
-    "description": "Find your next consulting role with Oxford. Exclusive contract opportunities, expert recruiter support, and work with leading organizations."
+    "title": "Consultant Careers & Contract Roles | CIMO Global",
+    "description": "Find consulting and contract work that fits your skills and goals. CIMO Global recruiters match you with assignments and support you throughout."
    },
-   "heroImage": "/images/site/2026-03-consultant-careers-5.webp"
+   "heroImage": "/images/cimo/page-consultant-careers.webp"
   },
   "internal-careers": {
    "path": "/careers/careers/",
    "title": "Internal Careers",
-   "summary": "If you join the Oxford team, you will quickly see how we work together towards one common goal: delivering The Right Talent. Right Now.",
+   "summary": "Join the CIMO Global team and help connect organizations with the expertise they need, in a workplace built on collaboration, learning, and accountability.",
    "seo": {
-    "title": "Internal Careers - Oxford Global Resources",
-    "description": "If you join the Oxford team, you will quickly see how we work together towards one common goal: delivering The Right Talent. Right Now."
+    "title": "Careers at CIMO Global | Join Our Team",
+    "description": "Explore careers at CIMO Global. Join a team that values ownership, collaboration, and learning while helping clients and consultants succeed."
    },
-   "heroImage": "/images/site/2026-04-internal-careers-2.webp"
+   "heroImage": "/images/cimo/page-internal-careers.webp"
   },
-  "sales-academy": {
-   "path": "/oxford-sales-academy/",
-   "title": "Oxford Sales Academy",
-   "summary": "An 8-week program to launch your sales career with expert training, personalized coaching, and mentorship, with a job offer at Oxford for those who successfully complete it.",
+  "terms-of-use": {
+   "path": "/terms-of-use/",
+   "title": "Terms of Use",
+   "summary": "The terms that apply to your use of the CIMO Global website and its content.",
    "seo": {
-    "title": "Oxford Sales Academy - Oxford Global Resources",
-    "description": "Oxford Sales Academy: 8 weeks to kickstart your sales career. Gain skills, mentorship, and a job offer with unlimited growth opportunities."
-   },
-   "heroImage": "/images/site/2025-08-salesforceaws-3.webp"
-  },
-  "legal-notice": {
-   "path": "/legal-notice/",
-   "title": "Legal Notice",
-   "summary": "The terms and conditions for the use of the www.oxfordcorp.com website.",
-   "seo": {
-    "title": "Legal Notice | Oxford",
-    "description": "The terms and conditions for the use of the www.oxfordcorp.com website, including copyright, trademark, disclaimer and security notices."
+    "title": "Terms of Use | CIMO Global",
+    "description": "The terms that apply when you visit and use the CIMO Global website, including use of content, disclaimers, third-party links, and intellectual property."
    }
   },
   "privacy-policy": {
    "path": "/privacy-policy/",
    "title": "Privacy Policy",
-   "summary": "How Oxford Global Resources, LLC may use and disclose information that we may collect about you through our websites, and your rights and choices with respect to your personal information.",
+   "summary": "How the CIMO Global website handles personal information, and how to contact us with privacy questions.",
    "seo": {
-    "title": "Privacy Policy | Oxford",
-    "description": "How Oxford Global Resources, LLC may use and disclose information collected through its websites, and your rights and choices about your personal information."
+    "title": "Privacy Policy | CIMO Global",
+    "description": "How the CIMO Global website handles personal information: no analytics or tracking cookies, and forms that do not currently transmit or store data."
    },
-   "updated": "June 2023"
+   "updated": "October 2026"
   },
   "applicant-cybersecurity": {
    "path": "/hiring-notice-cybersecurity-tips-for-consultants/",
-   "title": "Applicant Cybersecurity",
-   "summary": "Learn Oxford’s hiring process, what we do — and don’t — ask for, and simple steps to help protect yourself from phishing scams.",
+   "title": "Recruitment Fraud & Cybersecurity Notice",
+   "summary": "Guidance for candidates on spotting recruitment scams, what CIMO Global will never ask for, and how to keep personal information safe.",
    "seo": {
-    "title": "Hiring Notice & Cybersecurity Tips for Consultants | Oxford Global Resources",
-    "description": "Rest assured that we understand how critical it is to safeguard sensitive information. Learn our process, what we do, and don’t, ask for"
-   }
-  },
-  "modern-slavery-statement": {
-   "path": "/modern-slavery-statement/",
-   "title": "Modern Slavery Statement",
-   "summary": "This statement sets out Oxford Global Resources (UK) Limited’s actions to understand potential modern slavery risks related to its business.",
-   "seo": {
-    "title": "Modern Slavery Statement | Oxford",
-    "description": "Oxford Global Resources (UK) Limited’s statement on its actions to understand and mitigate potential modern slavery risks related to its business."
+    "title": "Recruitment Fraud & Cybersecurity Notice | CIMO Global",
+    "description": "How to recognize recruitment scams that misuse the CIMO Global name, what we will never ask for, and simple steps to protect your information."
    }
   },
   "jobs": {
    "path": "/all-jobs/",
    "title": "Jobs",
-   "summary": "Explore the endless possibilities for your career growth. Oxford does not post all its positions online, so don’t hesitate to get in touch.",
+   "summary": "CIMO Global shares current openings directly through its recruiters. Connect with the team to hear about roles that match your skills.",
    "seo": {
-    "title": "Jobs | Oxford",
-    "description": "Explore the endless possibilities for your career growth with Oxford. Not all positions are posted online, so get in touch via our contact form."
+    "title": "Jobs & Consulting Opportunities | CIMO Global",
+    "description": "CIMO Global recruiters share current consulting and contract openings directly. Connect with a recruiter or tell us what kind of role you want."
    },
-   "heroImage": "/images/site/2023-07-untitled-design.webp"
+   "heroImage": "/images/cimo/page-jobs.webp"
   }
  },
  "indexes": {
@@ -670,40 +646,41 @@
    "path": "/solutions/",
    "title": "Solutions",
    "seo": {
-    "title": "Digital, Operational & Life Sciences Solutions | Oxford",
-    "description": "Explore Oxford transformation solutions across technology, operations, and life sciences. Modernize, optimize performance, and scale up."
+    "title": "Technology & Operations Solutions | CIMO Global",
+    "description": "CIMO Global solutions span technology, operations, healthcare information, and life sciences, with expert teams and flexible ways to engage."
    },
-   "summary": "Focused capability areas across technology, operations, and life sciences that help organizations modernize, operate, and scale with confidence.",
-   "heroImage": "/images/site/2026-04-solutions-2.webp"
+   "summary": "CIMO Global organizes its work into solution families covering technology, operations, life sciences, healthcare information, and product innovation.",
+   "heroImage": "/images/cimo/index-solutions.webp"
   },
   "industries": {
    "path": "/industries/",
    "title": "Industries",
    "seo": {
-    "title": "Industries We Serve | Consulting & Services | Oxford",
-    "description": "Life sciences, technology, healthcare, energy, and more. See how Oxford delivers consulting and operational services in your industry."
+    "title": "Industries We Serve | CIMO Global",
+    "description": "CIMO Global brings consulting, delivery, and talent support to life sciences, technology, healthcare, energy, government, and other sectors."
    },
-   "summary": "We partner with organizations across key industries, delivering the specialized services, expertise, and scalable delivery models needed to accelerate transformation, strengthen operations, and achieve measurable results.",
-   "heroImage": "/images/site/2026-04-industries-7.webp"
+   "summary": "CIMO Global works with organizations in eight sectors, pairing industry knowledge with flexible delivery so programs move from plan to result.",
+   "heroImage": "/images/cimo/index-industries.webp"
   },
   "services": {
    "path": "/services/",
    "title": "Services",
    "seo": {
-    "title": "Professional Services & Delivery Models | Oxford",
-    "description": "Staffing, co-managed, and fully managed delivery models. Choose the level of support that fits your project, your team, and your budget."
+    "title": "Service Models: Staffing to Managed Delivery | CIMO Global",
+    "description": "Compare CIMO Global’s staffing, co-managed, and fully managed service models and pick the level of ownership that suits your initiative."
    },
-   "summary": "Flexible service models designed to meet your exact business needs, whether you need a single consultant or fully managed project teams.",
-   "heroImage": "/images/site/2026-04-services-2.webp"
+   "summary": "Three ways to work with CIMO Global, from placing a single specialist to running an entire program, so you can match support to the scope of each initiative.",
+   "heroImage": "/images/cimo/index-services.webp"
   },
-  "partners": {
-   "path": "/partners/",
-   "title": "Partners",
+  "platforms": {
+   "path": "/platforms/",
+   "title": "Platforms",
    "seo": {
-    "title": "Partners | Oxford",
-    "description": "We collaborate with leading enterprise platforms to deliver scalable, integrated solutions that align with your technology strategy."
+    "title": "Enterprise Platform Expertise | CIMO Global",
+    "description": "CIMO Global practitioners support SAP, Salesforce, AWS, and Workday programs through staffing, co-managed teams, and fully managed delivery."
    },
-   "summary": "We collaborate with leading enterprise platforms to deliver scalable, integrated solutions that align with your technology strategy."
+   "summary": "Practitioners with hands-on experience across SAP, Salesforce, AWS, and Workday, available through any of our service models.",
+   "heroImage": "/images/cimo/index-platforms.webp"
   }
  }
 }

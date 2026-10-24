@@ -37,14 +37,6 @@ export default function ContentPage({ kind, name, path, parent, heroVariant }) {
         </SectionFrame>
       )}
       <SectionRenderer sections={page.sections} after={body.length ? 'light' : 'muted'} />
-      {isLegal && page.sourceUrl && (
-        <SectionFrame tone="muted" type="source" className="section--tight">
-          <p className="source-note">
-            This page reproduces the text published at{' '}
-            <a href={page.sourceUrl} target="_blank" rel="noopener noreferrer">{page.sourceUrl.replace('https://', '')}<span className="visually-hidden"> (opens in a new tab)</span></a>. The published version is authoritative.
-          </p>
-        </SectionFrame>
-      )}
     </>
   )
 }

@@ -1,4 +1,5 @@
 import SmartLink from '../ui/SmartLink.jsx'
+import Icon from '../ui/Icon.jsx'
 import { ArrowLink } from '../ui/Button.jsx'
 
 export default function MegaPanel({ item, onNavigate }) {
@@ -16,7 +17,7 @@ export default function MegaPanel({ item, onNavigate }) {
             {p.items.map((it) => (
               <li key={it.to}>
                 <SmartLink to={it.to} className="mega-industry">
-                  {it.icon && <img src={it.icon} alt="" width="36" height="36" loading="lazy" />}
+                  {it.iconName && <span className="mega-industry__icon"><Icon name={it.iconName} /></span>}
                   <span>
                     <strong>{it.label}</strong>
                     <span className="mega-industry__desc">{it.description}</span>

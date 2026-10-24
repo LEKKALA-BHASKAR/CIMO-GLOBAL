@@ -3,7 +3,6 @@ import { useParams } from 'react-router'
 import PageHero from '../components/sections/PageHero.jsx'
 import SectionRenderer, { SectionFrame } from '../components/sections/SectionRenderer.jsx'
 import { breadcrumbJsonLd } from '../components/navigation/Breadcrumbs.jsx'
-import Img from '../components/ui/Img.jsx'
 import SmartLink from '../components/ui/SmartLink.jsx'
 import { catalog, loadPage } from '../lib/content.js'
 import { useHead, SITE_URL } from '../lib/head.jsx'
@@ -15,9 +14,9 @@ const KIND = {
   solutions: { label: 'Solutions', path: '/solutions/' },
   industries: { label: 'Industries', path: '/industries/' },
   services: { label: 'Services', path: '/services/' },
-  partners: { label: 'Partners', path: '/partners/' },
+  platforms: { label: 'Platforms', path: '/platforms/' },
 }
-const RELATED_LABEL = { solutions: 'Solutions', industries: 'Industries', services: 'Service models', partners: 'Technology partners' }
+const RELATED_LABEL = { solutions: 'Solutions', industries: 'Industries', services: 'Service models', platforms: 'Platforms' }
 
 export default function DetailPage({ kind }) {
   const { slug } = useParams()
@@ -64,15 +63,8 @@ function Detail({ kind, page }) {
             {toArray(page.hero.body).map((p, i) => (
               <p key={i} className={i === 0 ? 'lead' : undefined}>{p}</p>
             ))}
-            {page.region && (
-              <p className="intro-band__note">
-                This capability is presented on Oxford’s international site.{' '}
-                <SmartLink to={page.sourceUrl}>View the original page</SmartLink>.
-              </p>
-            )}
           </div>
           <aside className="intro-band__aside" aria-label="Page overview">
-            {page.logo && <Img src={page.logo} alt={page.logoAlt || `${page.title} partner badge`} className="intro-band__logo" />}
             {group && (
               <p className="intro-band__group">
                 <span>Solution family</span>

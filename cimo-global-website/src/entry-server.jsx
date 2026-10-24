@@ -20,14 +20,17 @@ export async function render(url) {
   if (context instanceof Response) throw new Error(`Unexpected redirect for ${url}`)
   const router = createStaticRouter(handler.dataRoutes, context)
   const headRef = { current: null }
+  const errors = []
   const { prelude } = await prerenderToNodeStream(
     <StrictMode>
       <HeadProvider value={headRef}>
         <StaticRouterProvider router={router} context={context} hydrate={false} />
       </HeadProvider>
-    </StrictMode>
+    </StrictMode>,
+    { onError: (err) => { errors.push(err) } }
   )
   const html = await streamToString(prelude)
+  if (errors.length) throw new Error(`render error on ${url}: ${errors[0]?.stack || errors[0]}`)
   return { html, head: serializeHead(headRef.current), status: context.statusCode }
 }
 

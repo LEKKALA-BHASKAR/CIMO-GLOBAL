@@ -1,15 +1,15 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
 import { Link, useLocation } from 'react-router'
-import { ChevronDown, Search, Menu, X, Globe, Phone, ArrowRight, UserRound } from 'lucide-react'
+import { ChevronDown, Search, Menu, X, Phone, ArrowRight, UserRound, Building2 } from 'lucide-react'
 import { primaryNav } from '../../data/navigation.js'
-import { company } from '../../data/site.js'
-import SmartLink from '../ui/SmartLink.jsx'
+import { company, phoneHref } from '../../data/site.js'
+import Logo from '../brand/Logo.jsx'
 import MegaPanel from './MegaPanel.jsx'
 import MobileNav from './MobileNav.jsx'
 
 export function isActive(item, pathname) {
   const prefixes = item.match || [item.to]
-  if (item.id === 'what-we-do') return ['/solutions/', '/services/', '/partners/'].some((p) => pathname.startsWith(p))
+  if (item.id === 'what-we-do') return ['/solutions/', '/services/', '/platforms/'].some((p) => pathname.startsWith(p))
   return prefixes.some((p) => pathname.startsWith(p))
 }
 
@@ -70,26 +70,27 @@ export default function Header() {
     <header ref={headerRef} className={`site-header${scrolled ? ' is-scrolled' : ''}${open ? ' has-open-panel' : ''}`}>
       <div className="utility-bar on-dark">
         <div className="container utility-bar__inner">
-          <p className="utility-bar__tag">Professional services &amp; talent solutions</p>
+          <p className="utility-bar__tag">{company.tagline}</p>
           <ul className="utility-bar__links">
+            {company.phone && (
+              <li>
+                <a href={phoneHref}>
+                  <Phone aria-hidden="true" />
+                  <span className="visually-hidden">Call CIMO Global: </span>
+                  {company.phone}
+                </a>
+              </li>
+            )}
             <li>
-              <a href={company.phoneHref}>
-                <Phone aria-hidden="true" />
-                <span className="visually-hidden">Call Oxford: </span>
-                {company.phone}
-              </a>
+              <Link to="/contact/hire-talent/">
+                <Building2 aria-hidden="true" />
+                Hire talent
+              </Link>
             </li>
             <li>
-              <SmartLink to={company.myOxfordUrl}>
+              <Link to="/join-our-network/">
                 <UserRound aria-hidden="true" />
-                My Oxford
-              </SmartLink>
-            </li>
-            <li>
-              <Link to="/global/">
-                <Globe aria-hidden="true" />
-                United States
-                <span className="visually-hidden"> — change region</span>
+                Join our talent network
               </Link>
             </li>
           </ul>
@@ -98,8 +99,8 @@ export default function Header() {
 
       <div className="main-bar">
         <div className="container main-bar__inner">
-          <Link to="/" className="brand" aria-label="Oxford Global Resources home">
-            <img src="/images/brand/oxford-logo.svg" alt="" width="140" height="45" />
+          <Link to="/" className="brand" aria-label="CIMO Global home">
+            <Logo />
           </Link>
 
           <nav className="primary-nav" aria-label="Primary">

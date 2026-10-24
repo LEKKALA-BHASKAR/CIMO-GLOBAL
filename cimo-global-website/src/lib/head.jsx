@@ -8,10 +8,10 @@ const HeadContext = createContext(null)
 export const HeadProvider = HeadContext.Provider
 
 export const SITE_URL = (import.meta.env.VITE_SITE_URL || '').replace(/\/$/, '')
-const DEFAULT_IMAGE = '/images/brand/og-default.jpg'
+const DEFAULT_IMAGE = '/images/brand/og-default.png'
 
 export function buildHead({ title, description, path = '/', image, type = 'website', noindex = false, jsonLd }) {
-  const fullTitle = title ? (/Oxford/.test(title) ? title : `${title} | Oxford Global Resources`) : `${company.name}`
+  const fullTitle = title ? (/CIMO Global/.test(title) ? title : `${title} | CIMO Global`) : company.name
   const img = image || DEFAULT_IMAGE
   const abs = (u) => (SITE_URL ? SITE_URL + u : u)
   return {

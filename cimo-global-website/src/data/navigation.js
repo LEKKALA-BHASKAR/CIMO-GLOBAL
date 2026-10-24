@@ -1,11 +1,9 @@
 import catalog from './catalog.json'
-import { industryOrder, solutionGroups, offMenuSolutions, serviceOrder, partnerOrder } from './taxonomy.js'
-import { company } from './site.js'
+import { industryOrder, solutionGroups, offMenuSolutions, serviceOrder, platformOrder } from './taxonomy.js'
 
 const sol = (s) => catalog.solutions[s]
-const item = (entry) => entry && { label: entry.title, to: entry.path, description: entry.cardText || entry.summary, icon: entry.icon }
+const item = (entry) => entry && { label: entry.title, to: entry.path, description: entry.cardText || entry.summary, iconName: entry.iconName }
 
-// Primary navigation mirrors oxfordcorp.com: Industries · What We Do · Insights · About Us · Careers · Contact
 export const primaryNav = [
   {
     id: 'industries',
@@ -13,7 +11,7 @@ export const primaryNav = [
     to: '/industries/',
     panel: {
       kind: 'industries',
-      intro: 'With more than four decades of experience, we support organizations operating in highly regulated, innovation-driven, and operationally complex environments.',
+      intro: 'Specialists who understand the regulations, systems, and pressures of your sector.',
       overview: { label: 'All industries', to: '/industries/' },
       items: industryOrder.map((s) => item(catalog.industries[s])).filter(Boolean),
     },
@@ -30,7 +28,7 @@ export const primaryNav = [
       })),
       side: [
         { title: 'Services', to: '/services/', items: serviceOrder.map((s) => item(catalog.services[s])).filter(Boolean) },
-        { title: 'Partners', to: '/partners/', items: partnerOrder.map((s) => item(catalog.partners[s])).filter(Boolean) },
+        { title: 'Platforms', to: '/platforms/', items: platformOrder.map((s) => item(catalog.platforms[s])).filter(Boolean) },
       ],
       overview: { label: 'All solutions', to: '/solutions/' },
     },
@@ -41,27 +39,24 @@ export const primaryNav = [
     id: 'careers',
     label: 'Careers',
     to: '/careers/consultant-careers/',
-    match: ['/careers/', '/all-jobs/', '/oxford-sales-academy/', '/join-our-network/'],
+    match: ['/careers/', '/all-jobs/', '/join-our-network/'],
     panel: {
       kind: 'careers',
       columns: [
         {
           title: 'Consultant Careers',
           to: '/careers/consultant-careers/',
-          text: 'The world’s leading companies rely on our consultants to solve their complex challenges and deliver results.',
+          text: 'Consulting and contract assignments matched to your skills, with a recruiter who stays involved.',
           links: [
-            { label: 'Search job opportunities', to: '/all-jobs/' },
+            { label: 'Job opportunities', to: '/all-jobs/' },
             { label: 'Connect with a recruiter', to: '/join-our-network/' },
           ],
         },
         {
-          title: 'Internal Careers',
+          title: 'Careers at CIMO Global',
           to: '/careers/careers/',
-          text: 'Most roles at Oxford start on a Recruiter or Account Manager career path, with promotions based on performance.',
-          links: [
-            { label: 'Open positions', to: company.internalJobsUrl },
-            { label: 'Oxford Sales Academy', to: '/oxford-sales-academy/' },
-          ],
+          text: 'Join the team that connects organizations with the expertise they need.',
+          links: [{ label: 'Life at CIMO Global', to: '/careers/careers/' }],
         },
       ],
     },
@@ -78,7 +73,7 @@ export const footerNav = [
     links: [
       { label: 'Solutions', to: '/solutions/' },
       ...serviceOrder.map((s) => catalog.services[s]).filter(Boolean).map((e) => ({ label: e.title, to: e.path })),
-      { label: 'Partners', to: '/partners/' },
+      { label: 'Platforms', to: '/platforms/' },
     ],
   },
   {
@@ -86,27 +81,24 @@ export const footerNav = [
     links: [
       { label: 'About Us', to: '/about-us/' },
       { label: 'Insights', to: '/insights/' },
-      { label: 'Case Studies', to: '/insights/?type=case-study' },
-      { label: 'Global Locations', to: '/global/' },
       { label: 'Contact', to: '/contact/' },
+      { label: 'Hire Talent', to: '/contact/hire-talent/' },
     ],
   },
   {
     title: 'Careers',
     links: [
       { label: 'Consultant Careers', to: '/careers/consultant-careers/' },
-      { label: 'Search Jobs', to: '/all-jobs/' },
+      { label: 'Job Opportunities', to: '/all-jobs/' },
       { label: 'Join Our Network', to: '/join-our-network/' },
-      { label: 'Internal Careers', to: '/careers/careers/' },
-      { label: 'Oxford Sales Academy', to: '/oxford-sales-academy/' },
+      { label: 'Careers at CIMO Global', to: '/careers/careers/' },
     ],
   },
 ]
 
 export const legalNav = [
-  { label: 'Legal Notice', to: '/legal-notice/' },
+  { label: 'Terms of Use', to: '/terms-of-use/' },
   { label: 'Privacy Policy', to: '/privacy-policy/' },
-  { label: 'Applicant Cybersecurity', to: '/hiring-notice-cybersecurity-tips-for-consultants/' },
-  { label: 'Modern Slavery Statement', to: '/modern-slavery-statement/' },
+  { label: 'Recruitment Fraud Notice', to: '/hiring-notice-cybersecurity-tips-for-consultants/' },
   { label: 'Sitemap', to: '/sitemap/' },
 ]

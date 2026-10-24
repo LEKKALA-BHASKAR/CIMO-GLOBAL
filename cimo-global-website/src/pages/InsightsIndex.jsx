@@ -27,11 +27,10 @@ export default function InsightsIndex() {
 
   const typeLabel = insightTypes.find((t) => t.id === type)?.label
   useHead({
-    title: typeLabel ? `${typeLabel} | Insights | Oxford` : 'Insights: Case Studies, Blogs & News | Oxford',
-    description:
-      'Explore practical insights and real-world case studies drawn from hands-on delivery experience across industries.',
+    title: typeLabel ? `${typeLabel} | Insights | CIMO Global` : 'Insights | CIMO Global',
+    description: 'Practical perspectives on talent, delivery, and technology from the CIMO Global team.',
     path: '/insights/',
-    image: '/images/site/2023-07-latest-insights3.webp',
+    image: '/images/cimo/index-insights.webp',
   })
 
   const counts = useMemo(() => {
@@ -61,9 +60,9 @@ export default function InsightsIndex() {
       <PageHero
         hero={{
           eyebrow: 'Insights',
-          title: 'Latest Insights',
-          headline: 'Practical insights and real-world case studies drawn from hands-on delivery experience across industries.',
-          image: '/images/site/2023-07-latest-insights3.webp',
+          title: 'Insights',
+          headline: 'Practical perspectives on talent, delivery, and technology for the teams doing the work.',
+          image: '/images/cimo/index-insights.webp',
         }}
         breadcrumbs={[{ label: 'Home', to: '/' }, { label: 'Insights' }]}
       />
@@ -74,7 +73,7 @@ export default function InsightsIndex() {
             <label htmlFor="insight-q">Search insights</label>
             <div className="input-icon">
               <Search aria-hidden="true" />
-              <input id="insight-q" name="q" type="search" defaultValue={q} key={q} placeholder="e.g. SAP, validation, Epic" />
+              <input id="insight-q" name="q" type="search" defaultValue={q} key={q} placeholder="e.g. SAP, validation, cloud cost" />
             </div>
           </div>
           <div className="field">

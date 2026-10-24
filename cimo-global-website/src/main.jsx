@@ -20,7 +20,10 @@ const app = (
 preloadForPath(window.location.pathname)
   .catch(() => {})
   .then(() => {
-    // Prerendered HTML is generated for the bare URL; query-driven views (filters, search) render fresh.
-    if (container.firstElementChild && !window.location.search) hydrateRoot(container, app)
+    // Hydrate only when this HTML was prerendered for exactly this URL. Query-driven views (filters,
+    // search) and host fallbacks (e.g. 404.html or an SPA rewrite) render fresh instead.
+    const path = window.location.pathname.endsWith('/') ? window.location.pathname : window.location.pathname + '/'
+    const matches = container.dataset.route === path && !window.location.search
+    if (container.firstElementChild && matches) hydrateRoot(container, app)
     else createRoot(container).render(app)
   })

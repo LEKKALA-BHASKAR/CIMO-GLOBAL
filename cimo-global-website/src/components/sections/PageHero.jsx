@@ -1,20 +1,31 @@
 import Breadcrumbs from '../navigation/Breadcrumbs.jsx'
 import Button from '../ui/Button.jsx'
 import Img from '../ui/Img.jsx'
+import BrandArt from '../brand/BrandArt.jsx'
+import { hasImage } from '../../lib/images.js'
 import { toArray } from '../../lib/format.js'
 
 /**
- * Page hero. variant 'image' = full-bleed photo with a dark scrim; 'plain' = light band for
- * utility/legal pages. `ctas` default to a single "Get in Touch" for detail pages.
+ * Page hero.
+ *  - 'image': full-bleed photo with a navy scrim and orbit accent
+ *  - 'brand': navy field with the animated CIMO Global orbit artwork (also the fallback when a photo is missing)
+ *  - 'plain': light band for legal/utility pages
  */
 export default function PageHero({ hero = {}, breadcrumbs, variant, ctas, meta, children }) {
-  const v = variant || (hero.image ? 'image' : 'plain')
+  let v = variant || (hero.image ? 'image' : 'plain')
+  if (v === 'image' && !hasImage(hero.image)) v = 'brand'
+  const dark = v === 'image' || v === 'brand'
   const actions = ctas ?? hero.ctas ?? []
   return (
-    <section className={`page-hero page-hero--${v}${v === 'image' ? ' on-dark' : ''}`}>
+    <section className={`page-hero page-hero--${v}${dark ? ' page-hero--dark on-dark' : ''}`}>
       {v === 'image' && (
         <div className="page-hero__bg" aria-hidden="true">
           <Img src={hero.image} alt="" priority />
+        </div>
+      )}
+      {v === 'brand' && (
+        <div className="hero-brand-bg" aria-hidden="true">
+          <BrandArt />
         </div>
       )}
       <div className="container page-hero__inner">

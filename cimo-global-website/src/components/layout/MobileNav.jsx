@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router'
-import { ChevronDown, Phone, Globe, UserRound, Search } from 'lucide-react'
+import { ChevronDown, Phone, Building2, UserRound, Search } from 'lucide-react'
 import { primaryNav } from '../../data/navigation.js'
-import { company } from '../../data/site.js'
+import { company, phoneHref } from '../../data/site.js'
+import Logo from '../brand/Logo.jsx'
 import SmartLink from '../ui/SmartLink.jsx'
 import { isActive } from './Header.jsx'
 
@@ -58,8 +59,8 @@ export default function MobileNav({ open, onClose, CloseIcon }) {
       <div className="mobile-nav__backdrop" onClick={onClose} aria-hidden="true" />
       <div id="mobile-nav" ref={dialogRef} className="mobile-nav__sheet" role="dialog" aria-modal="true" aria-label="Site menu">
         <div className="mobile-nav__top">
-          <Link to="/" className="brand" onClick={onClose} aria-label="Oxford Global Resources home">
-            <img src="/images/brand/oxford-logo.svg" alt="" width="120" height="38" />
+          <Link to="/" className="brand" onClick={onClose} aria-label="CIMO Global home">
+            <Logo size={34} animate={false} />
           </Link>
           <button ref={closeRef} type="button" className="icon-btn" onClick={onClose}>
             <CloseIcon aria-hidden="true" />
@@ -124,9 +125,9 @@ export default function MobileNav({ open, onClose, CloseIcon }) {
             <Search aria-hidden="true" /> Search
           </Link>
           <ul role="list" className="mobile-nav__utility">
-            <li><a href={company.phoneHref}><Phone aria-hidden="true" /> {company.phone}</a></li>
-            <li><SmartLink to={company.myOxfordUrl}><UserRound aria-hidden="true" /> My Oxford</SmartLink></li>
-            <li><Link to="/global/" onClick={onClose}><Globe aria-hidden="true" /> United States — change region</Link></li>
+            {company.phone && <li><a href={phoneHref}><Phone aria-hidden="true" /> {company.phone}</a></li>}
+            <li><Link to="/contact/hire-talent/" onClick={onClose}><Building2 aria-hidden="true" /> Hire talent</Link></li>
+            <li><Link to="/join-our-network/" onClick={onClose}><UserRound aria-hidden="true" /> Join our talent network</Link></li>
           </ul>
         </div>
       </div>
