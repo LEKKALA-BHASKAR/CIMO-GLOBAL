@@ -10,7 +10,6 @@ import { catalog, loadInsightsIndex } from '../../lib/content.js'
 import { industryOrder, serviceOrder, solutionGroups, offMenuSolutions } from '../../data/taxonomy.js'
 import { serviceModelsIntro } from '../../data/site.js'
 import { hasImage } from '../../lib/images.js'
-import BrandArt from '../brand/BrandArt.jsx'
 
 export function ServiceModels({ s = {} }) {
   return (
@@ -25,15 +24,15 @@ export function ServiceModels({ s = {} }) {
           const m = catalog.services[slug]
           if (!m) return null
           return (
-            <li key={slug} className="model-card">
+            <li key={slug} className={`model-card${hasImage(m.cardImage) ? ' model-card--photo' : ''}`}>
               <div className="model-card__media">
-                {hasImage(m.cardImage) ? <Img src={m.cardImage} alt="" /> : <div className="model-card__art"><BrandArt /></div>}
+                {hasImage(m.cardImage) && <Img src={m.cardImage} alt="" />}
                 <span className="model-card__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
               </div>
               <div className="model-card__body">
                 <h3><Link to={m.path} className="stretched-link">{m.title}</Link></h3>
                 {(m.cardBody || [m.summary]).map((p, j) => <p key={j}>{p}</p>)}
-                <span className="card__more" aria-hidden="true">Explore {m.title} <ArrowRight /></span>
+                <span className="card__more" aria-hidden="true">Learn more <ArrowRight /></span>
               </div>
             </li>
           )

@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
 import { Link, useLocation } from 'react-router'
-import { ChevronDown, Search, Menu, X, Phone, ArrowRight, UserRound, Building2 } from 'lucide-react'
+import { ChevronDown, Search, Menu, X, ArrowRight } from 'lucide-react'
 import { primaryNav } from '../../data/navigation.js'
-import { company, phoneHref } from '../../data/site.js'
 import Logo from '../brand/Logo.jsx'
 import MegaPanel from './MegaPanel.jsx'
 import MobileNav from './MobileNav.jsx'
@@ -68,35 +67,6 @@ export default function Header() {
 
   return (
     <header ref={headerRef} className={`site-header${scrolled ? ' is-scrolled' : ''}${open ? ' has-open-panel' : ''}`}>
-      <div className="utility-bar on-dark">
-        <div className="container utility-bar__inner">
-          <p className="utility-bar__tag">{company.tagline}</p>
-          <ul className="utility-bar__links">
-            {company.phone && (
-              <li>
-                <a href={phoneHref}>
-                  <Phone aria-hidden="true" />
-                  <span className="visually-hidden">Call CIMO Global: </span>
-                  {company.phone}
-                </a>
-              </li>
-            )}
-            <li>
-              <Link to="/contact/hire-talent/">
-                <Building2 aria-hidden="true" />
-                Hire talent
-              </Link>
-            </li>
-            <li>
-              <Link to="/join-our-network/">
-                <UserRound aria-hidden="true" />
-                Join our talent network
-              </Link>
-            </li>
-          </ul>
-        </div>
-      </div>
-
       <div className="main-bar">
         <div className="container main-bar__inner">
           <Link to="/" className="brand" aria-label="CIMO Global home">

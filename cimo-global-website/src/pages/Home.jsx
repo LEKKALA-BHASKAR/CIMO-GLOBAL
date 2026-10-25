@@ -1,20 +1,18 @@
-import { use, useState, Suspense } from 'react'
+import { use, useState, Suspense, useId } from 'react'
 import { Link } from 'react-router'
-import { ArrowRight, UserCheck, Users, Workflow, Boxes, Cloud, Server } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import home from '../content/home.js'
 import Button, { ArrowLink } from '../components/ui/Button.jsx'
 import Img from '../components/ui/Img.jsx'
 import SectionHeader from '../components/ui/SectionHeader.jsx'
-import BrandArt from '../components/brand/BrandArt.jsx'
-import { LogoMark } from '../components/brand/Logo.jsx'
 import { SectionFrame } from '../components/sections/SectionRenderer.jsx'
-import { IndustryGrid, SolutionGroups, ServiceModels } from '../components/sections/SharedSections.jsx'
+import { ServiceModels } from '../components/sections/SharedSections.jsx'
 import InsightCard from '../components/cards/InsightCard.jsx'
 import { catalog, loadInsightsIndex } from '../lib/content.js'
 import { hasImage } from '../lib/images.js'
 import { useHead, SITE_URL } from '../lib/head.jsx'
 import { company } from '../data/site.js'
-import { platformOrder } from '../data/taxonomy.js'
+import { platformOrder, industryOrder, solutionGroups, offMenuSolutions } from '../data/taxonomy.js'
 
 const orgJsonLd = () => ({
   '@context': 'https://schema.org',
@@ -27,144 +25,138 @@ const orgJsonLd = () => ({
   ...(company.social.length ? { sameAs: company.social.map((s) => s.href) } : {}),
 })
 
-const MODELS = [
-  { icon: UserCheck, title: 'Specialist talent', text: 'Vetted professionals who join your team and contribute quickly.', to: '/services/staffing-services/' },
-  { icon: Users, title: 'Co-managed delivery', text: 'Shared execution with your team, with our oversight built in.', to: '/services/co-managed-services/' },
-  { icon: Workflow, title: 'Fully managed programs', text: 'We own delivery end to end, so you can focus on outcomes.', to: '/services/fully-managed-services/' },
-]
-const PLATFORM_ICON = { sap: Boxes, salesforce: Cloud, workday: Users, aws: Server }
-const APPROACH = [
-  { title: 'Define', text: 'Agree on scope, outcomes, and who owns what before work begins.' },
-  { title: 'Match', text: 'Assemble people whose experience fits the problem, not just the job title.' },
-  { title: 'Deliver', text: 'Run to a shared reporting rhythm with senior oversight throughout.' },
+// Redesign copy (original to CIMO Global)
+const WHY = [
+  { title: 'People matched to the problem', text: 'We look past job titles to the experience a piece of work actually needs, then put that expertise in place quickly.' },
+  { title: 'A model that fits your situation', text: 'Add one specialist, share delivery with your team, or hand us the whole program. You choose how much control to keep.' },
+  { title: 'Oversight you can see', text: 'Clear scope, an agreed reporting rhythm, and senior attention throughout, so progress and issues are never a surprise.' },
 ]
 
 export default function Home() {
   useHead({ title: home.seo.title, description: home.seo.description, path: '/', image: home.hero.image, jsonLd: orgJsonLd() })
-  const heroPhoto = hasImage(home.hero.image)
+  const [first, ...restWords] = home.hero.title.split(' for ')
 
   return (
     <>
-      <section className={`home-hero on-dark${heroPhoto ? ' home-hero--photo' : ''}`}>
-        <div className="home-hero__bg" aria-hidden="true">
-          {heroPhoto && <Img src={home.hero.image} alt="" priority />}
-          <BrandArt className="home-hero__art" />
-        </div>
+      <section className={`home-hero${hasImage(home.hero.image) ? ' home-hero--photo' : ''}`}>
+        {hasImage(home.hero.image) && (
+          <div className="home-hero__bg" aria-hidden="true">
+            <Img src={home.hero.image} alt="" priority />
+          </div>
+        )}
         <div className="container home-hero__inner">
           <div className="home-hero__content">
-            <p className="eyebrow">CIMO Global</p>
-            <h1 className="home-hero__title">{home.hero.title}</h1>
-            {home.hero.body.map((p, i) => <p key={i} className={i === 0 ? 'home-hero__lead' : 'home-hero__text'}>{p}</p>)}
+            <h1 className="home-hero__title">
+              <strong>{first}</strong>
+              {restWords.length > 0 && <> for {restWords.join(' for ')}</>}
+            </h1>
+            <p className="home-hero__lead">{home.hero.body[0]}</p>
             <div className="btn-row">
-              {home.hero.ctas.map((c, i) => (
-                <Button key={c.to} to={c.to} variant={i === 0 ? 'primary' : 'outline'}>{c.label}</Button>
-              ))}
+              <Button to="/contact/hire-talent/">Hire talent</Button>
+              <Button to="/join-our-network/" variant="outline">Find your next role</Button>
             </div>
-          </div>
-          {!heroPhoto && (
-            <div className="home-hero__emblem" aria-hidden="true">
-              <LogoMark size={320} />
-            </div>
-          )}
-        </div>
-        <div className="home-proof">
-          <div className="container">
-            <ul className="home-proof__list" role="list">
-              {MODELS.map((m) => (
-                <li key={m.title} className="home-proof__item">
-                  <m.icon aria-hidden="true" />
-                  <span>
-                    <Link to={m.to} className="stretched-link">{m.title}</Link>
-                    <span className="home-proof__text">{m.text}</span>
-                  </span>
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </section>
 
-      <SectionFrame tone="muted" type="industries">
-        <IndustryGrid s={{ eyebrow: 'Industries', title: home.industries.title, intro: home.industries.intro }} />
+      <section className="audience" aria-label="How we can help">
+        <div className="container audience__grid">
+          <Link to="/services/" className="audience__card">
+            <span className="audience__kicker">For organizations</span>
+            <span className="audience__title">Specialists, shared delivery teams, or complete programs.</span>
+            <span className="link-arrow">Explore engagement models <ArrowRight aria-hidden="true" /></span>
+          </Link>
+          <Link to="/careers/consultant-careers/" className="audience__card">
+            <span className="audience__kicker">For professionals</span>
+            <span className="audience__title">Consulting assignments that put your expertise to work.</span>
+            <span className="link-arrow">Explore consultant careers <ArrowRight aria-hidden="true" /></span>
+          </Link>
+        </div>
+      </section>
+
+      <SectionFrame tone="light" type="why" className="why">
+        <div className="why__grid">
+          <h2 className="why__title">Why <strong>CIMO Global</strong></h2>
+          <ol className="why__list">
+            {WHY.map((w, i) => (
+              <li key={w.title}>
+                <span className="why__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                <div>
+                  <h3>{w.title}</h3>
+                  <p>{w.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
       </SectionFrame>
 
-      <SectionFrame tone="dark" type="solutions" className="home-solutions">
-        <SolutionGroups s={{ eyebrow: 'Solutions', title: home.solutions.title }} />
-        <div className="home-solutions__foot">
-          <ArrowLink to="/solutions/">Explore all solutions</ArrowLink>
-        </div>
+      <SectionFrame tone="muted" type="industries">
+        <IndustryTabs />
       </SectionFrame>
 
       <SectionFrame tone="light" type="models">
-        <ServiceModels />
+        <ServiceModels s={{ title: 'Three ways to work with us' }} />
       </SectionFrame>
 
-      <section className="home-results">
-        <div className="home-results__bg" aria-hidden="true">
-          {hasImage(home.results.image) ? <Img src={home.results.image} alt="" /> : <div className="hero-brand-bg"><BrandArt /></div>}
+      <SectionFrame tone="light" type="solutions" className="home-solutions">
+        <SectionHeader title={home.solutions.title}>
+          <ArrowLink to="/solutions/">All solutions</ArrowLink>
+        </SectionHeader>
+        <div className="sol-columns">
+          {solutionGroups.map((g) => (
+            <div key={g.id} className="sol-col">
+              <h3>{g.title}</h3>
+              <ul role="list">
+                {g.slugs.filter((s) => catalog.solutions[s] && !offMenuSolutions.includes(s)).map((s) => (
+                  <li key={s}><Link to={catalog.solutions[s].path}>{catalog.solutions[s].title}</Link></li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
-        <div className="container">
-          <div className="home-results__panel">
-            <p className="eyebrow">How we work</p>
-            <h2>{home.results.title}</h2>
-            <p>{home.results.body}</p>
-            <ol className="approach-list">
-              {APPROACH.map((a, i) => (
-                <li key={a.title}>
-                  <span className="approach-list__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-                  <span><strong>{a.title}.</strong> {a.text}</span>
-                </li>
-              ))}
-            </ol>
-            <Button to="/services/" variant="dark">Compare engagement models</Button>
+      </SectionFrame>
+
+      <SectionFrame tone="muted" type="platforms" className="home-platforms">
+        <div className="platforms-band">
+          <div>
+            <h2>{home.platforms.title}</h2>
+            <p className="section-head__intro">{home.platforms.intro}</p>
           </div>
+          <ul className="platform-list" role="list">
+            {platformOrder.map((slug) => {
+              const p = catalog.platforms[slug]
+              if (!p) return null
+              return (
+                <li key={slug}>
+                  <Link to={p.path}>
+                    <span>{p.title.replace(/ Expertise$/, '')}</span>
+                    <ArrowRight aria-hidden="true" />
+                  </Link>
+                </li>
+              )
+            })}
+          </ul>
         </div>
-      </section>
-
-      <SectionFrame tone="dark" type="platforms" className="home-partners">
-        <SectionHeader eyebrow="Platforms" title={home.platforms.title} intro={home.platforms.intro} align="center" />
-        <ul className="partner-row" role="list">
-          {platformOrder.map((slug) => {
-            const p = catalog.platforms[slug]
-            if (!p) return null
-            const PIcon = PLATFORM_ICON[slug] || Boxes
-            return (
-              <li key={slug}>
-                <Link to={p.path} className="partner-tile">
-                  <span className="partner-tile__icon"><PIcon aria-hidden="true" /></span>
-                  <span className="partner-tile__name">{p.title.replace(/ Expertise$/, '')}</span>
-                  <span className="partner-tile__more">Our expertise <ArrowRight aria-hidden="true" /></span>
-                </Link>
-              </li>
-            )
-          })}
-        </ul>
       </SectionFrame>
 
-      <SectionFrame tone="muted" type="insights">
+      <SectionFrame tone="light" type="insights">
         <Suspense fallback={<div className="skeleton-row" />}>
           <HomeInsights />
         </Suspense>
       </SectionFrame>
 
-      <SectionFrame tone="light" type="people" className="home-people">
-        <SectionHeader eyebrow="Join us" title={home.people.title} />
-        <div className="people-grid">
-          <PeopleCard to="/careers/consultant-careers/" image="/images/cimo/page-consultant-careers.webp" kicker="For consultants" title="Consulting assignments that fit" text={home.people.consultant} link="Explore consultant careers" />
-          <PeopleCard to="/careers/careers/" image="/images/cimo/page-internal-careers.webp" kicker="Work at CIMO Global" title="Build your career with us" text={home.people.internal} link="Explore careers at CIMO Global" />
-        </div>
-      </SectionFrame>
-
-      <section className="home-cta on-dark">
-        <div className="hero-brand-bg" aria-hidden="true"><BrandArt /></div>
-        <div className="container home-cta__inner">
-          <div>
-            <h2>{home.cta.title}</h2>
-            <p>{home.cta.body}</p>
-          </div>
-          <div className="btn-row">
-            <Button to="/contact/">{home.cta.label}</Button>
-            <Button to="/contact/hire-talent/" variant="outline">Hire talent</Button>
+      <section className="section section--cta" aria-label="Next steps">
+        <div className="container">
+          <div className="cta-band">
+            <div className="cta-band__text">
+              <h2>{home.cta.title}</h2>
+              <p>{home.cta.body}</p>
+            </div>
+            <div className="cta-band__actions btn-row">
+              <Button to="/contact/">{home.cta.label}</Button>
+              <Button to="/careers/careers/" variant="outline">Careers at CIMO Global</Button>
+            </div>
           </div>
         </div>
       </section>
@@ -172,39 +164,77 @@ export default function Home() {
   )
 }
 
-function PeopleCard({ to, image, kicker, title, text, link }) {
+function IndustryTabs() {
+  const [active, setActive] = useState(industryOrder[0])
+  const base = useId().replace(/[^a-zA-Z0-9]/g, '')
+  const list = industryOrder.map((s) => catalog.industries[s]).filter(Boolean)
+  const cur = catalog.industries[active]
+  const onKey = (e) => {
+    const i = industryOrder.indexOf(active)
+    let next = null
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = industryOrder[(i + 1) % industryOrder.length]
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = industryOrder[(i - 1 + industryOrder.length) % industryOrder.length]
+    if (next) {
+      e.preventDefault()
+      setActive(next)
+      document.getElementById(`${base}-tab-${next}`)?.focus()
+    }
+  }
   return (
-    <Link to={to} className="people-card">
-      {hasImage(image) ? <Img src={image} alt="" /> : <span className="people-card__art" aria-hidden="true"><BrandArt /></span>}
-      <span className="people-card__body">
-        <span className="people-card__kicker">{kicker}</span>
-        <span className="people-card__title">{title}</span>
-        <span className="people-card__text">{text}</span>
-        <span className="link-arrow">{link} <ArrowRight aria-hidden="true" /></span>
-      </span>
-    </Link>
+    <div className="ind-tabs">
+      <h2 className="ind-tabs__title">{home.industries.title}</h2>
+      <p className="section-head__intro">{home.industries.intro}</p>
+      <div className="ind-tabs__list" role="tablist" aria-label="Industries" onKeyDown={onKey}>
+        {list.map((ind) => (
+          <button
+            key={ind.slug}
+            id={`${base}-tab-${ind.slug}`}
+            role="tab"
+            type="button"
+            aria-selected={active === ind.slug}
+            aria-controls={`${base}-panel`}
+            tabIndex={active === ind.slug ? 0 : -1}
+            className="ind-tabs__tab"
+            onClick={() => setActive(ind.slug)}
+          >
+            {ind.title}
+          </button>
+        ))}
+      </div>
+      {cur && (
+        <div id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-tab-${cur.slug}`} className={`ind-tabs__panel${hasImage(cur.heroImage) || cur.highlights?.length ? ' ind-tabs__panel--photo' : ''}`}>
+          <div className="ind-tabs__text">
+            {cur.headline && <p className="ind-tabs__headline">{cur.headline}</p>}
+            <p>{cur.summary}</p>
+            <ArrowLink to={cur.path}>Explore {cur.title}</ArrowLink>
+          </div>
+          {hasImage(cur.heroImage) ? (
+            <div className="ind-tabs__media"><Img src={cur.heroImage} alt="" /></div>
+          ) : (
+            cur.highlights?.length > 0 && (
+              <div className="ind-tabs__focus">
+                <p className="ind-tabs__focus-title">Areas of focus</p>
+                <ul role="list">
+                  {cur.highlights.map((h) => <li key={h}>{h}</li>)}
+                </ul>
+              </div>
+            )
+          )}
+        </div>
+      )}
+    </div>
   )
 }
 
 function HomeInsights() {
   const index = use(loadInsightsIndex())
-  const topics = ['All', ...Array.from(new Set(index.flatMap((e) => e.tags))).sort()]
-  const [topic, setTopic] = useState('All')
-  const list = index.filter((e) => topic === 'All' || e.tags.includes(topic)).slice(0, 3)
   return (
     <>
-      <SectionHeader eyebrow="Insights" title={home.insights.title} intro={home.insights.intro}>
-        <ArrowLink to={topic === 'All' ? '/insights/' : `/insights/?topic=${encodeURIComponent(topic)}`}>View all insights</ArrowLink>
+      <SectionHeader title={home.insights.title} intro={home.insights.intro}>
+        <ArrowLink to="/insights/">View all insights</ArrowLink>
       </SectionHeader>
-      <div className="filter-chips" role="group" aria-label="Filter insights by topic">
-        {topics.map((t) => (
-          <button key={t} type="button" className="chip" aria-pressed={topic === t} onClick={() => setTopic(t)}>
-            {t}
-          </button>
-        ))}
-      </div>
-      <ul className="insight-grid" role="list" aria-live="polite">
-        {list.map((e) => (
+      <ul className="insight-grid" role="list">
+        {index.slice(0, 3).map((e) => (
           <li key={e.slug}><InsightCard entry={e} /></li>
         ))}
       </ul>

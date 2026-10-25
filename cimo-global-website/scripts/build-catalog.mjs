@@ -62,6 +62,8 @@ for (const [kind, base] of Object.entries(kinds)) {
       ...pick(m, ['slug', 'title', 'summary', 'group', 'iconName', 'cardText', 'cardImage', 'cardBody', 'seo', 'insightTags']),
       heroImage: m.hero?.image,
       headline: m.hero?.headline,
+      // first capability/focus card titles, used for previews (e.g. homepage industry tabs)
+      highlights: (m.sections || []).find((s) => s.type === 'cards')?.items?.slice(0, 6).map((i) => i.title),
     }
   }
 }

@@ -14,7 +14,15 @@
     "Technologies"
    ],
    "heroImage": "/images/cimo/solution-artificial-intelligence.webp",
-   "headline": "Put AI to Work Where It Counts"
+   "headline": "Put AI to Work Where It Counts",
+   "highlights": [
+    "AI Strategy and Roadmaps",
+    "Use Case Discovery and Ranking",
+    "Data Readiness and Curation",
+    "Responsible AI and Governance",
+    "Model Development and MLOps",
+    "Intelligent Automation"
+   ]
   },
   "clinical-operations": {
    "path": "/solutions/clinical-operations/",
@@ -30,7 +38,15 @@
     "Life Sciences"
    ],
    "heroImage": "/images/cimo/solution-clinical-operations.webp",
-   "headline": "Clinical Trials Run With Control From Start-Up to Close-Out"
+   "headline": "Clinical Trials Run With Control From Start-Up to Close-Out",
+   "highlights": [
+    "Study Planning and Start-Up",
+    "Trial Execution and Oversight",
+    "Monitoring Strategy and Quality Oversight",
+    "Vendor and Partner Governance",
+    "Clinical Systems Enablement",
+    "Close-Out and Lifecycle Continuity"
+   ]
   },
   "cloud": {
    "path": "/solutions/cloud/",
@@ -47,7 +63,15 @@
     "AWS"
    ],
    "heroImage": "/images/cimo/solution-cloud.webp",
-   "headline": "Cloud That Keeps Earning Its Keep"
+   "headline": "Cloud That Keeps Earning Its Keep",
+   "highlights": [
+    "Strategy and Planning",
+    "Migration and Modernization",
+    "Optimization and FinOps",
+    "Performance and Scalability",
+    "Automation and DevOps",
+    "Hybrid and Multi-Cloud"
+   ]
   },
   "cybersecurity": {
    "path": "/solutions/cybersecurity/",
@@ -63,7 +87,15 @@
     "Technologies"
    ],
    "heroImage": "/images/cimo/solution-cybersecurity.webp",
-   "headline": "Security That Keeps Pace with Your Business"
+   "headline": "Security That Keeps Pace with Your Business",
+   "highlights": [
+    "Security Strategy and Roadmaps",
+    "Governance, Risk, and Compliance",
+    "Secure Architecture and Engineering",
+    "Identity, Access, and Endpoints",
+    "Application and Data Security",
+    "Threat Detection and Response"
+   ]
   },
   "data-center-mission-critical-solutions": {
    "path": "/solutions/data-center-mission-critical-solutions/",
@@ -80,7 +112,15 @@
     "Energy"
    ],
    "heroImage": "/images/cimo/solution-data-center-mission-critical-solutions.webp",
-   "headline": "The Expertise to Build and Run Critical Facilities"
+   "headline": "The Expertise to Build and Run Critical Facilities",
+   "highlights": [
+    "Energy Strategy and Grid Planning",
+    "Power Infrastructure Design and Delivery",
+    "Construction Management and Site Supervision",
+    "Mechanical, Cooling, and Thermal Systems",
+    "AI Infrastructure and Liquid Cooling",
+    "IT and Network"
+   ]
   },
   "digital-operations-manufacturing": {
    "path": "/solutions/digital-operations-manufacturing/",
@@ -97,7 +137,15 @@
     "Consumer & Industrial"
    ],
    "heroImage": "/images/cimo/solution-digital-operations-manufacturing.webp",
-   "headline": "Bring the Plant Floor and the Enterprise Together"
+   "headline": "Bring the Plant Floor and the Enterprise Together",
+   "highlights": [
+    "Digital Maturity Assessment and Roadmap",
+    "Digital Infrastructure and Edge",
+    "OT Security and IT/OT Risk",
+    "Data Modernization and Operational Intelligence",
+    "Systems Modernization and IT/OT Integration",
+    "Connected Worker Enablement"
+   ]
   },
   "enterprise-applications": {
    "path": "/solutions/enterprise-applications/",
@@ -113,7 +161,15 @@
     "Technologies"
    ],
    "heroImage": "/images/cimo/solution-enterprise-applications.webp",
-   "headline": "Core Systems That Keep Up with Your Business"
+   "headline": "Core Systems That Keep Up with Your Business",
+   "highlights": [
+    "Application Enhancement",
+    "Independent Assurance",
+    "Legacy Modernization",
+    "Business Process Design",
+    "Cloud and Platform Enablement",
+    "Integration and Interoperability"
+   ]
   },
   "field-service-automation": {
    "path": "/solutions/field-service-automation/",
@@ -130,7 +186,15 @@
     "Energy"
    ],
    "heroImage": "/images/cimo/solution-field-service-automation.webp",
-   "headline": "Field Operations That Run on Shared Data, Not Guesswork"
+   "headline": "Field Operations That Run on Shared Data, Not Guesswork",
+   "highlights": [
+    "Workflow Modernization",
+    "Connected Field Ecosystem",
+    "Smarter Scheduling and Dispatch",
+    "Asset Visibility and Maintenance Planning",
+    "Application and Data Security",
+    "Operational Insights and Reporting"
+   ]
   },
   "health-information-management": {
    "path": "/solutions/health-information-management/",
@@ -146,7 +210,15 @@
     "Healthcare"
    ],
    "heroImage": "/images/cimo/solution-health-information-management.webp",
-   "headline": "Accurate Coding, Strong Compliance, and HIM Operations Ready to Grow"
+   "headline": "Accurate Coding, Strong Compliance, and HIM Operations Ready to Grow",
+   "highlights": [
+    "Inpatient and Outpatient Coding",
+    "Clinical and Professional Fee Coding",
+    "Coding Outsourcing, Partial or Full",
+    "HCC and Risk Adjustment Coding",
+    "External Quality and Compliance Audits",
+    "Coder and Provider Education"
+   ]
   },
   "health-information-technology": {
    "path": "/solutions/health-information-technology/",
@@ -162,7 +234,15 @@
     "Healthcare"
    ],
    "heroImage": "/images/cimo/solution-health-information-technology.webp",
-   "headline": "Connected Health Data and Systems That Support Better Care"
+   "headline": "Connected Health Data and Systems That Support Better Care",
+   "highlights": [
+    "EHR Optimization",
+    "Interoperability and Integration",
+    "Workflow and Care Coordination",
+    "Digital Patient and Virtual Care",
+    "Data Quality, Reporting, and Analytics",
+    "Infrastructure and Health IT Security"
+   ]
   },
   "iot-consulting-services": {
    "path": "/solutions/iot-consulting-services/",
@@ -178,7 +258,15 @@
     "Technologies"
    ],
    "heroImage": "/images/cimo/solution-iot-consulting-services.webp",
-   "headline": "Specialists Who Turn Connected Ideas into Working Products"
+   "headline": "Specialists Who Turn Connected Ideas into Working Products",
+   "highlights": [
+    "Embedded Systems and Firmware",
+    "Wireless and Connectivity",
+    "Hardware Design and Engineering",
+    "Power Management",
+    "Data Intelligence and AI",
+    "IoT Security"
+   ]
   },
   "laboratory-services": {
    "path": "/solutions/laboratory-services/",
@@ -194,7 +282,15 @@
     "Life Sciences"
    ],
    "heroImage": "/images/cimo/solution-laboratory-services.webp",
-   "headline": "Lab Talent and Services That Keep Your Science Moving"
+   "headline": "Lab Talent and Services That Keep Your Science Moving",
+   "highlights": [
+    "Lab Staffing Support",
+    "Functional Service Provider (FSP) Teams",
+    "End-to-End Lab Projects",
+    "Lab Setup, Expansion, and Relocation",
+    "Quality and Compliance Support",
+    "Digital and System Enablement"
+   ]
   },
   "manufacturing-operations": {
    "path": "/solutions/manufacturing-operations/",
@@ -210,7 +306,15 @@
     "Life Sciences"
    ],
    "heroImage": "/images/cimo/solution-manufacturing-operations.webp",
-   "headline": "Reliable, Compliant Production at Every Scale"
+   "headline": "Reliable, Compliant Production at Every Scale",
+   "highlights": [
+    "Manufacturing Strategy and Planning",
+    "Operational Excellence and Process Improvement",
+    "Quality and Compliance Integration",
+    "Manufacturing Systems Enablement",
+    "Deviation and Issue Management",
+    "Scale-Up and Operational Readiness"
+   ]
   },
   "organizational-change-management": {
    "path": "/solutions/organizational-change-management/",
@@ -226,7 +330,15 @@
     "Business Services"
    ],
    "heroImage": "/images/cimo/solution-organizational-change-management.webp",
-   "headline": "Change That People Adopt, Not Just Endure"
+   "headline": "Change That People Adopt, Not Just Endure",
+   "highlights": [
+    "Readiness Assessment and Change Support",
+    "Change Strategy and Planning",
+    "Stakeholder and Impact Analysis",
+    "Communication and Engagement",
+    "Enablement and Learning",
+    "Adoption and Reinforcement"
+   ]
   },
   "post-market-surveillance": {
    "path": "/solutions/post-market-surveillance/",
@@ -242,7 +354,15 @@
     "Life Sciences"
    ],
    "heroImage": "/images/cimo/solution-post-market-surveillance.webp",
-   "headline": "Keep Watch on Product Safety Long After Launch"
+   "headline": "Keep Watch on Product Safety Long After Launch",
+   "highlights": [
+    "Surveillance Strategy and Program Design",
+    "Complaint Handling and Case Management",
+    "Vigilance and Regulatory Reporting",
+    "Signal Detection and Risk Management",
+    "CAPA and Quality Integration",
+    "Systems and Data Enablement"
+   ]
   },
   "product-and-software-development-testing": {
    "path": "/solutions/product-and-software-development-testing/",
@@ -258,7 +378,15 @@
     "Technologies"
    ],
    "heroImage": "/images/cimo/solution-product-and-software-development-testing.webp",
-   "headline": "Build, Test, and Ship Products That Hold Up in the Real World"
+   "headline": "Build, Test, and Ship Products That Hold Up in the Real World",
+   "highlights": [
+    "Product Strategy and Requirements",
+    "Regulated Product Development",
+    "Software Engineering and Application Development",
+    "Quality Assurance and Testing",
+    "User Experience and Interface Design",
+    "DevOps and CI/CD Enablement"
+   ]
   },
   "product-development": {
    "path": "/solutions/product-development/",
@@ -274,7 +402,15 @@
     "Life Sciences"
    ],
    "heroImage": "/images/cimo/solution-product-development.webp",
-   "headline": "Move Life Sciences Products Forward With Fewer Surprises"
+   "headline": "Move Life Sciences Products Forward With Fewer Surprises",
+   "highlights": [
+    "Development Strategy and Planning",
+    "Cross-Functional Coordination",
+    "Design Control and Governance",
+    "Risk Management and Issue Resolution",
+    "Development Systems and Data",
+    "Submission and Transfer Readiness"
+   ]
   },
   "regulatory-compliance": {
    "path": "/solutions/regulatory-compliance/",
@@ -290,7 +426,15 @@
     "Life Sciences"
    ],
    "heroImage": "/images/cimo/solution-regulatory-compliance.webp",
-   "headline": "Meet Regulatory and Quality Obligations With Confidence"
+   "headline": "Meet Regulatory and Quality Obligations With Confidence",
+   "highlights": [
+    "Regulatory Strategy and Lifecycle Support",
+    "Quality Management Systems",
+    "Inspection and Audit Readiness",
+    "Remediation and Compliance Transformation",
+    "Risk Management and Data Integrity",
+    "Regulatory and Quality Enablement"
+   ]
   },
   "technology-infrastructure": {
    "path": "/solutions/technology-infrastructure/",
@@ -306,7 +450,15 @@
     "Technologies"
    ],
    "heroImage": "/images/cimo/solution-technology-infrastructure.webp",
-   "headline": "A Dependable Foundation for Everything You Run"
+   "headline": "A Dependable Foundation for Everything You Run",
+   "highlights": [
+    "Infrastructure Modernization",
+    "Cloud and Hybrid Environments",
+    "Network and Connectivity",
+    "Security by Design",
+    "Data Center and Edge Optimization",
+    "Automation, Operations, and Continuity"
+   ]
   }
  },
  "industries": {
@@ -325,7 +477,12 @@
     "Business Services"
    ],
    "heroImage": "/images/cimo/industry-business-services.webp",
-   "headline": "Stronger Delivery for Business Services Firms"
+   "headline": "Stronger Delivery for Business Services Firms",
+   "highlights": [
+    "Management Consulting",
+    "Architecture, Engineering & Design",
+    "HR & Staffing"
+   ]
   },
   "consumer-industrial": {
    "path": "/industries/consumer-industrial/",
@@ -342,7 +499,14 @@
     "Consumer & Industrial"
    ],
    "heroImage": "/images/cimo/industry-consumer-industrial.webp",
-   "headline": "Building Stronger Operations for Consumer and Industrial Companies"
+   "headline": "Building Stronger Operations for Consumer and Industrial Companies",
+   "highlights": [
+    "Industrial Manufacturing & Machinery",
+    "Consumer Packaged Goods",
+    "Specialty Chemicals",
+    "Transportation",
+    "Retail & Consumer Products"
+   ]
   },
   "energy": {
    "path": "/industries/energy/",
@@ -359,7 +523,15 @@
     "Energy"
    ],
    "heroImage": "/images/cimo/industry-energy.webp",
-   "headline": "Reliable Expertise for a Changing Energy Landscape"
+   "headline": "Reliable Expertise for a Changing Energy Landscape",
+   "highlights": [
+    "Commercial Nuclear Power",
+    "Small & Micro Modular Reactors",
+    "Nuclear Fuel Supply Chain",
+    "Hydroelectric Generation",
+    "Fossil Fuel Generation",
+    "Utilities & Grid Modernization"
+   ]
   },
   "government": {
    "path": "/industries/government/",
@@ -376,7 +548,13 @@
     "Government"
    ],
    "heroImage": "/images/cimo/industry-government.webp",
-   "headline": "Disciplined Delivery for Mission-Driven Programs"
+   "headline": "Disciplined Delivery for Mission-Driven Programs",
+   "highlights": [
+    "Federal Civilian Agencies",
+    "Federal Health",
+    "Defense & Intelligence",
+    "Homeland Security"
+   ]
   },
   "healthcare": {
    "path": "/industries/healthcare/",
@@ -393,7 +571,13 @@
     "Healthcare"
    ],
    "heroImage": "/images/cimo/industry-healthcare.webp",
-   "headline": "Better Systems Behind Better Care"
+   "headline": "Better Systems Behind Better Care",
+   "highlights": [
+    "Hospitals & Health Systems",
+    "Specialty Clinics",
+    "Physician Practices",
+    "Health Information Management"
+   ]
   },
   "life-sciences": {
    "path": "/industries/life-sciences/",
@@ -410,7 +594,12 @@
     "Life Sciences"
    ],
    "heroImage": "/images/cimo/industry-life-sciences.webp",
-   "headline": "Moving Science Forward, From Lab Bench to Patient"
+   "headline": "Moving Science Forward, From Lab Bench to Patient",
+   "highlights": [
+    "Pharmaceuticals",
+    "Biotechnology",
+    "Medical Technology"
+   ]
   },
   "public-sector": {
    "path": "/industries/public-sector/",
@@ -427,7 +616,11 @@
     "Public Sector"
    ],
    "heroImage": "/images/cimo/industry-public-sector.webp",
-   "headline": "Helping Public Institutions Serve Their Communities Better"
+   "headline": "Helping Public Institutions Serve Their Communities Better",
+   "highlights": [
+    "Colleges & Universities",
+    "Municipalities, Agencies & Community Services"
+   ]
   },
   "technology": {
    "path": "/industries/technology/",
@@ -444,7 +637,15 @@
     "Technologies"
    ],
    "heroImage": "/images/cimo/industry-technology.webp",
-   "headline": "Engineering Talent for Companies That Build Technology"
+   "headline": "Engineering Talent for Companies That Build Technology",
+   "highlights": [
+    "Semiconductors & Advanced Manufacturing",
+    "Software & Platforms",
+    "Hardware, Electronics & Embedded Systems",
+    "Networking & Telecommunications",
+    "Data Centers & Digital Infrastructure",
+    "Technology Services & Consulting"
+   ]
   }
  },
  "services": {
@@ -466,7 +667,14 @@
     "Business Services"
    ],
    "heroImage": "/images/cimo/service-co-managed-services.webp",
-   "headline": "Shared delivery, with you still setting direction."
+   "headline": "Shared delivery, with you still setting direction.",
+   "highlights": [
+    "Clear, Shared Ownership",
+    "Managed Talent and Performance",
+    "Options for Every Engagement Length",
+    "Capacity That Tracks the Project",
+    "Ongoing Guidance"
+   ]
   },
   "fully-managed-services": {
    "path": "/services/fully-managed-services/",
@@ -486,7 +694,13 @@
     "Business Services"
    ],
    "heroImage": "/images/cimo/service-fully-managed-services.webp",
-   "headline": "Hand over the delivery. Keep sight of the outcomes."
+   "headline": "Hand over the delivery. Keep sight of the outcomes.",
+   "highlights": [
+    "One Owner for Outcomes, Schedule, and Quality",
+    "Governance, Reporting, and Risk Led by CIMO Global",
+    "Named Delivery Managers and Clear Escalation",
+    "Measures Linked to Business Goals"
+   ]
   },
   "staffing-services": {
    "path": "/services/staffing-services/",
@@ -506,7 +720,13 @@
     "Business Services"
    ],
    "heroImage": "/images/cimo/service-staffing-services.webp",
-   "headline": "Specialist talent, placed when your plans need it."
+   "headline": "Specialist talent, placed when your plans need it.",
+   "highlights": [
+    "Broad Reach, Market Awareness",
+    "Screened for Skills and Fit",
+    "Engagements on Your Terms",
+    "Ready to Get to Work"
+   ]
   }
  },
  "platforms": {
@@ -523,7 +743,15 @@
     "AWS"
    ],
    "heroImage": "/images/cimo/platform-aws.webp",
-   "headline": "Cloud work on AWS, planned and delivered by practitioners who have done it before."
+   "headline": "Cloud work on AWS, planned and delivered by practitioners who have done it before.",
+   "highlights": [
+    "Spend That Makes Sense",
+    "Practical Guidance",
+    "Proven Practitioners",
+    "Solutions That Scale",
+    "Broad Service Coverage",
+    "Delivery on Your Terms"
+   ]
   },
   "salesforce": {
    "path": "/platforms/salesforce/",
@@ -538,7 +766,15 @@
     "Salesforce"
    ],
    "heroImage": "/images/cimo/platform-salesforce.webp",
-   "headline": "Get more from Salesforce with people who know the platform well."
+   "headline": "Get more from Salesforce with people who know the platform well.",
+   "highlights": [
+    "Platform Knowledge",
+    "Business Context",
+    "Sensible Investment",
+    "Screened Practitioners",
+    "Talent When You Need It",
+    "Adoption and Training"
+   ]
   },
   "sap": {
    "path": "/platforms/sap/",
@@ -553,7 +789,11 @@
     "SAP"
    ],
    "heroImage": "/images/cimo/platform-sap.webp",
-   "headline": "Experienced SAP practitioners for every stage of your roadmap."
+   "headline": "Experienced SAP practitioners for every stage of your roadmap.",
+   "highlights": [
+    "SAP S/4HANA",
+    "SAP ECC"
+   ]
   },
   "workday": {
    "path": "/platforms/workday/",
@@ -568,7 +808,15 @@
     "Workday"
    ],
    "heroImage": "/images/cimo/platform-workday.webp",
-   "headline": "Workday support from people who understand HR and finance."
+   "headline": "Workday support from people who understand HR and finance.",
+   "highlights": [
+    "Broad Talent Access",
+    "Functional and Technical Depth",
+    "Current Capabilities",
+    "Screened Practitioners",
+    "Delivery That Scales",
+    "Continuous Learning"
+   ]
   }
  },
  "pages": {
