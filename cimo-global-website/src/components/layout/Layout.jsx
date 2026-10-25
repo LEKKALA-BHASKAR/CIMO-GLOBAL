@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router'
 import { ArrowUp } from 'lucide-react'
 import Header from './Header.jsx'
 import Footer from './Footer.jsx'
+import { useScrollReveal } from '../../lib/reveal.js'
 
 function PageFallback() {
   return (
@@ -17,11 +18,17 @@ export default function Layout() {
   const { pathname, hash } = useLocation()
   const mainRef = useRef(null)
   const first = useRef(true)
+  // The first page load is shown as-is; every page reached by client navigation fades in.
+  const initialPath = useRef(pathname)
+  const hasNavigated = useRef(false)
+  const animateRoute = hasNavigated.current || pathname !== initialPath.current
+  useScrollReveal(mainRef)
 
   // On route change: scroll to top (or to the hash target) and move focus to the page heading
   // so screen-reader and keyboard users start at the new content.
   useEffect(() => {
     if (first.current) { first.current = false; return }
+    hasNavigated.current = true
     if (hash) {
       document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView()
       return
@@ -41,7 +48,10 @@ export default function Layout() {
       <Header />
       <main id="main" ref={mainRef} tabIndex={-1}>
         <Suspense fallback={<PageFallback />}>
-          <Outlet />
+          {/* after the first client navigation, each new page fades in */}
+          <div key={pathname} className={animateRoute ? 'route-enter' : undefined}>
+            <Outlet />
+          </div>
         </Suspense>
       </main>
       <Footer />

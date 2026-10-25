@@ -91,6 +91,8 @@ export default function Home() {
         </div>
       </SectionFrame>
 
+      <Marquee />
+
       <SectionFrame tone="muted" type="industries">
         <IndustryTabs />
       </SectionFrame>
@@ -164,6 +166,25 @@ export default function Home() {
   )
 }
 
+// Decorative scrolling band of capability names (every item is also linked elsewhere on the page)
+function Marquee() {
+  const items = solutionGroups.flatMap((g) => g.slugs).filter((s) => catalog.solutions[s]).map((s) => catalog.solutions[s].title)
+  const group = (hidden) => (
+    <div className="marquee__group" aria-hidden={hidden || undefined}>
+      {items.map((t) => <span key={t} className="marquee__item">{t}</span>)}
+    </div>
+  )
+  return (
+    <div className="marquee">
+      <p className="visually-hidden">CIMO Global capabilities include {items.slice(0, -1).join(', ')} and {items.at(-1)}.</p>
+      <div className="marquee__track" aria-hidden="true">
+        {group(false)}
+        {group(true)}
+      </div>
+    </div>
+  )
+}
+
 function IndustryTabs() {
   const [active, setActive] = useState(industryOrder[0])
   const base = useId().replace(/[^a-zA-Z0-9]/g, '')
@@ -202,7 +223,7 @@ function IndustryTabs() {
         ))}
       </div>
       {cur && (
-        <div id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-tab-${cur.slug}`} className={`ind-tabs__panel${hasImage(cur.heroImage) || cur.highlights?.length ? ' ind-tabs__panel--photo' : ''}`}>
+        <div key={cur.slug} id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-tab-${cur.slug}`} className={`ind-tabs__panel${hasImage(cur.heroImage) || cur.highlights?.length ? ' ind-tabs__panel--photo' : ''}`}>
           <div className="ind-tabs__text">
             {cur.headline && <p className="ind-tabs__headline">{cur.headline}</p>}
             <p>{cur.summary}</p>

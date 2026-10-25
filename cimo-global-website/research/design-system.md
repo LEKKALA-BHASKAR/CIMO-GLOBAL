@@ -62,3 +62,25 @@ matrix with Client / Shared / CIMO Global pills, related-capability chips.
 Pill nav items with warm hover; active section in ruby with a dot. Mega menus (click/keyboard/
 hover-intent; Escape and outside click close; focus returns). Mobile drawer with focus trap and scroll
 lock. Focus ring 2px ruby (white on dark). Motion 150–260ms; reduced-motion respected.
+
+## Motion
+
+Implemented in `src/styles/motion.css` and `src/lib/reveal.js`. Easing `cubic-bezier(0.16, 1, 0.3, 1)`.
+
+| Where | What happens |
+|---|---|
+| Logo | Tile settles, the C draws, node pops, wordmark reveals; C turns once on hover |
+| Home hero | Photo eases out of a slow zoom (2.8s); headline, intro and buttons rise in sequence; audience cards slide up last |
+| Inner page hero | Eyebrow, title, headline and buttons rise in sequence; the photo unmasks from a rounded inset |
+| Scroll reveal | Section headings, cards, list items, steps, FAQ rows, panels fade and rise as they enter the viewport, staggered 80ms between siblings; images unmask |
+| Scroll-linked | Section photos drift subtly while scrolling (browsers with scroll-driven animations) |
+| Capabilities marquee | Slow infinite band of solution names on the homepage; pauses on hover |
+| Header | Compacts from 80px to 66px with a soft shadow after scrolling |
+| Navigation | Each page reached by client navigation fades in; mega-menu items cascade; mobile menu items slide in |
+| Industry tabs | Active underline draws in; panel and focus areas rise in on change |
+| Micro-interactions | Button press scale and hover glow, arrow nudges, card lift, list indents, image zoom on hover |
+
+Safeguards: content visible on first paint is never hidden (no flicker); the hidden reveal state only
+applies after JavaScript runs, so no-JS visitors and crawlers see everything; reveal state uses data
+attributes React doesn't manage, so re-renders never re-hide content; every animation is disabled
+under `prefers-reduced-motion` (the marquee becomes a static wrapped list).
