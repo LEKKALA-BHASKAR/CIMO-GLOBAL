@@ -9,10 +9,16 @@ import { toArray } from '../../lib/format.js'
  * Without one (or variant 'plain'): a text-led hero. 'brand' is kept as an alias of the text hero.
  */
 export default function PageHero({ hero = {}, breadcrumbs, variant, ctas, meta, children }) {
-  const photo = variant !== 'plain' && hasImage(hero.image)
+  const bg = variant !== 'plain' && hasImage(hero.bgImage)
+  const photo = !bg && variant !== 'plain' && hasImage(hero.image)
   const actions = ctas ?? hero.ctas ?? []
   return (
-    <section className={`page-hero${photo ? ' page-hero--photo' : ' page-hero--text'}${variant === 'plain' ? ' page-hero--plain' : ''}`}>
+    <section className={`page-hero${photo ? ' page-hero--photo' : ' page-hero--text'}${variant === 'plain' ? ' page-hero--plain' : ''}${bg ? ' page-hero--bg' : ''}`}>
+      {bg && (
+        <div className="page-hero__bg" aria-hidden="true">
+          <Img src={hero.bgImage} alt="" priority />
+        </div>
+      )}
       <div className="container">
         <Breadcrumbs items={breadcrumbs} />
         <div className="page-hero__grid">

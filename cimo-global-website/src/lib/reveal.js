@@ -37,7 +37,11 @@ export function useScrollReveal(rootRef) {
     )
 
     const tag = (el, instant) => {
-      if (el.hasAttribute('data-rv')) return
+      if (el.hasAttribute('data-rv')) {
+        // already tagged by an earlier effect run (StrictMode/HMR): just resume observing
+        if (!el.hasAttribute('data-rv-in')) io.observe(el)
+        return
+      }
       el.setAttribute('data-rv', '')
       // stagger siblings that are revealed together (card grids, lists)
       const parent = el.parentElement

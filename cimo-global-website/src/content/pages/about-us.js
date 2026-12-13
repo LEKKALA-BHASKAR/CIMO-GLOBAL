@@ -18,7 +18,7 @@ export default {
       'Some clients need one expert to close a skills gap. Others need a team to share delivery, or a partner to own an entire program. We shape each engagement around the outcome you need.',
     ],
     image: '/images/cimo/page-about.webp',
-    imageAlt: '',
+    imageAlt: 'A team planning together at a whiteboard',
     ctas: [{ label: 'Get in Touch', to: '/contact/' }],
   },
   sections: [
@@ -33,7 +33,7 @@ export default {
         'That approach lets us support initiatives in technology, science, operations, and healthcare information with the same discipline and transparency.',
       ],
       image: '/images/cimo/pool-team-collaboration.webp',
-      imageAlt: 'A small team of colleagues working together around a table with laptops',
+      imageAlt: 'A team presenting and collaborating in a modern office',
       imageSide: 'right',
     },
     {
@@ -100,22 +100,17 @@ export default {
       ],
     },
     {
-      type: 'industryGrid',
-      eyebrow: 'Industries',
-      title: 'Industries We Support',
-      intro:
-        'We work with organizations whose operations depend on technical skill, compliance, and dependable execution.',
-    },
-    {
       type: 'split',
-      id: 'commitment',
-      eyebrow: 'Responsibility',
-      title: 'Our Commitment to People and Responsible Business',
+      id: 'collaboration',
+      eyebrow: 'Working together',
+      title: 'Built Around Your Team',
       body: [
-        'Good work depends on people who feel respected and supported. We aim to create a workplace and a consultant experience where different backgrounds and perspectives are welcomed and heard.',
-        'We also try to run our business responsibly: treating everyone fairly, acting ethically with clients and suppliers, and considering the effect of our decisions on the communities around us.',
+        'We work alongside your people, share what we learn, and keep communication open so priorities, progress, and risks are always clear.',
+        'The result is a delivery partner that feels like an extension of your organization from the first conversation to the final handover.',
       ],
-      tone: 'muted',
+      image: '/images/cimo/about-collaboration.webp',
+      imageAlt: 'Colleagues working together at a shared table with laptops and notebooks',
+      imageSide: 'left',
     },
     {
       type: 'cta',
@@ -125,7 +120,6 @@ export default {
         'Whether you are planning a new initiative, looking for specialized expertise, or exploring your next consulting role, our team is ready to start the conversation.',
       ],
       primary: { label: 'Get in Touch', to: '/contact/' },
-      secondary: { label: 'Explore Services', to: '/services/staffing-services/' },
     },
   ],
 }

@@ -12,31 +12,28 @@ export default {
   hero: {
     eyebrow: 'Industries',
     title: 'Industries We Serve',
+    headline: 'Talent. Expertise. Delivery.',
     body: [
-      'Every sector runs on its own rules, systems, and pressures. CIMO Global builds teams that understand those specifics and can step into your environment ready to contribute.',
-      'Whether you need a single specialist or a managed program, we shape the engagement around the outcome you are working toward.',
+      'CIMO Global empowers businesses with expert consulting, workforce solutions, and talent acquisition services. Whether you need specialized professionals, scalable teams, or end-to-end project delivery, we connect the right expertise with your business goals to drive meaningful results.',
     ],
-    image: '/images/cimo/index-industries.webp',
-    imageAlt: '',
+    bgImage: '/images/cimo/industries-hero.webp',
   },
   sections: [
     {
       type: 'industryGrid',
       id: 'industries',
-      eyebrow: 'Industries',
-      title: 'Sector Knowledge Built Into Every Engagement',
+      eyebrow: 'Where we work',
+      title: 'Industries',
       intro:
-        'Modernizing platforms, launching products, tightening compliance, or scaling a critical program: our practitioners bring the context your work requires. Choose an industry to see how we help.',
+        'CIMO Global brings together specialized talent, industry knowledge, and technical capabilities across a wide range of domains. Our experts understand the unique challenges of every business area and deliver tailored solutions that improve efficiency, strengthen operations, and drive sustainable growth.',
     },
-    { type: 'relatedInsights' },
     {
       type: 'cta',
-      title: 'Work With CIMO Global',
+      title: 'Ready to Move Your Next Initiative Forward?',
       body: [
-        'Tell us what your organization is trying to achieve. We will match the right expertise and the right engagement model to get it done.',
-        'Our support spans digital and technology programs, operational improvement, and industry-specific initiatives, and it scales as your needs change.',
+        'Whether you need a specialist, a shared delivery team, or a partner to run an entire program, we can help you plan the right approach and get started.',
       ],
-      primary: { label: 'Get in Touch', to: '/contact/' },
+      primary: { label: 'Talk to Our Team', to: '/contact/' },
     },
   ],
   related: {

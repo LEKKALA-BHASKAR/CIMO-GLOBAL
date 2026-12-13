@@ -8,14 +8,14 @@ export default {
       'Clinical, regulatory, quality, manufacturing, and digital specialists for pharma, biotech, and medtech teams, from early research to post-market.',
   },
   summary:
-    'CIMO Global gives pharmaceutical, biotech, and medtech organizations the scientific, regulatory, and digital expertise to move products through every lifecycle stage.',
+    'Across pharma, biotech, and medtech, CIMO Global covers every lifecycle stage, from research and clinical to regulatory, quality, manufacturing, and post-market, with specialists for each.',
   iconName: 'Dna',
   cardText:
     'Scientific, regulatory, quality, and digital expertise for pharma, biotech, and medtech teams, from discovery through post-market.',
   hero: {
     eyebrow: 'Industries',
     title: 'Life Sciences',
-    headline: 'Moving Science Forward, From Lab Bench to Patient',
+    headline: 'All Life Sciences, From Lab Bench to Patient',
     body: [
       'Life sciences companies are asked to develop faster, document more, and launch into tighter regulatory scrutiny, all at the same time.',
       'CIMO Global supplies the practitioners and delivery support that pharmaceutical, biotechnology, and medical technology organizations need at each stage of the product lifecycle.',

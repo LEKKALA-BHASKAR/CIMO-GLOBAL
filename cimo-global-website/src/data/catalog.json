@@ -508,6 +508,30 @@
     "Retail & Consumer Products"
    ]
   },
+  "electrical-electronics": {
+   "path": "/industries/electrical-electronics/",
+   "slug": "electrical-electronics",
+   "title": "Electrical & Electronics",
+   "summary": "From circuit design and embedded firmware to power systems and electronics manufacturing, CIMO Global covers the full electrical and electronics spectrum with specialists who deliver.",
+   "iconName": "CircuitBoard",
+   "cardText": "Design, embedded, power, test, and manufacturing expertise across the electrical and electronics lifecycle.",
+   "seo": {
+    "title": "Electrical & Electronics Engineering Talent | CIMO Global",
+    "description": "Electrical, electronics, embedded, power, and manufacturing specialists who help product and infrastructure teams design, build, and deliver reliable systems."
+   },
+   "insightTags": [
+    "Technologies"
+   ],
+   "headline": "Every Discipline Behind the Devices and Systems You Depend On",
+   "highlights": [
+    "Circuit & Hardware Design",
+    "Embedded Systems & Firmware",
+    "Power & Electrical Systems",
+    "Test, Validation & Reliability",
+    "Electronics Manufacturing",
+    "Automation & Controls"
+   ]
+  },
   "energy": {
    "path": "/industries/energy/",
    "slug": "energy",
@@ -560,7 +584,7 @@
    "path": "/industries/healthcare/",
    "slug": "healthcare",
    "title": "Healthcare",
-   "summary": "CIMO Global helps hospitals, clinics, and health systems improve workflows, manage data better, and modernize technology so clinicians can focus on care.",
+   "summary": "From clinical systems and health information management to revenue cycle and compliance, CIMO Global supports every part of healthcare operations so clinicians can focus on care.",
    "iconName": "HeartPulse",
    "cardText": "Systems modernization, workflow improvement, and data quality support for hospitals, clinics, and health systems.",
    "seo": {
@@ -571,7 +595,7 @@
     "Healthcare"
    ],
    "heroImage": "/images/cimo/industry-healthcare.webp",
-   "headline": "Better Systems Behind Better Care",
+   "headline": "All Healthcare. Every Role That Keeps Care Moving.",
    "highlights": [
     "Hospitals & Health Systems",
     "Specialty Clinics",
@@ -583,7 +607,7 @@
    "path": "/industries/life-sciences/",
    "slug": "life-sciences",
    "title": "Life Sciences",
-   "summary": "CIMO Global gives pharmaceutical, biotech, and medtech organizations the scientific, regulatory, and digital expertise to move products through every lifecycle stage.",
+   "summary": "Across pharma, biotech, and medtech, CIMO Global covers every lifecycle stage, from research and clinical to regulatory, quality, manufacturing, and post-market, with specialists for each.",
    "iconName": "Dna",
    "cardText": "Scientific, regulatory, quality, and digital expertise for pharma, biotech, and medtech teams, from discovery through post-market.",
    "seo": {
@@ -594,7 +618,7 @@
     "Life Sciences"
    ],
    "heroImage": "/images/cimo/industry-life-sciences.webp",
-   "headline": "Moving Science Forward, From Lab Bench to Patient",
+   "headline": "All Life Sciences, From Lab Bench to Patient",
    "highlights": [
     "Pharmaceuticals",
     "Biotechnology",
@@ -626,7 +650,7 @@
    "path": "/industries/technology/",
    "slug": "technology",
    "title": "Technology",
-   "summary": "CIMO Global helps technology companies design new products, modernize infrastructure, put AI to work, and build the software their business runs on.",
+   "summary": "From software and cloud to data, AI, cybersecurity, and infrastructure, CIMO Global covers the full technology landscape with specialists who deliver across every layer of your stack.",
    "iconName": "Cpu",
    "cardText": "Product engineering, software, cloud, data, and modernization expertise for companies across the technology sector.",
    "seo": {
@@ -637,7 +661,7 @@
     "Technologies"
    ],
    "heroImage": "/images/cimo/industry-technology.webp",
-   "headline": "Engineering Talent for Companies That Build Technology",
+   "headline": "All Technology. One Partner.",
    "highlights": [
     "Semiconductors & Advanced Manufacturing",
     "Software & Platforms",
@@ -656,8 +680,8 @@
    "summary": "A shared delivery model that pairs your team’s knowledge of the business with CIMO Global specialists and a dedicated Engagement Manager, while you keep strategic direction.",
    "cardImage": "/images/cimo/service-co-managed-services.webp",
    "cardBody": [
-    "Combine your internal team with CIMO Global specialists and divide responsibility for delivery in a way that suits the project.",
-    "A dedicated Engagement Manager oversees our people, budget, and deliverables, while strategic decisions stay with you."
+    "Bring together your internal team and CIMO Global specialists to drive projects forward with shared ownership and accountability.",
+    "Our dedicated Engagement Managers coordinate resources, manage budgets, monitor deliverables, and ensure smooth execution, while you retain control over strategic decisions and business priorities."
    ],
    "seo": {
     "title": "Co-Managed Services & Shared Delivery | CIMO Global",
@@ -683,8 +707,8 @@
    "summary": "CIMO Global owns execution, staffing, governance, and performance for your program, giving your executives room to focus on strategy while we answer for delivery.",
    "cardImage": "/images/cimo/service-fully-managed-services.webp",
    "cardBody": [
-    "Hand us ownership of a program, from planning and staffing through execution and reporting.",
-    "Our delivery managers take single-point accountability for timelines, quality, and results, keeping you informed at every stage."
+    "Entrust your entire project or program to CIMO Global, from initial planning and resource allocation to execution, monitoring, and final delivery.",
+    "Our experienced delivery managers take end-to-end responsibility for timelines, quality, performance, and outcomes, providing transparent reporting and consistent communication throughout the engagement."
    ],
    "seo": {
     "title": "Fully Managed Services & Program Delivery | CIMO Global",
@@ -709,8 +733,8 @@
    "summary": "Screened professionals placed on your terms, from one hard-to-find specialist to a complete project team, prepared to be productive soon after they start.",
    "cardImage": "/images/cimo/service-staffing-services.webp",
    "cardBody": [
-    "Add skilled, screened professionals to your team when the work calls for them, on contract, contract-to-hire, or permanent terms.",
-    "You keep direction of the work. We handle sourcing, vetting, and placement so the right person arrives ready to contribute."
+    "Strengthen your workforce with skilled, carefully vetted professionals who integrate seamlessly into your existing team. Whether you need contract-based specialists, contract-to-hire talent, or permanent employees, we connect you with the right people.",
+    "You retain complete control over project direction and day-to-day operations while we manage talent sourcing, screening, and placement."
    ],
    "seo": {
     "title": "Staffing Services & Specialist Talent | CIMO Global",
@@ -862,12 +886,12 @@
   "privacy-policy": {
    "path": "/privacy-policy/",
    "title": "Privacy Policy",
-   "summary": "How the CIMO Global website handles personal information, and how to contact us with privacy questions.",
+   "summary": "How CIMO Global collects, uses, discloses, and protects your personal information, and how to contact us with privacy questions.",
    "seo": {
     "title": "Privacy Policy | CIMO Global",
-    "description": "How the CIMO Global website handles personal information: no analytics or tracking cookies, and forms that do not currently transmit or store data."
+    "description": "How CIMO Global collects, uses, discloses, and protects personal information, and how to exercise your privacy rights."
    },
-   "updated": "October 2026"
+   "updated": "December 2026"
   },
   "applicant-cybersecurity": {
    "path": "/hiring-notice-cybersecurity-tips-for-consultants/",
@@ -907,8 +931,7 @@
     "title": "Industries We Serve | CIMO Global",
     "description": "CIMO Global brings consulting, delivery, and talent support to life sciences, technology, healthcare, energy, government, and other sectors."
    },
-   "summary": "CIMO Global works with organizations in eight sectors, pairing industry knowledge with flexible delivery so programs move from plan to result.",
-   "heroImage": "/images/cimo/index-industries.webp"
+   "summary": "CIMO Global works with organizations in eight sectors, pairing industry knowledge with flexible delivery so programs move from plan to result."
   },
   "services": {
    "path": "/services/",

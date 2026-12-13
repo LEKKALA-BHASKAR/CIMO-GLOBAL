@@ -1,18 +1,16 @@
-import { use, useState, Suspense, useId } from 'react'
+import { useState, useId } from 'react'
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import home from '../content/home.js'
-import Button, { ArrowLink } from '../components/ui/Button.jsx'
+import Button from '../components/ui/Button.jsx'
 import Img from '../components/ui/Img.jsx'
-import SectionHeader from '../components/ui/SectionHeader.jsx'
 import { SectionFrame } from '../components/sections/SectionRenderer.jsx'
 import { ServiceModels } from '../components/sections/SharedSections.jsx'
-import InsightCard from '../components/cards/InsightCard.jsx'
-import { catalog, loadInsightsIndex } from '../lib/content.js'
+import { catalog } from '../lib/content.js'
 import { hasImage } from '../lib/images.js'
 import { useHead, SITE_URL } from '../lib/head.jsx'
 import { company } from '../data/site.js'
-import { platformOrder, industryOrder, solutionGroups, offMenuSolutions } from '../data/taxonomy.js'
+import { homeIndustryOrder as industryOrder, solutionGroups } from '../data/taxonomy.js'
 
 const orgJsonLd = () => ({
   '@context': 'https://schema.org',
@@ -34,7 +32,6 @@ const WHY = [
 
 export default function Home() {
   useHead({ title: home.seo.title, description: home.seo.description, path: '/', image: home.hero.image, jsonLd: orgJsonLd() })
-  const [first, ...restWords] = home.hero.title.split(' for ')
 
   return (
     <>
@@ -47,9 +44,9 @@ export default function Home() {
         <div className="container home-hero__inner">
           <div className="home-hero__content">
             <h1 className="home-hero__title">
-              <strong>{first}</strong>
-              {restWords.length > 0 && <> for {restWords.join(' for ')}</>}
+              <strong>{home.hero.title}</strong>
             </h1>
+            <p className="home-hero__headline">{home.hero.headline}</p>
             <p className="home-hero__lead">{home.hero.body[0]}</p>
             <div className="btn-row">
               <Button to="/contact/hire-talent/">Hire talent</Button>
@@ -98,54 +95,7 @@ export default function Home() {
       </SectionFrame>
 
       <SectionFrame tone="light" type="models">
-        <ServiceModels s={{ title: 'Three ways to work with us' }} />
-      </SectionFrame>
-
-      <SectionFrame tone="light" type="solutions" className="home-solutions">
-        <SectionHeader title={home.solutions.title}>
-          <ArrowLink to="/solutions/">All solutions</ArrowLink>
-        </SectionHeader>
-        <div className="sol-columns">
-          {solutionGroups.map((g) => (
-            <div key={g.id} className="sol-col">
-              <h3>{g.title}</h3>
-              <ul role="list">
-                {g.slugs.filter((s) => catalog.solutions[s] && !offMenuSolutions.includes(s)).map((s) => (
-                  <li key={s}><Link to={catalog.solutions[s].path}>{catalog.solutions[s].title}</Link></li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </SectionFrame>
-
-      <SectionFrame tone="muted" type="platforms" className="home-platforms">
-        <div className="platforms-band">
-          <div>
-            <h2>{home.platforms.title}</h2>
-            <p className="section-head__intro">{home.platforms.intro}</p>
-          </div>
-          <ul className="platform-list" role="list">
-            {platformOrder.map((slug) => {
-              const p = catalog.platforms[slug]
-              if (!p) return null
-              return (
-                <li key={slug}>
-                  <Link to={p.path}>
-                    <span>{p.title.replace(/ Expertise$/, '')}</span>
-                    <ArrowRight aria-hidden="true" />
-                  </Link>
-                </li>
-              )
-            })}
-          </ul>
-        </div>
-      </SectionFrame>
-
-      <SectionFrame tone="light" type="insights">
-        <Suspense fallback={<div className="skeleton-row" />}>
-          <HomeInsights />
-        </Suspense>
+        <ServiceModels s={{ title: 'Three Flexible Ways to Work With Us' }} />
       </SectionFrame>
 
       <section className="section section--cta" aria-label="Next steps">
@@ -157,7 +107,6 @@ export default function Home() {
             </div>
             <div className="cta-band__actions btn-row">
               <Button to="/contact/">{home.cta.label}</Button>
-              <Button to="/careers/careers/" variant="outline">Careers at CIMO Global</Button>
             </div>
           </div>
         </div>
@@ -190,6 +139,7 @@ function IndustryTabs() {
   const base = useId().replace(/[^a-zA-Z0-9]/g, '')
   const list = industryOrder.map((s) => catalog.industries[s]).filter(Boolean)
   const cur = catalog.industries[active]
+  const tab = home.industries.tabs?.[active]
   const onKey = (e) => {
     const i = industryOrder.indexOf(active)
     let next = null
@@ -223,13 +173,19 @@ function IndustryTabs() {
         ))}
       </div>
       {cur && (
-        <div key={cur.slug} id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-tab-${cur.slug}`} className={`ind-tabs__panel${hasImage(cur.heroImage) || cur.highlights?.length ? ' ind-tabs__panel--photo' : ''}`}>
+        <div key={cur.slug} id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-tab-${cur.slug}`} className={`ind-tabs__panel${tab?.focus || hasImage(cur.heroImage) || cur.highlights?.length ? ' ind-tabs__panel--photo' : ''}`}>
           <div className="ind-tabs__text">
-            {cur.headline && <p className="ind-tabs__headline">{cur.headline}</p>}
-            <p>{cur.summary}</p>
-            <ArrowLink to={cur.path}>Explore {cur.title}</ArrowLink>
+            {(tab?.headline || cur.headline) && <p className="ind-tabs__headline">{tab?.headline || cur.headline}</p>}
+            {(tab?.body || [cur.summary]).map((p) => <p key={p}>{p}</p>)}
           </div>
-          {hasImage(cur.heroImage) ? (
+          {tab?.focus ? (
+            <div className="ind-tabs__focus">
+              <p className="ind-tabs__focus-title">Areas of focus</p>
+              <ul role="list">
+                {tab.focus.map((f) => <li key={f.title}>{f.title}</li>)}
+              </ul>
+            </div>
+          ) : hasImage(cur.heroImage) ? (
             <div className="ind-tabs__media"><Img src={cur.heroImage} alt="" /></div>
           ) : (
             cur.highlights?.length > 0 && (
@@ -244,21 +200,5 @@ function IndustryTabs() {
         </div>
       )}
     </div>
-  )
-}
-
-function HomeInsights() {
-  const index = use(loadInsightsIndex())
-  return (
-    <>
-      <SectionHeader title={home.insights.title} intro={home.insights.intro}>
-        <ArrowLink to="/insights/">View all insights</ArrowLink>
-      </SectionHeader>
-      <ul className="insight-grid" role="list">
-        {index.slice(0, 3).map((e) => (
-          <li key={e.slug}><InsightCard entry={e} /></li>
-        ))}
-      </ul>
-    </>
   )
 }

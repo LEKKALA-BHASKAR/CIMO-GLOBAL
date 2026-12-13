@@ -16,13 +16,13 @@ export default function MegaPanel({ item, onNavigate }) {
           <ul className="mega-industries" role="list">
             {p.items.map((it) => (
               <li key={it.to}>
-                <SmartLink to={it.to} className="mega-industry">
+                <div className="mega-industry">
                   {it.iconName && <span className="mega-industry__icon"><Icon name={it.iconName} /></span>}
                   <span>
                     <strong>{it.label}</strong>
                     <span className="mega-industry__desc">{it.description}</span>
                   </span>
-                </SmartLink>
+                </div>
               </li>
             ))}
           </ul>

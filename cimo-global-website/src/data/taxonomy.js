@@ -4,6 +4,7 @@
 
 export const industryOrder = [
   'life-sciences',
+  'electrical-electronics',
   'consumer-industrial',
   'technology',
   'healthcare',
@@ -12,6 +13,9 @@ export const industryOrder = [
   'government',
   'public-sector',
 ]
+
+// Industries shown in the homepage "Industries" tabs, in this order
+export const homeIndustryOrder = ['technology', 'healthcare', 'life-sciences', 'electrical-electronics']
 
 export const solutionGroups = [
   {

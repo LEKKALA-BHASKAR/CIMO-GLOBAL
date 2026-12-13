@@ -9,7 +9,7 @@ import { isActive } from './Header.jsx'
 
 function panelLinks(item) {
   const p = item.panel
-  if (p.kind === 'industries') return [{ heading: null, links: [{ label: 'All industries', to: p.overview.to }, ...p.items.map((i) => ({ label: i.label, to: i.to }))] }]
+  if (p.kind === 'industries') return [{ heading: null, links: [{ label: 'All industries', to: p.overview.to }, ...p.items.map((i) => ({ label: i.label }))] }]
   if (p.kind === 'what-we-do')
     return [
       { heading: null, links: [{ label: 'All solutions', to: '/solutions/' }] },
@@ -99,10 +99,14 @@ export default function MobileNav({ open, onClose, CloseIcon }) {
                         {grp.heading && <p className="mobile-nav__heading">{grp.heading}</p>}
                         <ul role="list">
                           {grp.links.map((l) => (
-                            <li key={l.to + l.label}>
-                              <SmartLink to={l.to} onClick={onClose} aria-current={pathname === l.to ? 'page' : undefined}>
-                                {l.label}
-                              </SmartLink>
+                            <li key={(l.to || '') + l.label}>
+                              {l.to ? (
+                                <SmartLink to={l.to} onClick={onClose} aria-current={pathname === l.to ? 'page' : undefined}>
+                                  {l.label}
+                                </SmartLink>
+                              ) : (
+                                <span className="mobile-nav__static">{l.label}</span>
+                              )}
                             </li>
                           ))}
                         </ul>

@@ -11,8 +11,8 @@ export default {
     'CIMO Global owns execution, staffing, governance, and performance for your program, giving your executives room to focus on strategy while we answer for delivery.',
   cardImage: '/images/cimo/service-fully-managed-services.webp',
   cardBody: [
-    'Hand us ownership of a program, from planning and staffing through execution and reporting.',
-    'Our delivery managers take single-point accountability for timelines, quality, and results, keeping you informed at every stage.',
+    'Entrust your entire project or program to CIMO Global, from initial planning and resource allocation to execution, monitoring, and final delivery.',
+    'Our experienced delivery managers take end-to-end responsibility for timelines, quality, performance, and outcomes, providing transparent reporting and consistent communication throughout the engagement.',
   ],
   hero: {
     eyebrow: 'Services',

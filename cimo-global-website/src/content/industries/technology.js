@@ -8,14 +8,14 @@ export default {
       'Software, hardware, semiconductor, cloud, and data specialists who help technology companies build products and modernize infrastructure.',
   },
   summary:
-    'CIMO Global helps technology companies design new products, modernize infrastructure, put AI to work, and build the software their business runs on.',
+    'From software and cloud to data, AI, cybersecurity, and infrastructure, CIMO Global covers the full technology landscape with specialists who deliver across every layer of your stack.',
   iconName: 'Cpu',
   cardText:
     'Product engineering, software, cloud, data, and modernization expertise for companies across the technology sector.',
   hero: {
     eyebrow: 'Industries',
     title: 'Technology',
-    headline: 'Engineering Talent for Companies That Build Technology',
+    headline: 'All Technology. One Partner.',
     body: [
       'Technology companies operate on short cycles. New architectures, new chips, and new customer expectations arrive constantly, and teams need to keep up without losing quality.',
       'CIMO Global provides skilled practitioners who combine technical depth with hands-on delivery experience. We support product design, platform modernization, AI adoption, and custom software, helping you ship work that moves the business forward.',

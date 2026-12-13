@@ -30,9 +30,8 @@ export function ServiceModels({ s = {} }) {
                 <span className="model-card__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
               </div>
               <div className="model-card__body">
-                <h3><Link to={m.path} className="stretched-link">{m.title}</Link></h3>
+                <h3>{m.title}</h3>
                 {(m.cardBody || [m.summary]).map((p, j) => <p key={j}>{p}</p>)}
-                <span className="card__more" aria-hidden="true">Learn more <ArrowRight /></span>
               </div>
             </li>
           )
@@ -89,11 +88,8 @@ export function IndustryGrid({ s = {} }) {
           return (
             <li key={slug} className="industry-card">
               {ind.iconName && <span className="industry-card__icon"><Icon name={ind.iconName} /></span>}
-              <h3 className="industry-card__title">
-                <Link to={ind.path} className="stretched-link">{ind.title}</Link>
-              </h3>
+              <h3 className="industry-card__title">{ind.title}</h3>
               <p className="industry-card__text">{ind.cardText || ind.summary}</p>
-              <span className="industry-card__more" aria-hidden="true">Explore <ArrowRight /></span>
             </li>
           )
         })}

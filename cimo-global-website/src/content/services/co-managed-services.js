@@ -11,8 +11,8 @@ export default {
     'A shared delivery model that pairs your team’s knowledge of the business with CIMO Global specialists and a dedicated Engagement Manager, while you keep strategic direction.',
   cardImage: '/images/cimo/service-co-managed-services.webp',
   cardBody: [
-    'Combine your internal team with CIMO Global specialists and divide responsibility for delivery in a way that suits the project.',
-    'A dedicated Engagement Manager oversees our people, budget, and deliverables, while strategic decisions stay with you.',
+    'Bring together your internal team and CIMO Global specialists to drive projects forward with shared ownership and accountability.',
+    'Our dedicated Engagement Managers coordinate resources, manage budgets, monitor deliverables, and ensure smooth execution, while you retain control over strategic decisions and business priorities.',
   ],
   hero: {
     eyebrow: 'Services',

@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { CheckCircle2, AlertCircle, Info } from 'lucide-react'
+import { CheckCircle2, AlertCircle } from 'lucide-react'
 import { Link } from 'react-router'
 import { company, phoneHref } from '../../data/site.js'
 
@@ -122,18 +122,6 @@ function ErrorSummary({ errors, summaryRef }) {
   )
 }
 
-export function DemoNotice() {
-  return (
-    <p className="demo-notice">
-      <Info aria-hidden="true" />
-      <span>
-        This static site validates your entries in the browser but does <strong>not</strong> transmit or store them.
-        {company.phone && <> To reach us now, call <a href={phoneHref}>{company.phone}</a>.</>}
-      </span>
-    </p>
-  )
-}
-
 function Success({ name, onReset, children }) {
   return (
     <div className="form-success" role="status" tabIndex={-1} ref={(el) => el?.focus()}>
@@ -220,7 +208,6 @@ export function InquiryForm({ defaultInquiry = '', title = 'Send us a message' }
         <Field name="message" label={isCareers ? 'Tell us about the role you’re interested in' : 'How can we help?'} type="textarea" required error={errors.message} />
       )}
       <Consent />
-      <DemoNotice />
       <button type="submit" className="btn btn--dark">Submit</button>
     </form>
   )
@@ -249,7 +236,6 @@ export function TalentForm() {
         <TalentFields errors={errors} />
       </div>
       <Consent />
-      <DemoNotice />
       <button type="submit" className="btn btn--dark">Submit</button>
     </form>
   )

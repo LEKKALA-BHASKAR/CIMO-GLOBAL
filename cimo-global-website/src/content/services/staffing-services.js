@@ -11,8 +11,8 @@ export default {
     'Screened professionals placed on your terms, from one hard-to-find specialist to a complete project team, prepared to be productive soon after they start.',
   cardImage: '/images/cimo/service-staffing-services.webp',
   cardBody: [
-    'Add skilled, screened professionals to your team when the work calls for them, on contract, contract-to-hire, or permanent terms.',
-    'You keep direction of the work. We handle sourcing, vetting, and placement so the right person arrives ready to contribute.',
+    'Strengthen your workforce with skilled, carefully vetted professionals who integrate seamlessly into your existing team. Whether you need contract-based specialists, contract-to-hire talent, or permanent employees, we connect you with the right people.',
+    'You retain complete control over project direction and day-to-day operations while we manage talent sourcing, screening, and placement.',
   ],
   hero: {
     eyebrow: 'Services',

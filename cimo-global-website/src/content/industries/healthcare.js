@@ -8,14 +8,14 @@ export default {
       'Healthcare IT, revenue cycle, and HIM specialists who help hospitals and clinics modernize systems and improve the patient experience.',
   },
   summary:
-    'CIMO Global helps hospitals, clinics, and health systems improve workflows, manage data better, and modernize technology so clinicians can focus on care.',
+    'From clinical systems and health information management to revenue cycle and compliance, CIMO Global supports every part of healthcare operations so clinicians can focus on care.',
   iconName: 'HeartPulse',
   cardText:
     'Systems modernization, workflow improvement, and data quality support for hospitals, clinics, and health systems.',
   hero: {
     eyebrow: 'Industries',
     title: 'Healthcare',
-    headline: 'Better Systems Behind Better Care',
+    headline: 'All Healthcare. Every Role That Keeps Care Moving.',
     body: [
       'Care delivery depends on accurate records, reliable systems, and processes that work for clinicians and patients. Small gaps add up quickly.',
       'CIMO Global provides healthcare organizations with specialists who improve operations, strengthen data management, and move digital programs forward. That frees your teams to spend more time on patient outcomes.',
