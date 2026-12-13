@@ -73,11 +73,13 @@ export default function MegaPanel({ item, onNavigate }) {
       {p.kind === 'careers' && (
         <div className="mega-grid mega-grid--careers">
           {p.columns.map((c) => (
-            <div key={c.title} className="mega-career">
-              <p className="mega__title">
-                <SmartLink to={c.to}>{c.title}</SmartLink>
-              </p>
-              <p className="mega__text">{c.text}</p>
+            <div key={c.links[0].to} className="mega-career">
+              {c.title && (
+                <p className="mega__title">
+                  <SmartLink to={c.to}>{c.title}</SmartLink>
+                </p>
+              )}
+              {c.text && <p className="mega__text">{c.text}</p>}
               <ul role="list">
                 {c.links.map((l) => (
                   <li key={l.to}>

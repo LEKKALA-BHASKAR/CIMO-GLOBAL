@@ -16,7 +16,7 @@ function panelLinks(item) {
       ...p.groups.map((g) => ({ heading: g.title, links: g.items })),
       ...p.side.map((s) => ({ heading: s.title, links: [{ label: `${s.title} overview`, to: s.to }, ...s.items.map((i) => ({ label: i.label, to: i.to }))] })),
     ]
-  if (p.kind === 'careers') return p.columns.map((c) => ({ heading: c.title, links: [{ label: `${c.title} overview`, to: c.to }, ...c.links] }))
+  if (p.kind === 'careers') return p.columns.map((c) => ({ heading: c.title, links: c.title ? [{ label: `${c.title} overview`, to: c.to }, ...c.links] : c.links }))
   return []
 }
 

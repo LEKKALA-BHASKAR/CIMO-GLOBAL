@@ -25,9 +25,6 @@ export const primaryNav = [
       kind: 'careers',
       columns: [
         {
-          title: 'Consultant Careers',
-          to: '/careers/consultant-careers/',
-          text: 'Consulting and contract assignments matched to your skills, with a recruiter who stays involved.',
           links: [
             { label: 'Job opportunities', to: '/all-jobs/' },
             { label: 'Connect with a recruiter', to: '/join-our-network/' },
