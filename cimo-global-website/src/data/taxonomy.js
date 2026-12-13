@@ -14,7 +14,7 @@ export const industryOrder = [
   'public-sector',
 ]
 
-// Industries shown in the homepage "Industries" tabs, in this order
+// Industries shown in the homepage "Areas of Expertise" tabs, in this order
 export const homeIndustryOrder = ['technology', 'healthcare', 'life-sciences', 'electrical-electronics']
 
 export const solutionGroups = [

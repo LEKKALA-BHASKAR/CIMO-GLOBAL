@@ -1,6 +1,6 @@
-// Shared by the homepage "Industries" tabs and the /industries/ overview page.
+// Shared by the homepage "Areas of Expertise" tabs and the /industries/ overview page.
 export default {
-  title: 'Industries',
+  title: 'Areas of Expertise',
   intro:
     'CIMO Global brings together specialized talent, industry knowledge, and technical capabilities across a wide range of domains. Our experts understand the unique challenges of every business area and deliver tailored solutions that improve efficiency, strengthen operations, and drive sustainable growth.',
   tabs: {
